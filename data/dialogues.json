@@ -1,0 +1,46 @@
+{
+ "baobara_intro": { "speaker": "Prof. Baobara", "lines": [
+  "Ah, te voilà ! Bienvenue à Soleilna, au pied de mon baobab-laboratoire.",
+  "Chaque créature est une branche du grand arbre de la vie. Comprends les liens, et tu comprendras le monde.",
+  "Quatre continents t'attendent : Afikala, Ameritopia, Ashikawa et Euroterra. Mais tout voyage commence par un compagnon.",
+  "Choisis-en un parmi ces trois-là. Prends ton temps !" ] },
+ "baobara_apres_starter": { "speaker": "Prof. Baobara", "lines": [
+  "Excellent choix ! Ce compagnon saura faire sa place dans la savane.",
+  "Prends aussi cette Carte des Quatre Continents. Elle est consultable dès maintenant, avec la touche Y ou le bouton Carte.",
+  "Les traversées s'ouvriront quand tu auras tes 8 badges et vaincu le chef de la Team Poussière.",
+  "Ton rival t'attend à la sortie du village. Bonne route !" ] },
+ "baobara_conseil": { "speaker": "Prof. Baobara", "lines": [
+  "Reposez-vous au Centre quand vos créatures fatiguent. Les arènes de la Cité Djembé t'attendent au bout du chemin.",
+  "La Team Poussière rôde sur la route : méfie-toi de leurs masques de poussière." ] },
+ "baobara_masque": { "speaker": "Prof. Baobara", "lines": [
+  "Tu as vaincu Bayo ! Le Badge Rythme t'ouvre une porte ancienne.",
+  "Voici le Masque Ancestral. Fais-le tenir par une créature : le Masqu'Éveil lui donnera 3 tours de pouvoir ancestral, une fois par combat." ] },
+ "rival_kofi": { "speaker": "Kofi", "lines": [
+  "Kofi : La savane m'appelle ! Aujourd'hui, je commence mon voyage !",
+  "Kofi : Toi aussi tu as ton compagnon ? Voyons ce que vous valez ensemble !" ] },
+ "rival_amina": { "speaker": "Amina", "lines": [
+  "Amina : Les mystères de cette région n'attendent que nous ! En route !",
+  "Amina : Un petit duel pour s'échauffer ? Je te préviens, j'ai beaucoup lu sur les types !" ] },
+ "rival_apres": { "speaker": "Rival", "lines": [
+  "Pas mal du tout ! Je t'attendrai à la Cité Djembé.",
+  "La route est par là. Fais attention à la Team Poussière, on dit qu'ils volent l'énergie de la terre." ] },
+ "grunt_avant": { "speaker": "Sbire de la Team Poussière", "lines": [
+  "Halte ! La vie est faible. Le désert est la vérité.",
+  "Cette route appartient à la Team Poussière. Donne-nous tes créatures, ou bats-toi !" ] },
+ "grunt_apres": { "speaker": "Sbire de la Team Poussière", "lines": [
+  "Impossible… Sekhmet ne sera pas contente.",
+  "Notre cheffe veut capturer Soleonix pour transformer Afikala en désert… Tu ne l'arrêteras pas !" ] },
+ "bayo_non": { "speaker": "Bayo", "lines": [
+  "Bayo : Pas si vite ! Un dresseur doit d'abord avoir son compagnon, croiser son rival et affronter la Team Poussière sur la route.",
+  "Bayo : Reviens quand tu auras réglé ça, et je te ferai danser !" ] },
+ "bayo_avant": { "speaker": "Bayo", "lines": [
+  "Bayo : Le rythme de la savane coule dans mes veines ! Montre-moi ta cadence !" ] },
+ "bayo_apres": { "speaker": "Bayo", "lines": [
+  "Bayo : Quelle cadence ! Prends le Badge Rythme.",
+  "Bayo : Va voir la Professeure Baobara : elle a quelque chose d'ancestral pour toi." ] },
+ "amara_soin": { "speaker": "Infirmière Amara", "lines": [
+  "Amara : Bienvenue au Centre ! Posez vos créatures près du totem lumineux…",
+  "Amara : Voilà, elles sont en pleine forme. À bientôt !" ] },
+ "boutique": { "speaker": "Marchand de Soleilna", "lines": [
+  "Marchand : Potions, Sphères et Savane Balls ! Rien de tel pour la route." ] }
+}

@@ -1,0 +1,18 @@
+{
+ "heros": {
+  "kofi": { "nom": "Kofi", "rival": "amina", "peau": "#8a5a3a", "cheveux": "#1a120c", "veste": "#c86a2a", "pantalon": "#7a4a2a", "casquette": "#e8d8a8", "sac": "#9E4A2E", "intro": "La savane m'appelle ! Aujourd'hui, je commence mon voyage !" },
+  "amina": { "nom": "Amina", "rival": "kofi", "peau": "#6a4228", "cheveux": "#12100e", "veste": "#d8a02a", "pantalon": "#7a2a3a", "casquette": "#e8742a", "sac": "#2a7a5a", "intro": "Les mystères de cette région n'attendent que nous ! En route !" }
+ },
+ "rivalIntro": {
+  "equipeSelonStarter": {
+   "flambaobab": [["hippotide", 5], ["zebrillon", 4]],
+   "cameleolia": [["flambaobab", 5], ["zebrillon", 4]],
+   "hippotide": [["cameleolia", 5], ["zebrillon", 4]]
+  },
+  "defaut": [["hippotide", 5], ["zebrillon", 4]]
+ },
+ "sbiresPoussiere": { "nom": "Sbire de la Team Poussière", "equipe": [["dunelynx", 6], ["termitelle", 7]], "boost": null },
+ "chefs": {
+  "sekhmet": { "nom": "SEKHMET", "equipe": [["scorpiroi", 46], ["roccadune", 44], ["faucontempete", 44]], "boost": { "cle": "masqueveil", "tour": 2 } }
+ }
+}

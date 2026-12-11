@@ -1,0 +1,8 @@
+[
+ { "id": "collier_dent", "nom": "Collier de dent de Kofi", "emplacement": "cou", "categorie": "cosmetique", "visibleSur": ["kofi"], "couleur": "#f4ecd8", "bonusCombat": null },
+ { "id": "bracelet_dore", "nom": "Bracelet doré d'Amina", "emplacement": "poignet", "categorie": "cosmetique", "visibleSur": ["amina"], "couleur": "#e8b84b", "bonusCombat": null },
+ { "id": "cape_savane", "nom": "Cape de la Rivière", "emplacement": "dos", "categorie": "cosmetique", "prix": 800, "visibleSur": ["kofi", "amina"], "couleur": "#2a8aa8" },
+ { "id": "chapeau_baobab", "nom": "Chapeau de paille du Baobab", "emplacement": "tete", "categorie": "cosmetique", "prix": 600, "visibleSur": ["kofi", "amina"], "couleur": "#e0c070" },
+ { "id": "sac_wax", "nom": "Sac wax de Soleilna", "emplacement": "dos", "categorie": "cosmetique", "prix": 700, "visibleSur": ["kofi", "amina"], "couleur": "#d84a2a" },
+ { "id": "bracelet_titan", "nom": "Bracelet Titanesque d'Afikala", "emplacement": "poignet", "categorie": "objet_boost", "deblocage": "badge_courant", "activeMecanique": "forme_titanesque", "couleur": "#ff5a3a" }
+]

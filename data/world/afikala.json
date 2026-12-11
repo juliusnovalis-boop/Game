@@ -1,0 +1,1017 @@
+{
+ "meta": {
+  "region": "afikala",
+  "continent": "Afrique",
+  "depart": "afi_soleilna",
+  "arrivee": "afi_soleilna",
+  "trainer": "Éclaireur",
+  "bounds": {
+   "w": 0.9553,
+   "h": 1
+  },
+  "silhouette": [
+   [
+    0.1613,
+    0.0195
+   ],
+   [
+    0.2155,
+    0.0292
+   ],
+   [
+    0.2851,
+    0.0056
+   ],
+   [
+    0.3866,
+    0
+   ],
+   [
+    0.3977,
+    0.0278
+   ],
+   [
+    0.3838,
+    0.0459
+   ],
+   [
+    0.4547,
+    0.0682
+   ],
+   [
+    0.5187,
+    0.096
+   ],
+   [
+    0.5228,
+    0.0709
+   ],
+   [
+    0.5631,
+    0.064
+   ],
+   [
+    0.5937,
+    0.0779
+   ],
+   [
+    0.6466,
+    0.0876
+   ],
+   [
+    0.6925,
+    0.0821
+   ],
+   [
+    0.6966,
+    0.1015
+   ],
+   [
+    0.7147,
+    0.1363
+   ],
+   [
+    0.737,
+    0.1836
+   ],
+   [
+    0.762,
+    0.2462
+   ],
+   [
+    0.7884,
+    0.3004
+   ],
+   [
+    0.8204,
+    0.3338
+   ],
+   [
+    0.844,
+    0.3547
+   ],
+   [
+    0.8621,
+    0.37
+   ],
+   [
+    0.9108,
+    0.3616
+   ],
+   [
+    0.9553,
+    0.3533
+   ],
+   [
+    0.9497,
+    0.3755
+   ],
+   [
+    0.9247,
+    0.427
+   ],
+   [
+    0.9052,
+    0.4687
+   ],
+   [
+    0.876,
+    0.4965
+   ],
+   [
+    0.8385,
+    0.5313
+   ],
+   [
+    0.8065,
+    0.5549
+   ],
+   [
+    0.7898,
+    0.5939
+   ],
+   [
+    0.7954,
+    0.6356
+   ],
+   [
+    0.8065,
+    0.6704
+   ],
+   [
+    0.8079,
+    0.7232
+   ],
+   [
+    0.7578,
+    0.7719
+   ],
+   [
+    0.73,
+    0.8025
+   ],
+   [
+    0.737,
+    0.8512
+   ],
+   [
+    0.7022,
+    0.8762
+   ],
+   [
+    0.6994,
+    0.9138
+   ],
+   [
+    0.6744,
+    0.9416
+   ],
+   [
+    0.6396,
+    0.9736
+   ],
+   [
+    0.5979,
+    0.9903
+   ],
+   [
+    0.5284,
+    1
+   ],
+   [
+    0.4992,
+    0.993
+   ],
+   [
+    0.4922,
+    0.9485
+   ],
+   [
+    0.4547,
+    0.8929
+   ],
+   [
+    0.445,
+    0.8303
+   ],
+   [
+    0.4171,
+    0.7677
+   ],
+   [
+    0.4283,
+    0.6912
+   ],
+   [
+    0.4352,
+    0.6356
+   ],
+   [
+    0.413,
+    0.5869
+   ],
+   [
+    0.3727,
+    0.5313
+   ],
+   [
+    0.3768,
+    0.4645
+   ],
+   [
+    0.3643,
+    0.4548
+   ],
+   [
+    0.3268,
+    0.4576
+   ],
+   [
+    0.2851,
+    0.4312
+   ],
+   [
+    0.2225,
+    0.4478
+   ],
+   [
+    0.1808,
+    0.4451
+   ],
+   [
+    0.139,
+    0.4562
+   ],
+   [
+    0.0862,
+    0.4228
+   ],
+   [
+    0.0584,
+    0.3978
+   ],
+   [
+    0.0348,
+    0.3644
+   ],
+   [
+    0.0097,
+    0.3282
+   ],
+   [
+    0,
+    0.3018
+   ],
+   [
+    0.0153,
+    0.2462
+   ],
+   [
+    0.0097,
+    0.2184
+   ],
+   [
+    0.0417,
+    0.1558
+   ],
+   [
+    0.0626,
+    0.1307
+   ],
+   [
+    0.1043,
+    0.1071
+   ],
+   [
+    0.1085,
+    0.0834
+   ],
+   [
+    0.121,
+    0.0556
+   ],
+   [
+    0.1488,
+    0.0417
+   ]
+  ],
+  "islands": [
+   [
+    [
+     0.9288,
+     0.6857
+    ],
+    [
+     0.9441,
+     0.7316
+    ],
+    [
+     0.9344,
+     0.7663
+    ],
+    [
+     0.9149,
+     0.8164
+    ],
+    [
+     0.8996,
+     0.8637
+    ],
+    [
+     0.8718,
+     0.872
+    ],
+    [
+     0.8524,
+     0.8456
+    ],
+    [
+     0.8607,
+     0.7983
+    ],
+    [
+     0.8552,
+     0.7538
+    ],
+    [
+     0.883,
+     0.7357
+    ],
+    [
+     0.9038,
+     0.7232
+    ],
+    [
+     0.9163,
+     0.7024
+    ]
+   ]
+  ]
+ },
+ "towns": [
+  {
+   "id": "afi_soleilna",
+   "nom": "Village Soleilna",
+   "kind": "depart",
+   "pos": {
+    "x": 0.2225,
+    "z": 0.3853
+   },
+   "biome": "savane",
+   "nurse": true,
+   "shop": true,
+   "depart": true
+  },
+  {
+   "id": "afi_cite_djembe",
+   "nom": "Cité Djembé",
+   "kind": "ville",
+   "pos": {
+    "x": 0.153,
+    "z": 0.3227
+   },
+   "biome": "savane",
+   "gymId": "gym_afikala_1",
+   "shop": true
+  },
+  {
+   "id": "afi_bourgade_termitia",
+   "nom": "Bourgade Termitia",
+   "kind": "ville",
+   "pos": {
+    "x": 0.2851,
+    "z": 0.3366
+   },
+   "biome": "savane",
+   "gymId": "gym_afikala_2",
+   "nurse": true
+  },
+  {
+   "id": "afi_ville_fluviana",
+   "nom": "Ville Fluviana",
+   "kind": "port",
+   "pos": {
+    "x": 0.7022,
+    "z": 0.5382
+   },
+   "biome": "lac",
+   "gymId": "gym_afikala_3",
+   "shop": true
+  },
+  {
+   "id": "afi_foret_baobabia",
+   "nom": "Forêt de Baobabia",
+   "kind": "nature",
+   "pos": {
+    "x": 0.5214,
+    "z": 0.5104
+   },
+   "biome": "foret",
+   "gymId": "gym_afikala_4",
+   "nurse": true
+  },
+  {
+   "id": "afi_plateau_masakara",
+   "nom": "Plateau Masakara",
+   "kind": "ville",
+   "pos": {
+    "x": 0.6327,
+    "z": 0.7677
+   },
+   "biome": "montagne",
+   "gymId": "gym_afikala_5",
+   "shop": true
+  },
+  {
+   "id": "afi_village_espritva",
+   "nom": "Village Espritva",
+   "kind": "village",
+   "pos": {
+    "x": 0.7717,
+    "z": 0.42
+   },
+   "biome": "foret",
+   "gymId": "gym_afikala_6",
+   "nurse": true
+  },
+  {
+   "id": "afi_oasis_mirajin",
+   "nom": "Oasis Mirajin",
+   "kind": "oasis",
+   "pos": {
+    "x": 0.4102,
+    "z": 0.1697
+   },
+   "biome": "desert",
+   "gymId": "gym_afikala_7",
+   "shop": true
+  },
+  {
+   "id": "afi_cap_esperance",
+   "nom": "Cap Espérance",
+   "kind": "cap",
+   "pos": {
+    "x": 0.5075,
+    "z": 0.9833
+   },
+   "biome": "cote",
+   "gymId": "gym_afikala_8",
+   "nurse": true
+  },
+  {
+   "id": "afi_mont_kilimanjaro",
+   "nom": "Mont Kilimanjaro",
+   "kind": "ligue",
+   "pos": {
+    "x": 0.7634,
+    "z": 0.5605
+   },
+   "biome": "montagne",
+   "nurse": true,
+   "ligue": true
+  }
+ ],
+ "arenas": [
+  {
+   "gymId": "gym_afikala_1",
+   "town": "afi_cite_djembe",
+   "pos": {
+    "x": 0.153,
+    "z": 0.3227
+   },
+   "batiment": "Hutte-tambour géante",
+   "sallePuzzle": "Arène musicale : puzzles rythmiques",
+   "chef": "BAYO"
+  },
+  {
+   "gymId": "gym_afikala_2",
+   "town": "afi_bourgade_termitia",
+   "pos": {
+    "x": 0.2851,
+    "z": 0.3366
+   },
+   "batiment": "Termitière-cathédrale",
+   "sallePuzzle": "Termitière géante : labyrinthe de tunnels",
+   "chef": "NALA"
+  },
+  {
+   "gymId": "gym_afikala_3",
+   "town": "afi_ville_fluviana",
+   "pos": {
+    "x": 0.7022,
+    "z": 0.5382
+   },
+   "batiment": "Arène flottante sur radeaux",
+   "sallePuzzle": "Arène flottante : combats sur des radeaux",
+   "chef": "MARIAME"
+  },
+  {
+   "gymId": "gym_afikala_4",
+   "town": "afi_foret_baobabia",
+   "pos": {
+    "x": 0.5214,
+    "z": 0.5104
+   },
+   "batiment": "Plates-formes des canopées",
+   "sallePuzzle": "Arène dans les canopées : grimper d'arbre en arbre",
+   "chef": "KWAME"
+  },
+  {
+   "gymId": "gym_afikala_5",
+   "town": "afi_plateau_masakara",
+   "pos": {
+    "x": 0.6327,
+    "z": 0.7677
+   },
+   "batiment": "Cratère aux plateformes de lave",
+   "sallePuzzle": "Cratère volcanique : plateformes au-dessus de la lave",
+   "chef": "ZUBERI"
+  },
+  {
+   "gymId": "gym_afikala_6",
+   "town": "afi_village_espritva",
+   "pos": {
+    "x": 0.7717,
+    "z": 0.42
+   },
+   "batiment": "Village des masques mouvants",
+   "sallePuzzle": "Village de nuit : illusions et masques qui bougent",
+   "chef": "SANAA"
+  },
+  {
+   "gymId": "gym_afikala_7",
+   "town": "afi_oasis_mirajin",
+   "pos": {
+    "x": 0.4102,
+    "z": 0.1697
+   },
+   "batiment": "Temple de sable",
+   "sallePuzzle": "Temple de sable : tempêtes et illusions",
+   "chef": "TARIQ"
+  },
+  {
+   "gymId": "gym_afikala_8",
+   "town": "afi_cap_esperance",
+   "pos": {
+    "x": 0.5075,
+    "z": 0.9833
+   },
+   "batiment": "Colisée antique",
+   "sallePuzzle": "Colisée antique : épreuves de courage",
+   "chef": "MANDÉLA"
+  }
+ ],
+ "centers": [
+  {
+   "townId": "afi_soleilna",
+   "infirmier": "Amara",
+   "assistant": "guerilion"
+  },
+  {
+   "townId": "afi_bourgade_termitia",
+   "infirmier": "Amara",
+   "assistant": "guerilion"
+  },
+  {
+   "townId": "afi_foret_baobabia",
+   "infirmier": "Amara",
+   "assistant": "guerilion"
+  },
+  {
+   "townId": "afi_village_espritva",
+   "infirmier": "Amara",
+   "assistant": "guerilion"
+  },
+  {
+   "townId": "afi_cap_esperance",
+   "infirmier": "Amara",
+   "assistant": "guerilion"
+  },
+  {
+   "townId": "afi_mont_kilimanjaro",
+   "infirmier": "Amara",
+   "assistant": "guerilion"
+  }
+ ],
+ "routes": [
+  {
+   "id": "afi_r_soleilna__cite_djembe",
+   "nom": "Route 1",
+   "de": "afi_soleilna",
+   "vers": "afi_cite_djembe",
+   "biome": "savane",
+   "niveau": [
+    2,
+    7
+   ],
+   "rencontres": [
+    [
+     "zebrillon",
+     5,
+     1
+    ],
+    [
+     "ancetron",
+     4,
+     1
+    ],
+    [
+     "baobabrute",
+     3,
+     1
+    ],
+    [
+     "buffleguerre",
+     2,
+     2
+    ],
+    [
+     "cameleolia",
+     1,
+     4
+    ]
+   ],
+   "dresseurs": 1,
+   "grunt": true
+  },
+  {
+   "id": "afi_r_cite_djembe__bourgade_termitia",
+   "nom": "Route 2",
+   "de": "afi_cite_djembe",
+   "vers": "afi_bourgade_termitia",
+   "biome": "savane",
+   "niveau": [
+    7,
+    13
+   ],
+   "rencontres": [
+    [
+     "buffleguerre",
+     5,
+     1
+    ],
+    [
+     "cameleolia",
+     4,
+     3
+    ],
+    [
+     "fennecsable",
+     3,
+     5
+    ],
+    [
+     "girafonie",
+     2,
+     7
+    ],
+    [
+     "gorilliane",
+     1,
+     9
+    ]
+   ],
+   "dresseurs": 2
+  },
+  {
+   "id": "afi_r_bourgade_termitia__oasis_mirajin",
+   "nom": "Route 3",
+   "de": "afi_bourgade_termitia",
+   "vers": "afi_oasis_mirajin",
+   "biome": "savane",
+   "niveau": [
+    38,
+    44
+   ],
+   "rencontres": [
+    [
+     "gorilliane",
+     5,
+     32
+    ],
+    [
+     "guerilion",
+     4,
+     34
+    ],
+    [
+     "orchideadly",
+     3,
+     36
+    ],
+    [
+     "rattamba",
+     2,
+     38
+    ],
+    [
+     "roccadune",
+     1,
+     40
+    ]
+   ],
+   "dresseurs": 3
+  },
+  {
+   "id": "afi_r_bourgade_termitia__foret_baobabia",
+   "nom": "Route 4",
+   "de": "afi_bourgade_termitia",
+   "vers": "afi_foret_baobabia",
+   "biome": "savane",
+   "niveau": [
+    20,
+    26
+   ],
+   "rencontres": [
+    [
+     "orchideadly",
+     5,
+     14
+    ],
+    [
+     "rattamba",
+     4,
+     16
+    ],
+    [
+     "roccadune",
+     3,
+     18
+    ],
+    [
+     "scarasable",
+     2,
+     20
+    ],
+    [
+     "scorpiodune",
+     1,
+     22
+    ]
+   ],
+   "dresseurs": 1,
+   "admin": "aridus"
+  },
+  {
+   "id": "afi_r_foret_baobabia__ville_fluviana",
+   "nom": "Route 5",
+   "de": "afi_foret_baobabia",
+   "vers": "afi_ville_fluviana",
+   "biome": "foret",
+   "niveau": [
+    20,
+    26
+   ],
+   "rencontres": [
+    [
+     "gorilliane",
+     5,
+     14
+    ],
+    [
+     "orchideadly",
+     4,
+     16
+    ],
+    [
+     "scarabor",
+     3,
+     18
+    ],
+    [
+     "scarasable",
+     2,
+     20
+    ],
+    [
+     "termitelle",
+     1,
+     22
+    ]
+   ],
+   "dresseurs": 2
+  },
+  {
+   "id": "afi_r_ville_fluviana__village_espritva",
+   "nom": "Route 6",
+   "de": "afi_ville_fluviana",
+   "vers": "afi_village_espritva",
+   "biome": "foret",
+   "niveau": [
+    32,
+    38
+   ],
+   "rencontres": [
+    [
+     "termitelle",
+     5,
+     26
+    ],
+    [
+     "frondeleon",
+     4,
+     28
+    ],
+    [
+     "termitron",
+     3,
+     30
+    ],
+    [
+     "baobabrute",
+     2,
+     32
+    ],
+    [
+     "cameleolia",
+     1,
+     34
+    ]
+   ],
+   "dresseurs": 3
+  },
+  {
+   "id": "afi_r_ville_fluviana__mont_kilimanjaro",
+   "nom": "Route 7",
+   "de": "afi_ville_fluviana",
+   "vers": "afi_mont_kilimanjaro",
+   "biome": "lac",
+   "niveau": [
+    49,
+    53
+   ],
+   "rencontres": [
+    [
+     "tigrabranche",
+     5,
+     43
+    ],
+    [
+     "voltik",
+     4,
+     45
+    ],
+    [
+     "frondeleon",
+     3,
+     47
+    ],
+    [
+     "marehippo",
+     2,
+     49
+    ],
+    [
+     "baobabrute",
+     1,
+     51
+    ]
+   ],
+   "dresseurs": 1
+  },
+  {
+   "id": "afi_r_foret_baobabia__plateau_masakara",
+   "nom": "Route 8",
+   "de": "afi_foret_baobabia",
+   "vers": "afi_plateau_masakara",
+   "biome": "montagne",
+   "niveau": [
+    26,
+    32
+   ],
+   "rencontres": [
+    [
+     "scorpiodune",
+     5,
+     20
+    ],
+    [
+     "serpedune",
+     4,
+     22
+    ],
+    [
+     "zuluguerr",
+     3,
+     24
+    ],
+    [
+     "aiglemartial",
+     2,
+     26
+    ],
+    [
+     "baobabrute",
+     1,
+     28
+    ]
+   ],
+   "dresseurs": 2,
+   "admin": "sirocca"
+  },
+  {
+   "id": "afi_r_plateau_masakara__cap_esperance",
+   "nom": "Route 9",
+   "de": "afi_plateau_masakara",
+   "vers": "afi_cap_esperance",
+   "biome": "montagne",
+   "niveau": [
+    41,
+    47
+   ],
+   "rencontres": [
+    [
+     "lionbataille",
+     5,
+     35
+    ],
+    [
+     "pelicanor",
+     4,
+     37
+    ],
+    [
+     "rhinovolcan",
+     3,
+     39
+    ],
+    [
+     "roccadune",
+     2,
+     41
+    ],
+    [
+     "scarasable",
+     1,
+     43
+    ]
+   ],
+   "dresseurs": 3
+  },
+  {
+   "id": "afi_r_plateau_masakara__mont_kilimanjaro",
+   "nom": "Route 10",
+   "de": "afi_plateau_masakara",
+   "vers": "afi_mont_kilimanjaro",
+   "biome": "montagne",
+   "niveau": [
+    49,
+    53
+   ],
+   "rencontres": [
+    [
+     "flamingrage",
+     5,
+     43
+    ],
+    [
+     "gorilliane",
+     4,
+     45
+    ],
+    [
+     "lionbataille",
+     3,
+     47
+    ],
+    [
+     "pelicanor",
+     2,
+     49
+    ],
+    [
+     "rhinovolcan",
+     1,
+     51
+    ]
+   ],
+   "dresseurs": 1
+  }
+ ],
+ "hideouts": [
+  {
+   "team": "Team Poussière",
+   "loc": "afi_repaire",
+   "nom": "Temple Enfoui du Saheln",
+   "boss": "SEKHMET",
+   "attach": "afi_oasis_mirajin",
+   "pos": {
+    "x": 0.445,
+    "z": 0.1349
+   },
+   "admins": [
+    "ARIDUS",
+    "SIROCCA"
+   ]
+  }
+ ],
+ "sanctuary": {
+  "loc": "afi_sanctuaire",
+  "nom": "Sanctuaire du Soleil",
+  "attach": "afi_mont_kilimanjaro",
+  "pos": {
+   "x": 0.7995,
+   "z": 0.5313
+  }
+ }
+}

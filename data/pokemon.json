@@ -1,0 +1,5047 @@
+[
+ {
+  "id": "flambaobab",
+  "nom": "FLAMBAOBAB",
+  "region": "afikala",
+  "types": [
+   "feu"
+  ],
+  "stats": {
+   "pv": 53,
+   "attaque": 34,
+   "defense": 47,
+   "attaqueSpeciale": 76,
+   "defenseSpeciale": 53,
+   "vitesse": 53
+  },
+  "arch": "sprout",
+  "pal": [
+   "#a8642c",
+   "#ffd9a0",
+   "#ff5a1f",
+   "#3a2012"
+  ],
+  "scale": 1,
+  "tail": "flame",
+  "extras": [
+   "tuft"
+  ],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "brulacacia",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Ce petit être porte une graine de baobab brûlante sur la tête. Il réchauffe ses amis lors des nuits fraîches de la savane.",
+  "boosts": {
+   "ascendance": {
+    "nomForme": "BRÛLACACIA ÉVEILLÉE",
+    "mult": {
+     "atk": 1.3,
+     "spe": 1.2
+    }
+   }
+  }
+ },
+ {
+  "id": "brulacacia",
+  "nom": "BRÛLACACIA",
+  "region": "afikala",
+  "types": [
+   "feu",
+   "savane"
+  ],
+  "stats": {
+   "pv": 71,
+   "attaque": 46,
+   "defense": 64,
+   "attaqueSpeciale": 103,
+   "defenseSpeciale": 71,
+   "vitesse": 71
+  },
+  "arch": "sprout",
+  "pal": [
+   "#8a5a2a",
+   "#f2d39a",
+   "#ff7a24",
+   "#2a1a0e"
+  ],
+  "scale": 1.25,
+  "tail": "flame",
+  "extras": [
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "infernobaobab",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Un acacia adolescent dont les branches s'enflamment.",
+  "boosts": {}
+ },
+ {
+  "id": "infernobaobab",
+  "nom": "INFERNOBAOBAB",
+  "region": "afikala",
+  "types": [
+   "feu",
+   "savane"
+  ],
+  "stats": {
+   "pv": 89,
+   "attaque": 58,
+   "defense": 80,
+   "attaqueSpeciale": 129,
+   "defenseSpeciale": 89,
+   "vitesse": 89
+  },
+  "arch": "sprout",
+  "pal": [
+   "#6e4420",
+   "#e8c080",
+   "#ff4a14",
+   "#1e1208"
+  ],
+  "scale": 1.65,
+  "tail": "flame",
+  "extras": [
+   "mane",
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Un colosse végétal en flammes éternelles. Les tribus anciennes le vénéraient comme gardien du feu sacré.",
+  "boosts": {
+   "ascendance": {
+    "nomForme": "INFERNOBAOBAB ÉVEILLÉ",
+    "mult": {
+     "spa": 1.3,
+     "spe": 1.25
+    }
+   },
+   "masqueveil": {
+    "typeAjoute": "ancetre"
+   }
+  }
+ },
+ {
+  "id": "cameleolia",
+  "nom": "CAMÉLÉOLIA",
+  "region": "afikala",
+  "types": [
+   "plante"
+  ],
+  "stats": {
+   "pv": 45,
+   "attaque": 53,
+   "defense": 42,
+   "attaqueSpeciale": 53,
+   "defenseSpeciale": 42,
+   "vitesse": 81
+  },
+  "arch": "lizard",
+  "pal": [
+   "#6cc04a",
+   "#e8ffb0",
+   "#ff7aa8",
+   "#2a4a2a"
+  ],
+  "scale": 1,
+  "tail": "leaf",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "frondeleon",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Il se camoufle dans la végétation de la forêt équatoriale. Sa peau change de couleur selon son humeur.",
+  "boosts": {}
+ },
+ {
+  "id": "frondeleon",
+  "nom": "FRONDÉLÉON",
+  "region": "afikala",
+  "types": [
+   "plante",
+   "normal"
+  ],
+  "stats": {
+   "pv": 60,
+   "attaque": 71,
+   "defense": 57,
+   "attaqueSpeciale": 71,
+   "defenseSpeciale": 57,
+   "vitesse": 110
+  },
+  "arch": "lizard",
+  "pal": [
+   "#4fa044",
+   "#d8f0a0",
+   "#ff7aa8",
+   "#1e3a22"
+  ],
+  "scale": 1.25,
+  "tail": "leaf",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "junglemorphe",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Un caméléon plus grand recouvert de lianes.",
+  "boosts": {}
+ },
+ {
+  "id": "junglemorphe",
+  "nom": "JUNGLÉMORPHE",
+  "region": "afikala",
+  "types": [
+   "plante",
+   "ancetre"
+  ],
+  "stats": {
+   "pv": 89,
+   "attaque": 58,
+   "defense": 80,
+   "attaqueSpeciale": 129,
+   "defenseSpeciale": 89,
+   "vitesse": 89
+  },
+  "arch": "lizard",
+  "pal": [
+   "#2f7a3a",
+   "#b8e890",
+   "#b46cff",
+   "#143a1c"
+  ],
+  "scale": 1.55,
+  "tail": "leaf",
+  "extras": [
+   "crest"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Maître du camouflage absolu. On dit qu'il protège les esprits de la forêt.",
+  "boosts": {
+   "masqueveil": {
+    "typeAjoute": "ancetre"
+   }
+  }
+ },
+ {
+  "id": "hippotide",
+  "nom": "HIPPOTIDE",
+  "region": "afikala",
+  "types": [
+   "eau"
+  ],
+  "stats": {
+   "pv": 76,
+   "attaque": 46,
+   "defense": 66,
+   "attaqueSpeciale": 36,
+   "defenseSpeciale": 61,
+   "vitesse": 30
+  },
+  "arch": "hippo",
+  "pal": [
+   "#5aa8e8",
+   "#e0f4ff",
+   "#3a7ad0",
+   "#1a3a6a"
+  ],
+  "scale": 1,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "marehippo",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Ce petit hippopotame aquatique adore jouer dans les rivières. Il crache des jets d'eau en riant.",
+  "boosts": {}
+ },
+ {
+  "id": "marehippo",
+  "nom": "MARÉHIPPO",
+  "region": "afikala",
+  "types": [
+   "eau",
+   "sol"
+  ],
+  "stats": {
+   "pv": 103,
+   "attaque": 62,
+   "defense": 89,
+   "attaqueSpeciale": 48,
+   "defenseSpeciale": 82,
+   "vitesse": 41
+  },
+  "arch": "hippo",
+  "pal": [
+   "#3f86d0",
+   "#d0eaff",
+   "#2a5ab0",
+   "#10284e"
+  ],
+  "scale": 1.3,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "tsunamphibe",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Un hippopotame adolescent aux motifs de vagues.",
+  "boosts": {}
+ },
+ {
+  "id": "tsunamphibe",
+  "nom": "TSUNAMPHIBE",
+  "region": "afikala",
+  "types": [
+   "eau",
+   "sable"
+  ],
+  "stats": {
+   "pv": 129,
+   "attaque": 78,
+   "defense": 112,
+   "attaqueSpeciale": 60,
+   "defenseSpeciale": 104,
+   "vitesse": 52
+  },
+  "arch": "hippo",
+  "pal": [
+   "#2a62c0",
+   "#c0e0f8",
+   "#d8b868",
+   "#0e2044"
+  ],
+  "scale": 1.7,
+  "tail": null,
+  "extras": [
+   "shell"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "D'une puissance colossale, il peut provoquer des raz-de-marée en chargeant.",
+  "boosts": {}
+ },
+ {
+  "id": "soleonix",
+  "nom": "SOLEONIX",
+  "region": "afikala",
+  "types": [
+   "feu",
+   "solaire"
+  ],
+  "stats": {
+   "pv": 103,
+   "attaque": 124,
+   "defense": 93,
+   "attaqueSpeciale": 124,
+   "defenseSpeciale": 93,
+   "vitesse": 113
+  },
+  "arch": "cat",
+  "pal": [
+   "#f2a22a",
+   "#fff0b0",
+   "#ff7a14",
+   "#5a2a0a"
+  ],
+  "scale": 2.1,
+  "tail": "flame",
+  "extras": [
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Incarnation du soleil africain. Sa crinière est un véritable astre en fusion.",
+  "boosts": {}
+ },
+ {
+  "id": "lunafrika",
+  "nom": "LUNAFRIKA",
+  "region": "afikala",
+  "types": [
+   "tenebres",
+   "ancetre"
+  ],
+  "stats": {
+   "pv": 92,
+   "attaque": 108,
+   "defense": 87,
+   "attaqueSpeciale": 108,
+   "defenseSpeciale": 87,
+   "vitesse": 168
+  },
+  "arch": "cat",
+  "pal": [
+   "#2a2240",
+   "#5b4a8a",
+   "#b46cff",
+   "#12101e"
+  ],
+  "scale": 1.9,
+  "tail": "long",
+  "extras": [
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Gardienne des nuits d'Afrique. Son pelage absorbe la lumière et reflète les étoiles.",
+  "boosts": {
+   "masqueveil": {
+    "typeAjoute": "spectre"
+   }
+  }
+ },
+ {
+  "id": "gaiatitan",
+  "nom": "GAÏATITAN",
+  "region": "afikala",
+  "types": [
+   "sol",
+   "dragon"
+  ],
+  "stats": {
+   "pv": 157,
+   "attaque": 94,
+   "defense": 136,
+   "attaqueSpeciale": 73,
+   "defenseSpeciale": 126,
+   "vitesse": 63
+  },
+  "arch": "beast",
+  "pal": [
+   "#8a7a5a",
+   "#d8c8a0",
+   "#5ad0b0",
+   "#4a3e2a"
+  ],
+  "scale": 2.3,
+  "tail": null,
+  "extras": [
+   "crystals",
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Créature primordiale qui aurait façonné le continent.",
+  "boosts": {}
+ },
+ {
+  "id": "rattamba",
+  "nom": "RATTAMBA",
+  "region": "afikala",
+  "types": [
+   "normal",
+   "sonore"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "fox",
+  "pal": [
+   "#b8946a",
+   "#f0e0c0",
+   "#e8742a",
+   "#3a2a1a"
+  ],
+  "scale": 1,
+  "tail": "long",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type normal/sonore que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "girafonie",
+  "nom": "GIRAFONIE",
+  "region": "afikala",
+  "types": [
+   "normal",
+   "sonore"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 68,
+   "defense": 68,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "beast",
+  "pal": [
+   "#e8b84b",
+   "#fff0c0",
+   "#8a4a1a",
+   "#4a3010"
+  ],
+  "scale": 1.25,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type normal/sonore que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "termitelle",
+  "nom": "TERMITELLE",
+  "region": "afikala",
+  "types": [
+   "insecte"
+  ],
+  "stats": {
+   "pv": 60,
+   "attaque": 49,
+   "defense": 81,
+   "attaqueSpeciale": 38,
+   "defenseSpeciale": 65,
+   "vitesse": 38
+  },
+  "arch": "bug",
+  "pal": [
+   "#c8a070",
+   "#f0d8b0",
+   "#8a6a40",
+   "#3a2a18"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "termitron",
+    "niveau": 18
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type insecte que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "termitron",
+  "nom": "TERMITRON",
+  "region": "afikala",
+  "types": [
+   "insecte",
+   "sol"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "bug",
+  "pal": [
+   "#9a7a4a",
+   "#d8c090",
+   "#6a4a2a",
+   "#3a2a18"
+  ],
+  "scale": 1.2,
+  "tail": null,
+  "extras": [
+   "spikes"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type insecte/sol que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "scarabor",
+  "nom": "SCARABOR",
+  "region": "afikala",
+  "types": [
+   "insecte",
+   "acier"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "bug",
+  "pal": [
+   "#d0a820",
+   "#fff0a0",
+   "#9aa0b0",
+   "#4a4a3a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type insecte/acier que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "caimanox",
+  "nom": "CAÏMANOX",
+  "region": "afikala",
+  "types": [
+   "eau",
+   "tenebres"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "lizard",
+  "pal": [
+   "#3a6a4a",
+   "#c8d8a0",
+   "#2a2a3a",
+   "#1a2a1a"
+  ],
+  "scale": 1.2,
+  "tail": "long",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type eau/tenebres que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "tigrabranche",
+  "nom": "TIGRABRANCHE",
+  "region": "afikala",
+  "types": [
+   "eau",
+   "acier"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "cat",
+  "pal": [
+   "#6a90b0",
+   "#e0f0ff",
+   "#c0c8d8",
+   "#2a3a50"
+  ],
+  "scale": 1,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type eau/acier que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "gorilliane",
+  "nom": "GORILLIANE",
+  "region": "afikala",
+  "types": [
+   "plante",
+   "combat"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "beast",
+  "pal": [
+   "#2f5a3a",
+   "#8aa86a",
+   "#7ac74c",
+   "#1a2a1a"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type plante/combat que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "baobabrute",
+  "nom": "BAOBABRUTE",
+  "region": "afikala",
+  "types": [
+   "plante",
+   "roche"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "golem",
+  "pal": [
+   "#8a6a4a",
+   "#c8a878",
+   "#5a9a3a",
+   "#4a3a2a"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [
+   "bulb"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type plante/roche que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "orchideadly",
+  "nom": "ORCHIDÉADLY",
+  "region": "afikala",
+  "types": [
+   "plante",
+   "poison"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "sprout",
+  "pal": [
+   "#9a4a9a",
+   "#ffd0f0",
+   "#ff7aa8",
+   "#3a1a3a"
+  ],
+  "scale": 1,
+  "tail": "puff",
+  "extras": [
+   "bulb"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type plante/poison que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "hyenalave",
+  "nom": "HYÉNALAVE",
+  "region": "afikala",
+  "types": [
+   "feu",
+   "tenebres"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "cat",
+  "pal": [
+   "#6a3a2a",
+   "#d8a070",
+   "#ff6a1a",
+   "#2a1008"
+  ],
+  "scale": 1,
+  "tail": "flame",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type feu/tenebres que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "flamingrage",
+  "nom": "FLAMINGRAGE",
+  "region": "afikala",
+  "types": [
+   "feu",
+   "vol"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "bird",
+  "pal": [
+   "#ff6a8a",
+   "#ffd0d8",
+   "#ff9a1a",
+   "#4a1a2a"
+  ],
+  "scale": 1.1,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type feu/vol que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "rhinovolcan",
+  "nom": "RHINOVOLCAN",
+  "region": "afikala",
+  "types": [
+   "feu",
+   "roche"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "beast",
+  "pal": [
+   "#5a4a4a",
+   "#9a8a80",
+   "#ff5a14",
+   "#2a2020"
+  ],
+  "scale": 1.4,
+  "tail": null,
+  "extras": [
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type feu/roche que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "masquespectre",
+  "nom": "MASQUESPECTRE",
+  "region": "afikala",
+  "types": [
+   "spectre",
+   "fee"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "spirit",
+  "pal": [
+   "#e8e0f0",
+   "#fff8ff",
+   "#b46cff",
+   "#4a3a6a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type spectre/fee que l'on rencontre dans la région afikala.",
+  "boosts": {
+   "masqueveil": {
+    "typeAjoute": "ancetre"
+   }
+  }
+ },
+ {
+  "id": "guepombre",
+  "nom": "GUÉPOMBRE",
+  "region": "afikala",
+  "types": [
+   "spectre",
+   "tenebres"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "cat",
+  "pal": [
+   "#2a2a3a",
+   "#5a5a7a",
+   "#e84a8a",
+   "#101018"
+  ],
+  "scale": 1,
+  "tail": "long",
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type spectre/tenebres que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "ancetron",
+  "nom": "ANCÊTRON",
+  "region": "afikala",
+  "types": [
+   "spectre",
+   "normal"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "spirit",
+  "pal": [
+   "#8a7a9a",
+   "#c8b8d8",
+   "#6a4a9a",
+   "#2a2038"
+  ],
+  "scale": 1.25,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type spectre/normal que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "scorpiodune",
+  "nom": "SCORPIODUNE",
+  "region": "afikala",
+  "types": [
+   "sol",
+   "poison"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "bug",
+  "pal": [
+   "#c8a050",
+   "#f0d898",
+   "#8a4aa0",
+   "#4a3a20"
+  ],
+  "scale": 1.2,
+  "tail": null,
+  "extras": [
+   "spikes"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type sol/poison que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "fennecsable",
+  "nom": "FENNECSABLE",
+  "region": "afikala",
+  "types": [
+   "sol",
+   "psy"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "fox",
+  "pal": [
+   "#e8c888",
+   "#fff0d0",
+   "#d84a8a",
+   "#6a4a28"
+  ],
+  "scale": 1,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type sol/psy que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "serpedune",
+  "nom": "SERPEDUNE",
+  "region": "afikala",
+  "types": [
+   "sol",
+   "dragon"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "serpent",
+  "pal": [
+   "#d8b068",
+   "#f8e0a0",
+   "#5aa0d0",
+   "#5a4020"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type sol/dragon que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "scarasable",
+  "nom": "SCARASABLE",
+  "region": "afikala",
+  "types": [
+   "sol",
+   "insecte"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "bug",
+  "pal": [
+   "#c8a868",
+   "#f0e0b0",
+   "#d8882a",
+   "#5a4828"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type sol/insecte que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "zuluguerr",
+  "nom": "ZULUGUERR",
+  "region": "afikala",
+  "types": [
+   "combat",
+   "acier"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#5a4a3a",
+   "#c0b0a0",
+   "#c8d0e0",
+   "#2a2018"
+  ],
+  "scale": 1.2,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type combat/acier que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "buffleguerre",
+  "nom": "BUFFLEGUERRE",
+  "region": "afikala",
+  "types": [
+   "combat",
+   "normal"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "beast",
+  "pal": [
+   "#4a3a30",
+   "#9a8878",
+   "#ffcc44",
+   "#201810"
+  ],
+  "scale": 1.4,
+  "tail": null,
+  "extras": [
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type combat/normal que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "aiglemartial",
+  "nom": "AIGLEMARTIAL",
+  "region": "afikala",
+  "types": [
+   "combat",
+   "vol"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "bird",
+  "pal": [
+   "#6a4a2a",
+   "#fff0d0",
+   "#ffd24a",
+   "#2a1a10"
+  ],
+  "scale": 1.25,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type combat/vol que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "lionbataille",
+  "nom": "LIONBATAILLE",
+  "region": "afikala",
+  "types": [
+   "combat",
+   "feu"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "cat",
+  "pal": [
+   "#c8782a",
+   "#f8d890",
+   "#ff5a14",
+   "#4a2008"
+  ],
+  "scale": 1.4,
+  "tail": "flame",
+  "extras": [
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type combat/feu que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "scorpiroi",
+  "nom": "SCORPIROI",
+  "region": "afikala",
+  "types": [
+   "poison",
+   "tenebres"
+  ],
+  "stats": {
+   "pv": 83,
+   "attaque": 121,
+   "defense": 83,
+   "attaqueSpeciale": 54,
+   "defenseSpeciale": 75,
+   "vitesse": 83
+  },
+  "arch": "bug",
+  "pal": [
+   "#3a2a4a",
+   "#6a5a8a",
+   "#e8c040",
+   "#18101e"
+  ],
+  "scale": 1.7,
+  "tail": null,
+  "extras": [
+   "spikes",
+   "horns"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 190,
+  "description": "Créature de type poison/tenebres que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "roccadune",
+  "nom": "ROCCADUNE",
+  "region": "afikala",
+  "types": [
+   "sol",
+   "roche"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "golem",
+  "pal": [
+   "#a89060",
+   "#d8c890",
+   "#e8a838",
+   "#4a3a20"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type sol/roche que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "faucontempete",
+  "nom": "FAUCONTEMPÊTE",
+  "region": "afikala",
+  "types": [
+   "vol",
+   "feu"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "bird",
+  "pal": [
+   "#b86a3a",
+   "#f0d0a0",
+   "#ff7a1a",
+   "#3a2010"
+  ],
+  "scale": 1.2,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type vol/feu que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "guerilion",
+  "nom": "GUÉRILION",
+  "region": "afikala",
+  "types": [
+   "normal",
+   "fee"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "cat",
+  "pal": [
+   "#f0d8a0",
+   "#ffffff",
+   "#ff8fcf",
+   "#6a4a2a"
+  ],
+  "scale": 1.2,
+  "tail": null,
+  "extras": [
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type normal/fee que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "zebrillon",
+  "nom": "ZÉBRILLON",
+  "region": "afikala",
+  "types": [
+   "normal",
+   "savane"
+  ],
+  "stats": {
+   "pv": 47,
+   "attaque": 55,
+   "defense": 44,
+   "attaqueSpeciale": 55,
+   "defenseSpeciale": 44,
+   "vitesse": 85
+  },
+  "arch": "fox",
+  "pal": [
+   "#f0f0f0",
+   "#ffffff",
+   "#2a2a2a",
+   "#2a2a2a"
+  ],
+  "scale": 1,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type normal/savane que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "pelicanor",
+  "nom": "PÉLICANOR",
+  "region": "afikala",
+  "types": [
+   "eau",
+   "vol"
+  ],
+  "stats": {
+   "pv": 55,
+   "attaque": 36,
+   "defense": 50,
+   "attaqueSpeciale": 80,
+   "defenseSpeciale": 55,
+   "vitesse": 55
+  },
+  "arch": "bird",
+  "pal": [
+   "#e8f0f8",
+   "#ffffff",
+   "#ff9a3a",
+   "#4a5a6a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type eau/vol que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "dunelynx",
+  "nom": "DUNELYNX",
+  "region": "afikala",
+  "types": [
+   "sable"
+  ],
+  "stats": {
+   "pv": 55,
+   "attaque": 80,
+   "defense": 55,
+   "attaqueSpeciale": 36,
+   "defenseSpeciale": 50,
+   "vitesse": 55
+  },
+  "arch": "cat",
+  "pal": [
+   "#e0c890",
+   "#fff0d0",
+   "#c89a50",
+   "#4a3a20"
+  ],
+  "scale": 1,
+  "tail": "long",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type sable que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "coyotflamme",
+  "nom": "COYOTFLAMME",
+  "region": "ameritopia",
+  "types": [
+   "feu"
+  ],
+  "stats": {
+   "pv": 45,
+   "attaque": 53,
+   "defense": 42,
+   "attaqueSpeciale": 53,
+   "defenseSpeciale": 42,
+   "vitesse": 81
+  },
+  "arch": "fox",
+  "pal": [
+   "#c8783a",
+   "#f0d0a0",
+   "#ff5a1f",
+   "#3a1a0a"
+  ],
+  "scale": 1,
+  "tail": "flame",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "coyotbrasier",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un coyote des plaines dont la queue s'embrase au crépuscule.",
+  "boosts": {}
+ },
+ {
+  "id": "coyotbrasier",
+  "nom": "COYOTBRASIER",
+  "region": "ameritopia",
+  "types": [
+   "feu"
+  ],
+  "stats": {
+   "pv": 60,
+   "attaque": 71,
+   "defense": 57,
+   "attaqueSpeciale": 71,
+   "defenseSpeciale": 57,
+   "vitesse": 110
+  },
+  "arch": "fox",
+  "pal": [
+   "#b0602a",
+   "#e8c090",
+   "#ff7a24",
+   "#2a1208"
+  ],
+  "scale": 1.25,
+  "tail": "flame",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "coyotinferno",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type feu que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "coyotinferno",
+  "nom": "COYOTINFERNO",
+  "region": "ameritopia",
+  "types": [
+   "feu",
+   "totem"
+  ],
+  "stats": {
+   "pv": 76,
+   "attaque": 89,
+   "defense": 71,
+   "attaqueSpeciale": 89,
+   "defenseSpeciale": 71,
+   "vitesse": 138
+  },
+  "arch": "fox",
+  "pal": [
+   "#8a4a20",
+   "#d8a870",
+   "#ff4a14",
+   "#1e0e06"
+  ],
+  "scale": 1.6,
+  "tail": "flame",
+  "extras": [
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type feu/totem que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "racovert",
+  "nom": "RACOVERT",
+  "region": "ameritopia",
+  "types": [
+   "plante"
+  ],
+  "stats": {
+   "pv": 53,
+   "attaque": 53,
+   "defense": 53,
+   "attaqueSpeciale": 53,
+   "defenseSpeciale": 53,
+   "vitesse": 53
+  },
+  "arch": "sprout",
+  "pal": [
+   "#6a8a5a",
+   "#d8e8b8",
+   "#3f9a3c",
+   "#2a3a2a"
+  ],
+  "scale": 1,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "racolianes",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un raton laveur masqué de lianes.",
+  "boosts": {}
+ },
+ {
+  "id": "racolianes",
+  "nom": "RACOLIANES",
+  "region": "ameritopia",
+  "types": [
+   "plante",
+   "jungle"
+  ],
+  "stats": {
+   "pv": 71,
+   "attaque": 71,
+   "defense": 71,
+   "attaqueSpeciale": 71,
+   "defenseSpeciale": 71,
+   "vitesse": 71
+  },
+  "arch": "sprout",
+  "pal": [
+   "#4a7a4a",
+   "#c8e0a8",
+   "#2fae6a",
+   "#1e2e1e"
+  ],
+  "scale": 1.25,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "sequoiaton",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type plante/jungle que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "sequoiaton",
+  "nom": "SÉQUOIATON",
+  "region": "ameritopia",
+  "types": [
+   "plante",
+   "jungle"
+  ],
+  "stats": {
+   "pv": 96,
+   "attaque": 79,
+   "defense": 132,
+   "attaqueSpeciale": 61,
+   "defenseSpeciale": 105,
+   "vitesse": 61
+  },
+  "arch": "beast",
+  "pal": [
+   "#6a4a2a",
+   "#a88858",
+   "#2fae6a",
+   "#2a1e10"
+  ],
+  "scale": 1.7,
+  "tail": null,
+  "extras": [
+   "bulb",
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type plante/jungle que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "castoreau",
+  "nom": "CASTOREAU",
+  "region": "ameritopia",
+  "types": [
+   "eau"
+  ],
+  "stats": {
+   "pv": 57,
+   "attaque": 46,
+   "defense": 77,
+   "attaqueSpeciale": 36,
+   "defenseSpeciale": 62,
+   "vitesse": 36
+  },
+  "arch": "otter",
+  "pal": [
+   "#8a6a4a",
+   "#e0c8a0",
+   "#3a8ad0",
+   "#3a2a1a"
+  ],
+  "scale": 1,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "castorbarrage",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un jeune castor qui bâtit des digues en miniature.",
+  "boosts": {}
+ },
+ {
+  "id": "castorbarrage",
+  "nom": "CASTORBARRAGE",
+  "region": "ameritopia",
+  "types": [
+   "eau"
+  ],
+  "stats": {
+   "pv": 77,
+   "attaque": 63,
+   "defense": 105,
+   "attaqueSpeciale": 49,
+   "defenseSpeciale": 84,
+   "vitesse": 49
+  },
+  "arch": "otter",
+  "pal": [
+   "#7a5a3a",
+   "#d0b890",
+   "#3a8ad0",
+   "#2a1e10"
+  ],
+  "scale": 1.3,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "titancastor",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type eau que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "titancastor",
+  "nom": "TITANCASTOR",
+  "region": "ameritopia",
+  "types": [
+   "eau",
+   "industrie"
+  ],
+  "stats": {
+   "pv": 129,
+   "attaque": 78,
+   "defense": 112,
+   "attaqueSpeciale": 60,
+   "defenseSpeciale": 104,
+   "vitesse": 52
+  },
+  "arch": "otter",
+  "pal": [
+   "#6a7a8a",
+   "#c0ccd8",
+   "#4a9ad8",
+   "#202a38"
+  ],
+  "scale": 1.75,
+  "tail": "fin",
+  "extras": [
+   "shell"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type eau/industrie que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "thundereagal",
+  "nom": "THUNDEREAGAL",
+  "region": "ameritopia",
+  "types": [
+   "orage",
+   "vol"
+  ],
+  "stats": {
+   "pv": 92,
+   "attaque": 108,
+   "defense": 87,
+   "attaqueSpeciale": 108,
+   "defenseSpeciale": 87,
+   "vitesse": 168
+  },
+  "arch": "bird",
+  "pal": [
+   "#4a5a7a",
+   "#d8e0f0",
+   "#ffe83a",
+   "#10182a"
+  ],
+  "scale": 2.1,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "L'aigle-tonnerre dont les ailes appellent l'orage sur les plaines.",
+  "boosts": {}
+ },
+ {
+  "id": "quetzacoatl",
+  "nom": "QUETZACOATL",
+  "region": "ameritopia",
+  "types": [
+   "dragon",
+   "totem"
+  ],
+  "stats": {
+   "pv": 103,
+   "attaque": 124,
+   "defense": 93,
+   "attaqueSpeciale": 124,
+   "defenseSpeciale": 93,
+   "vitesse": 113
+  },
+  "arch": "serpent",
+  "pal": [
+   "#2fae6a",
+   "#f0e8b0",
+   "#ff5a3a",
+   "#14402a"
+  ],
+  "scale": 2.1,
+  "tail": null,
+  "extras": [
+   "wings",
+   "crest"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Le serpent à plumes, gardien des vents et des saisons.",
+  "boosts": {}
+ },
+ {
+  "id": "wendimoth",
+  "nom": "WENDIMOTH",
+  "region": "ameritopia",
+  "types": [
+   "boreal",
+   "spectre"
+  ],
+  "stats": {
+   "pv": 157,
+   "attaque": 94,
+   "defense": 136,
+   "attaqueSpeciale": 73,
+   "defenseSpeciale": 126,
+   "vitesse": 63
+  },
+  "arch": "beast",
+  "pal": [
+   "#a8d8e8",
+   "#f0ffff",
+   "#6ee0e8",
+   "#2a4a5a"
+  ],
+  "scale": 2.3,
+  "tail": null,
+  "extras": [
+   "horns",
+   "mane"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Le colosse du Grand Nord, souffle de glace et de brume.",
+  "boosts": {}
+ },
+ {
+  "id": "tanukiflam",
+  "nom": "TANUKIFLAM",
+  "region": "ashikawa",
+  "types": [
+   "feu"
+  ],
+  "stats": {
+   "pv": 53,
+   "attaque": 34,
+   "defense": 47,
+   "attaqueSpeciale": 76,
+   "defenseSpeciale": 53,
+   "vitesse": 53
+  },
+  "arch": "fox",
+  "pal": [
+   "#8a6a4a",
+   "#e8d8b8",
+   "#ff5a1f",
+   "#2a1a10"
+  ],
+  "scale": 1,
+  "tail": "flame",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "tanukiyokai",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un tanuki farceur dont le ventre rebondit comme un tambour.",
+  "boosts": {}
+ },
+ {
+  "id": "tanukiyokai",
+  "nom": "TANUKIYŌKAI",
+  "region": "ashikawa",
+  "types": [
+   "feu",
+   "yokai"
+  ],
+  "stats": {
+   "pv": 71,
+   "attaque": 46,
+   "defense": 64,
+   "attaqueSpeciale": 103,
+   "defenseSpeciale": 71,
+   "vitesse": 71
+  },
+  "arch": "fox",
+  "pal": [
+   "#7a5a4a",
+   "#d8c8b0",
+   "#ff7a24",
+   "#241620"
+  ],
+  "scale": 1.25,
+  "tail": "flame",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "yokaiblaze",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type feu/yokai que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "yokaiblaze",
+  "nom": "YOKAIBLAZE",
+  "region": "ashikawa",
+  "types": [
+   "feu",
+   "yokai"
+  ],
+  "stats": {
+   "pv": 89,
+   "attaque": 58,
+   "defense": 80,
+   "attaqueSpeciale": 129,
+   "defenseSpeciale": 89,
+   "vitesse": 89
+  },
+  "arch": "spirit",
+  "pal": [
+   "#5a3a6a",
+   "#c8a8d8",
+   "#ff5a14",
+   "#1a1020"
+  ],
+  "scale": 1.6,
+  "tail": "flame",
+  "extras": [
+   "mane"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type feu/yokai que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "pandaboo",
+  "nom": "PANDABOO",
+  "region": "ashikawa",
+  "types": [
+   "plante"
+  ],
+  "stats": {
+   "pv": 57,
+   "attaque": 46,
+   "defense": 77,
+   "attaqueSpeciale": 36,
+   "defenseSpeciale": 62,
+   "vitesse": 36
+  },
+  "arch": "hippo",
+  "pal": [
+   "#f4f4f0",
+   "#ffffff",
+   "#5e9e5a",
+   "#2a2a2a"
+  ],
+  "scale": 1,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "pandabambou",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un panda roux de bambou qui s'entraîne à l'aube.",
+  "boosts": {}
+ },
+ {
+  "id": "pandabambou",
+  "nom": "PANDABAMBOU",
+  "region": "ashikawa",
+  "types": [
+   "plante",
+   "bois"
+  ],
+  "stats": {
+   "pv": 71,
+   "attaque": 103,
+   "defense": 71,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 64,
+   "vitesse": 71
+  },
+  "arch": "hippo",
+  "pal": [
+   "#e8e8e0",
+   "#ffffff",
+   "#5e9e5a",
+   "#262626"
+  ],
+  "scale": 1.3,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "shogunbamboo",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type plante/bois que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "shogunbamboo",
+  "nom": "SHOGUNBAMBOO",
+  "region": "ashikawa",
+  "types": [
+   "plante",
+   "bois"
+  ],
+  "stats": {
+   "pv": 89,
+   "attaque": 129,
+   "defense": 89,
+   "attaqueSpeciale": 58,
+   "defenseSpeciale": 80,
+   "vitesse": 89
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#5e9e5a",
+   "#d8f0b0",
+   "#c8402e",
+   "#1e3a1e"
+  ],
+  "scale": 1.7,
+  "tail": null,
+  "extras": [
+   "crest",
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type plante/bois que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "koiryu",
+  "nom": "KOÏRYU",
+  "region": "ashikawa",
+  "types": [
+   "eau"
+  ],
+  "stats": {
+   "pv": 53,
+   "attaque": 34,
+   "defense": 47,
+   "attaqueSpeciale": 76,
+   "defenseSpeciale": 53,
+   "vitesse": 53
+  },
+  "arch": "otter",
+  "pal": [
+   "#ff7a3a",
+   "#fff0e0",
+   "#4a8ad8",
+   "#8a2a10"
+  ],
+  "scale": 1,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "koidragon",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Une carpe qui rêve de remonter la cascade et de devenir dragon.",
+  "boosts": {}
+ },
+ {
+  "id": "koidragon",
+  "nom": "KOÏDRAGON",
+  "region": "ashikawa",
+  "types": [
+   "eau",
+   "karma"
+  ],
+  "stats": {
+   "pv": 71,
+   "attaque": 46,
+   "defense": 64,
+   "attaqueSpeciale": 103,
+   "defenseSpeciale": 71,
+   "vitesse": 71
+  },
+  "arch": "serpent",
+  "pal": [
+   "#ff6a2a",
+   "#fff0e0",
+   "#4a8ad8",
+   "#7a2008"
+  ],
+  "scale": 1.3,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "empereur_ryu",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type eau/karma que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "empereur_ryu",
+  "nom": "EMPEREUR-RYŪ",
+  "region": "ashikawa",
+  "types": [
+   "eau",
+   "karma"
+  ],
+  "stats": {
+   "pv": 89,
+   "attaque": 58,
+   "defense": 80,
+   "attaqueSpeciale": 129,
+   "defenseSpeciale": 89,
+   "vitesse": 89
+  },
+  "arch": "serpent",
+  "pal": [
+   "#2a8ad8",
+   "#e8f4ff",
+   "#f0e2b0",
+   "#0e2a4a"
+  ],
+  "scale": 1.9,
+  "tail": null,
+  "extras": [
+   "wings",
+   "horns",
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type eau/karma que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "shinryujin",
+  "nom": "SHINRYŪJIN",
+  "region": "ashikawa",
+  "types": [
+   "dragon",
+   "lumiere"
+  ],
+  "stats": {
+   "pv": 103,
+   "attaque": 124,
+   "defense": 93,
+   "attaqueSpeciale": 124,
+   "defenseSpeciale": 93,
+   "vitesse": 113
+  },
+  "arch": "serpent",
+  "pal": [
+   "#f0f0ff",
+   "#ffffff",
+   "#ffe08a",
+   "#8a8ab0"
+  ],
+  "scale": 2.3,
+  "tail": null,
+  "extras": [
+   "wings",
+   "horns",
+   "mane"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Le dragon de lumière des sommets de l'Himalaya.",
+  "boosts": {}
+ },
+ {
+  "id": "byakkomara",
+  "nom": "BYAKKOMARA",
+  "region": "ashikawa",
+  "types": [
+   "neon",
+   "combat"
+  ],
+  "stats": {
+   "pv": 108,
+   "attaque": 157,
+   "defense": 108,
+   "attaqueSpeciale": 70,
+   "defenseSpeciale": 98,
+   "vitesse": 108
+  },
+  "arch": "cat",
+  "pal": [
+   "#f4f4ff",
+   "#ffffff",
+   "#e040c8",
+   "#2a2a4a"
+  ],
+  "scale": 2,
+  "tail": "long",
+  "extras": [
+   "spikes"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Le tigre blanc des néons, gardien de l'Ouest.",
+  "boosts": {}
+ },
+ {
+  "id": "genbushin",
+  "nom": "GENBŪSHIN",
+  "region": "ashikawa",
+  "types": [
+   "roche",
+   "karma"
+  ],
+  "stats": {
+   "pv": 157,
+   "attaque": 94,
+   "defense": 136,
+   "attaqueSpeciale": 73,
+   "defenseSpeciale": 126,
+   "vitesse": 63
+  },
+  "arch": "golem",
+  "pal": [
+   "#3a5a5a",
+   "#a8c8c0",
+   "#f0e2b0",
+   "#142424"
+  ],
+  "scale": 2.2,
+  "tail": null,
+  "extras": [
+   "shell",
+   "crystals"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "La tortue-serpent du Nord, sagesse et patience.",
+  "boosts": {}
+ },
+ {
+  "id": "dragonnet",
+  "nom": "DRAGONNET",
+  "region": "euroterra",
+  "types": [
+   "feu"
+  ],
+  "stats": {
+   "pv": 52,
+   "attaque": 76,
+   "defense": 52,
+   "attaqueSpeciale": 34,
+   "defenseSpeciale": 47,
+   "vitesse": 52
+  },
+  "arch": "dragon",
+  "pal": [
+   "#c84a3a",
+   "#f8d8b0",
+   "#ffb42a",
+   "#3a1410"
+  ],
+  "scale": 1,
+  "tail": "flame",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "dragonnier",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un jeune dragon qui garde les braises de la forge.",
+  "boosts": {}
+ },
+ {
+  "id": "dragonnier",
+  "nom": "DRAGONNIER",
+  "region": "euroterra",
+  "types": [
+   "feu",
+   "chevalerie"
+  ],
+  "stats": {
+   "pv": 71,
+   "attaque": 103,
+   "defense": 71,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 64,
+   "vitesse": 71
+  },
+  "arch": "dragon",
+  "pal": [
+   "#b83a2a",
+   "#f0c8a0",
+   "#ffb42a",
+   "#2e100c"
+  ],
+  "scale": 1.25,
+  "tail": "flame",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "excaliburn",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type feu/chevalerie que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "excaliburn",
+  "nom": "EXCALIBURN",
+  "region": "euroterra",
+  "types": [
+   "feu",
+   "chevalerie"
+  ],
+  "stats": {
+   "pv": 89,
+   "attaque": 129,
+   "defense": 89,
+   "attaqueSpeciale": 58,
+   "defenseSpeciale": 80,
+   "vitesse": 89
+  },
+  "arch": "dragon",
+  "pal": [
+   "#a8a8b8",
+   "#e8e8f0",
+   "#ff6a14",
+   "#2a2a38"
+  ],
+  "scale": 1.7,
+  "tail": "flame",
+  "extras": [
+   "wings",
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type feu/chevalerie que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "faeloup",
+  "nom": "FAÉLOUP",
+  "region": "euroterra",
+  "types": [
+   "plante"
+  ],
+  "stats": {
+   "pv": 45,
+   "attaque": 53,
+   "defense": 42,
+   "attaqueSpeciale": 53,
+   "defenseSpeciale": 42,
+   "vitesse": 81
+  },
+  "arch": "fox",
+  "pal": [
+   "#7a8a9a",
+   "#d8e0e8",
+   "#7ac74c",
+   "#2a323a"
+  ],
+  "scale": 1,
+  "tail": "long",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "loupfae",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un louveteau de la forêt noire, gardien des cercles de fées.",
+  "boosts": {}
+ },
+ {
+  "id": "loupfae",
+  "nom": "LOUPFAE",
+  "region": "euroterra",
+  "types": [
+   "plante",
+   "brume"
+  ],
+  "stats": {
+   "pv": 60,
+   "attaque": 71,
+   "defense": 57,
+   "attaqueSpeciale": 71,
+   "defenseSpeciale": 57,
+   "vitesse": 110
+  },
+  "arch": "fox",
+  "pal": [
+   "#6a7a8a",
+   "#c8d0d8",
+   "#7ac74c",
+   "#222a32"
+  ],
+  "scale": 1.3,
+  "tail": "long",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "garouverne",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type plante/brume que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "garouverne",
+  "nom": "GAROUVERNÉ",
+  "region": "euroterra",
+  "types": [
+   "plante",
+   "brume"
+  ],
+  "stats": {
+   "pv": 89,
+   "attaque": 129,
+   "defense": 89,
+   "attaqueSpeciale": 58,
+   "defenseSpeciale": 80,
+   "vitesse": 89
+  },
+  "arch": "beast",
+  "pal": [
+   "#4a5a6a",
+   "#a8b0b8",
+   "#7ac74c",
+   "#161e26"
+  ],
+  "scale": 1.7,
+  "tail": null,
+  "extras": [
+   "mane",
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type plante/brume que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "phoquevalier",
+  "nom": "PHOQUEVALIER",
+  "region": "euroterra",
+  "types": [
+   "eau"
+  ],
+  "stats": {
+   "pv": 76,
+   "attaque": 46,
+   "defense": 66,
+   "attaqueSpeciale": 36,
+   "defenseSpeciale": 61,
+   "vitesse": 30
+  },
+  "arch": "otter",
+  "pal": [
+   "#7a8aa0",
+   "#e0e8f0",
+   "#3a8ad0",
+   "#2a3040"
+  ],
+  "scale": 1,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "phoquevaillant",
+    "niveau": 16
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un jeune phoque en armure de bois, prêt à embarquer.",
+  "boosts": {}
+ },
+ {
+  "id": "phoquevaillant",
+  "nom": "PHOQUEVAILLANT",
+  "region": "euroterra",
+  "types": [
+   "eau",
+   "marin"
+  ],
+  "stats": {
+   "pv": 103,
+   "attaque": 62,
+   "defense": 89,
+   "attaqueSpeciale": 48,
+   "defenseSpeciale": 82,
+   "vitesse": 41
+  },
+  "arch": "otter",
+  "pal": [
+   "#6a7a90",
+   "#d0d8e8",
+   "#3a8ad0",
+   "#222838"
+  ],
+  "scale": 1.3,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "vikinguphoque",
+    "niveau": 36
+   }
+  ],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 90,
+  "expBase": 110,
+  "description": "Créature de type eau/marin que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "vikinguphoque",
+  "nom": "VIKINGUPHOQUE",
+  "region": "euroterra",
+  "types": [
+   "eau",
+   "marin"
+  ],
+  "stats": {
+   "pv": 129,
+   "attaque": 78,
+   "defense": 112,
+   "attaqueSpeciale": 60,
+   "defenseSpeciale": 104,
+   "vitesse": 52
+  },
+  "arch": "otter",
+  "pal": [
+   "#4a6a80",
+   "#c0d0e0",
+   "#1f8a8a",
+   "#182430"
+  ],
+  "scale": 1.75,
+  "tail": "fin",
+  "extras": [
+   "horns",
+   "shell"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 3,
+  "tauxCapture": 45,
+  "expBase": 170,
+  "description": "Créature de type eau/marin que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "cervanctus",
+  "nom": "CERVANCTUS",
+  "region": "euroterra",
+  "types": [
+   "fee",
+   "lumiere"
+  ],
+  "stats": {
+   "pv": 108,
+   "attaque": 70,
+   "defense": 98,
+   "attaqueSpeciale": 157,
+   "defenseSpeciale": 108,
+   "vitesse": 108
+  },
+  "arch": "beast",
+  "pal": [
+   "#f4f0e0",
+   "#ffffff",
+   "#ffe08a",
+   "#8a8a70"
+  ],
+  "scale": 2.2,
+  "tail": null,
+  "extras": [
+   "horns",
+   "mane"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Le cerf sacré des vitraux, né de l'aurore.",
+  "boosts": {}
+ },
+ {
+  "id": "fenrixion",
+  "nom": "FENRIXION",
+  "region": "euroterra",
+  "types": [
+   "tenebres",
+   "brume"
+  ],
+  "stats": {
+   "pv": 108,
+   "attaque": 157,
+   "defense": 108,
+   "attaqueSpeciale": 70,
+   "defenseSpeciale": 98,
+   "vitesse": 108
+  },
+  "arch": "fox",
+  "pal": [
+   "#22222e",
+   "#4a4a5e",
+   "#7ee0ff",
+   "#0a0a12"
+  ],
+  "scale": 2.2,
+  "tail": "long",
+  "extras": [
+   "mane",
+   "spikes"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Le loup des brumes du Nord qui dévore les étoiles.",
+  "boosts": {}
+ },
+ {
+  "id": "arthurion",
+  "nom": "ARTHURION",
+  "region": "euroterra",
+  "types": [
+   "acier",
+   "chevalerie"
+  ],
+  "stats": {
+   "pv": 103,
+   "attaque": 124,
+   "defense": 93,
+   "attaqueSpeciale": 124,
+   "defenseSpeciale": 93,
+   "vitesse": 113
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#c8c8d8",
+   "#f0f0f8",
+   "#ffd24a",
+   "#3a3a4a"
+  ],
+  "scale": 2.1,
+  "tail": null,
+  "extras": [
+   "crest",
+   "horns"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": true,
+  "stade": 3,
+  "tauxCapture": 3,
+  "expBase": 300,
+  "description": "Le roi-chevalier dont l'épée scelle le serment des Quatre Continents.",
+  "boosts": {}
+ },
+ {
+  "id": "voltik",
+  "nom": "VOLTIK",
+  "region": "afikala",
+  "types": [
+   "electrik"
+  ],
+  "stats": {
+   "pv": 47,
+   "attaque": 55,
+   "defense": 44,
+   "attaqueSpeciale": 55,
+   "defenseSpeciale": 44,
+   "vitesse": 85
+  },
+  "arch": "hog",
+  "pal": [
+   "#ffd23f",
+   "#fff3c4",
+   "#d98a00",
+   "#2a2208"
+  ],
+  "scale": 1,
+  "tail": "bolt",
+  "extras": [
+   "spikes"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type electrik que l'on rencontre dans la région afikala.",
+  "boosts": {}
+ },
+ {
+  "id": "givrelin",
+  "nom": "GIVRELIN",
+  "region": "ameritopia",
+  "types": [
+   "glace",
+   "boreal"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "bunny",
+  "pal": [
+   "#cfeeff",
+   "#ffffff",
+   "#6ee0e8",
+   "#4a6a7a"
+  ],
+  "scale": 1,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type glace/boreal que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "mentalon",
+  "nom": "MENTALON",
+  "region": "ameritopia",
+  "types": [
+   "psy",
+   "totem"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "bat",
+  "pal": [
+   "#b878d8",
+   "#f0d8ff",
+   "#f95587",
+   "#4a2a5a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type psy/totem que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "ventalon",
+  "nom": "VENTALON",
+  "region": "ashikawa",
+  "types": [
+   "vent",
+   "vol"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "bird",
+  "pal": [
+   "#bfe0f8",
+   "#ffffff",
+   "#5ab0e8",
+   "#3a5a78"
+  ],
+  "scale": 1.15,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type vent/vol que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "voltneon",
+  "nom": "VOLTNÉON",
+  "region": "ashikawa",
+  "types": [
+   "neon",
+   "electrik"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "hog",
+  "pal": [
+   "#3a3a5a",
+   "#e040c8",
+   "#40e0ff",
+   "#10102a"
+  ],
+  "scale": 1,
+  "tail": "bolt",
+  "extras": [
+   "spikes"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type neon/electrik que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "runeur",
+  "nom": "RUNEUR",
+  "region": "euroterra",
+  "types": [
+   "rune",
+   "roche"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "golem",
+  "pal": [
+   "#6a7a9a",
+   "#b8c8e0",
+   "#7ee0ff",
+   "#2a3248"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "crystals"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type rune/roche que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "horlogolem",
+  "nom": "HORLOGOLEM",
+  "region": "euroterra",
+  "types": [
+   "temps",
+   "acier"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "golem",
+  "pal": [
+   "#b08a4a",
+   "#e8d8a8",
+   "#ffd24a",
+   "#4a3a1e"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "shell"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type temps/acier que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "bisonpanse",
+  "nom": "BISONPANSE",
+  "region": "ameritopia",
+  "types": [
+   "normal",
+   "fee"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "beast",
+  "pal": [
+   "#8a6a50",
+   "#f0d8c0",
+   "#ff8fcf",
+   "#3a2a20"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type normal/fee que l'on rencontre dans la région ameritopia.",
+  "boosts": {}
+ },
+ {
+  "id": "tsurukea",
+  "nom": "TSURUKÉA",
+  "region": "ashikawa",
+  "types": [
+   "vol",
+   "fee"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "bird",
+  "pal": [
+   "#ffffff",
+   "#ffe8f0",
+   "#ff8fcf",
+   "#c8402e"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type vol/fee que l'on rencontre dans la région ashikawa.",
+  "boosts": {}
+ },
+ {
+  "id": "licornea",
+  "nom": "LICORNÉA",
+  "region": "euroterra",
+  "types": [
+   "fee",
+   "normal"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "beast",
+  "pal": [
+   "#fff0f8",
+   "#ffffff",
+   "#ffa8d6",
+   "#8a6a80"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "horns",
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Créature de type fee/normal que l'on rencontre dans la région euroterra.",
+  "boosts": {}
+ },
+ {
+  "id": "orageau",
+  "nom": "ORAGEAU",
+  "region": "ameritopia",
+  "types": [
+   "orage",
+   "vol"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "bird",
+  "pal": [
+   "#5a7a9a",
+   "#e8f0ff",
+   "#ffe83a",
+   "#1a2a3a"
+  ],
+  "scale": 1.15,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "L'aigle des plaines dont le battement d'ailes annonce la tempête.",
+  "boosts": {}
+ },
+ {
+  "id": "foudrelin",
+  "nom": "FOUDRELIN",
+  "region": "ameritopia",
+  "types": [
+   "electrik",
+   "orage"
+  ],
+  "stats": {
+   "pv": 47,
+   "attaque": 55,
+   "defense": 44,
+   "attaqueSpeciale": 55,
+   "defenseSpeciale": 44,
+   "vitesse": 85
+  },
+  "arch": "hog",
+  "pal": [
+   "#ffd23f",
+   "#fff3c4",
+   "#6b7f9c",
+   "#2a2208"
+  ],
+  "scale": 1,
+  "tail": "bolt",
+  "extras": [
+   "spikes"
+  ],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "cyclonax",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Un pique-épi qui emmagasine l'électricité des orages d'été.",
+  "boosts": {}
+ },
+ {
+  "id": "cyclonax",
+  "nom": "CYCLONAX",
+  "region": "ameritopia",
+  "types": [
+   "orage",
+   "electrik"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "bird",
+  "pal": [
+   "#4a5f80",
+   "#d8e4f8",
+   "#ffe83a",
+   "#141c2e"
+  ],
+  "scale": 1.3,
+  "tail": "bolt",
+  "extras": [
+   "wings",
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Ses ailes déclenchent des cyclones sur les grandes plaines.",
+  "boosts": {}
+ },
+ {
+  "id": "kachinon",
+  "nom": "KACHINON",
+  "region": "ameritopia",
+  "types": [
+   "psy",
+   "totem"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#c8a86a",
+   "#f0e0c0",
+   "#a8442c",
+   "#3a2a1a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Danseur masqué qui parle aux esprits gardiens des villages.",
+  "boosts": {}
+ },
+ {
+  "id": "grutotem",
+  "nom": "GRUTOTEM",
+  "region": "ameritopia",
+  "types": [
+   "roche",
+   "totem"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "golem",
+  "pal": [
+   "#8a6a4a",
+   "#d8c090",
+   "#a8442c",
+   "#3a2a18"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Pierre sculptée qui s'anime pour défendre les places villageoises.",
+  "boosts": {}
+ },
+ {
+  "id": "oursward",
+  "nom": "OURSWARD",
+  "region": "ameritopia",
+  "types": [
+   "totem",
+   "combat"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "beast",
+  "pal": [
+   "#6a4a2e",
+   "#e8d0a0",
+   "#a8442c",
+   "#2a1a10"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "L'esprit ours des tribus : il ne recule jamais devant un défi.",
+  "boosts": {}
+ },
+ {
+  "id": "jaguarnia",
+  "nom": "JAGUARNIA",
+  "region": "ameritopia",
+  "types": [
+   "jungle",
+   "combat"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "cat",
+  "pal": [
+   "#8a7a3a",
+   "#d8e8a0",
+   "#2fae6a",
+   "#1e2a14"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [
+   "spikes"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Prédatère de la canopée, elle fond sur sa proie sans un bruit.",
+  "boosts": {}
+ },
+ {
+  "id": "toucanop",
+  "nom": "TOUCANOP",
+  "region": "ameritopia",
+  "types": [
+   "jungle",
+   "vol"
+  ],
+  "stats": {
+   "pv": 47,
+   "attaque": 55,
+   "defense": 44,
+   "attaqueSpeciale": 55,
+   "defenseSpeciale": 44,
+   "vitesse": 85
+  },
+  "arch": "bird",
+  "pal": [
+   "#2a6a4a",
+   "#f0e8d0",
+   "#ff8a1a",
+   "#142a20"
+  ],
+  "scale": 1,
+  "tail": "leaf",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "orageau",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Grand bec coloré qui répand les graines de la jungle.",
+  "boosts": {}
+ },
+ {
+  "id": "anacondril",
+  "nom": "ANACONDRIL",
+  "region": "ameritopia",
+  "types": [
+   "jungle",
+   "eau"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "serpent",
+  "pal": [
+   "#3f7a5a",
+   "#c8e8b0",
+   "#2fae6a",
+   "#12281c"
+  ],
+  "scale": 1.4,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Constricteur des rivières, il se confond avec les lianes.",
+  "boosts": {}
+ },
+ {
+  "id": "cariboune",
+  "nom": "CARIBOUNE",
+  "region": "ameritopia",
+  "types": [
+   "boreal",
+   "normal"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "beast",
+  "pal": [
+   "#b0c8d8",
+   "#f0f8ff",
+   "#6ee0e8",
+   "#3a5a70"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Guide des troupeaux dans les grands froids, ses bois traçent la route.",
+  "boosts": {}
+ },
+ {
+  "id": "sylvène",
+  "nom": "SYLVÈNE",
+  "region": "ameritopia",
+  "types": [
+   "boreal",
+   "plante"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "sprout",
+  "pal": [
+   "#4a7a6a",
+   "#d8f0e0",
+   "#6ee0e8",
+   "#1e3a30"
+  ],
+  "scale": 1,
+  "tail": "leaf",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Esprit des sapins gelés : sous son souffle, la neige fleurit.",
+  "boosts": {}
+ },
+ {
+  "id": "yukinor",
+  "nom": "YUKINOR",
+  "region": "ameritopia",
+  "types": [
+   "boreal",
+   "glace"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "bunny",
+  "pal": [
+   "#dff2ff",
+   "#ffffff",
+   "#8ad8f0",
+   "#4a6a80"
+  ],
+  "scale": 1,
+  "tail": "puff",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Lièvre des névés qui glisse sur la banquise à toute vitesse.",
+  "boosts": {}
+ },
+ {
+  "id": "ferrault",
+  "nom": "FERRAULT",
+  "region": "ameritopia",
+  "types": [
+   "industrie",
+   "acier"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "golem",
+  "pal": [
+   "#6a7a8a",
+   "#c0ccd8",
+   "#3f6fa8",
+   "#202a38"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [
+   "shell"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Machine-vivante née dans les fonderies de la mégacité.",
+  "boosts": {}
+ },
+ {
+  "id": "pistonne",
+  "nom": "PISTONNE",
+  "region": "ameritopia",
+  "types": [
+   "industrie",
+   "electrik"
+  ],
+  "stats": {
+   "pv": 47,
+   "attaque": 55,
+   "defense": 44,
+   "attaqueSpeciale": 55,
+   "defenseSpeciale": 44,
+   "vitesse": 85
+  },
+  "arch": "hog",
+  "pal": [
+   "#4a5a6a",
+   "#d0d8e0",
+   "#ffd23f",
+   "#1a2028"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "spikes"
+  ],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "ferrault",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Petit moteur ambulant qui démarre au premier coup de vent.",
+  "boosts": {}
+ },
+ {
+  "id": "forgeblot",
+  "nom": "FORGEBLOT",
+  "region": "ameritopia",
+  "types": [
+   "industrie",
+   "feu"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "golem",
+  "pal": [
+   "#8a4a2a",
+   "#e8b080",
+   "#ff7a24",
+   "#2a1408"
+  ],
+  "scale": 1.35,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Elémentaire de four qui coule le métal en pleine rue.",
+  "boosts": {}
+ },
+ {
+  "id": "kappazo",
+  "nom": "KAPPAZO",
+  "region": "ashikawa",
+  "types": [
+   "yokai",
+   "eau"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "spirit",
+  "pal": [
+   "#3a8a7a",
+   "#c8f0e0",
+   "#5ee0c0",
+   "#123a30"
+  ],
+  "scale": 1.2,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Esprit d'eau des rizières qui nargue les passants imprudents.",
+  "boosts": {}
+ },
+ {
+  "id": "zashiki",
+  "nom": "ZASHIKI",
+  "region": "ashikawa",
+  "types": [
+   "yokai",
+   "normal"
+  ],
+  "stats": {
+   "pv": 47,
+   "attaque": 55,
+   "defense": 44,
+   "attaqueSpeciale": 55,
+   "defenseSpeciale": 44,
+   "vitesse": 85
+  },
+  "arch": "spirit",
+  "pal": [
+   "#e8d8c0",
+   "#fff8f0",
+   "#c8402e",
+   "#3a2a20"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [
+   {
+    "vers": "oniros",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Petit esprit de maison qui fait tomber les bols la nuit.",
+  "boosts": {}
+ },
+ {
+  "id": "oniros",
+  "nom": "ONIROS",
+  "region": "ashikawa",
+  "types": [
+   "yokai",
+   "tenebres"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#5a2a3a",
+   "#d8a0a0",
+   "#c8402e",
+   "#1a0e14"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "horns"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Masque d'Oni devenu vivant, il chasse les cauchemars… et les dresseurs.",
+  "boosts": {}
+ },
+ {
+  "id": "bamboulet",
+  "nom": "BAMBOULET",
+  "region": "ashikawa",
+  "types": [
+   "bois",
+   "plante"
+  ],
+  "stats": {
+   "pv": 60,
+   "attaque": 49,
+   "defense": 81,
+   "attaqueSpeciale": 38,
+   "defenseSpeciale": 65,
+   "vitesse": 38
+  },
+  "arch": "sprout",
+  "pal": [
+   "#5e9e5a",
+   "#d8f0b0",
+   "#c8402e",
+   "#1e3a1e"
+  ],
+  "scale": 1,
+  "tail": "leaf",
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "singbamboo",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Pousse de bambou qui grandit de trois coudes par nuit.",
+  "boosts": {}
+ },
+ {
+  "id": "singbamboo",
+  "nom": "SINGBAMBOO",
+  "region": "ashikawa",
+  "types": [
+   "bois",
+   "combat"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#6fb85a",
+   "#e8f8d0",
+   "#2f4a2a",
+   "#1a2a18"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Moine de la forêt de bambous : un coup, une victoire.",
+  "boosts": {}
+ },
+ {
+  "id": "kodamor",
+  "nom": "KODAMOR",
+  "region": "ashikawa",
+  "types": [
+   "bois",
+   "spectre"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "spirit",
+  "pal": [
+   "#3a6a4a",
+   "#c8e8c8",
+   "#7ee0b0",
+   "#12241a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Rumeur des sous-bois qui guide les voyageurs égarés.",
+  "boosts": {}
+ },
+ {
+  "id": "typholet",
+  "nom": "TYPHOLET",
+  "region": "ashikawa",
+  "types": [
+   "vent",
+   "electrik"
+  ],
+  "stats": {
+   "pv": 47,
+   "attaque": 55,
+   "defense": 44,
+   "attaqueSpeciale": 55,
+   "defenseSpeciale": 44,
+   "vitesse": 85
+  },
+  "arch": "bird",
+  "pal": [
+   "#bfe0f8",
+   "#ffffff",
+   "#5ab0e8",
+   "#3a5a78"
+  ],
+  "scale": 1.1,
+  "tail": null,
+  "extras": [
+   "wings"
+  ],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "sorain",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Hirondelle des courants ascendants qui pique dans les nuages.",
+  "boosts": {}
+ },
+ {
+  "id": "sorain",
+  "nom": "SORAÏN",
+  "region": "ashikawa",
+  "types": [
+   "vent",
+   "dragon"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "dragon",
+  "pal": [
+   "#8ab8e8",
+   "#e8f4ff",
+   "#f0e2b0",
+   "#2a3a5a"
+  ],
+  "scale": 1.4,
+  "tail": null,
+  "extras": [
+   "wings",
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Dragon céleste qui chevauche le vent de la steppe.",
+  "boosts": {}
+ },
+ {
+  "id": "cerfvolant",
+  "nom": "CERVOLANT",
+  "region": "ashikawa",
+  "types": [
+   "vent",
+   "insecte"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "bug",
+  "pal": [
+   "#a8c86a",
+   "#e8f0c0",
+   "#bfe0f8",
+   "#3a4a20"
+  ],
+  "scale": 1.15,
+  "tail": null,
+  "extras": [
+   "wings"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Libellule géante qui remonte les courants jusqu'aux temples.",
+  "boosts": {}
+ },
+ {
+  "id": "bonzaen",
+  "nom": "BONZAÏEN",
+  "region": "ashikawa",
+  "types": [
+   "karma",
+   "plante"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#7a9a5a",
+   "#e8f0d0",
+   "#f0e2b0",
+   "#2a3a22"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Bonzai centenaire qui a franchi le seuil de l'éveil.",
+  "boosts": {}
+ },
+ {
+  "id": "satorine",
+  "nom": "SATORINE",
+  "region": "ashikawa",
+  "types": [
+   "karma",
+   "psy"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "spirit",
+  "pal": [
+   "#f0e2b0",
+   "#fff8e0",
+   "#ffd24a",
+   "#4a4030"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Moine errant dont le regard apaise jusqu'aux féroces.",
+  "boosts": {}
+ },
+ {
+  "id": "gongshin",
+  "nom": "GONGSHIN",
+  "region": "ashikawa",
+  "types": [
+   "karma",
+   "roche"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "golem",
+  "pal": [
+   "#a89a7a",
+   "#e8dcc0",
+   "#f0e2b0",
+   "#3a3226"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "crystals"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Cloche de temple devenue golem : un son, et le doute s'évanouit.",
+  "boosts": {}
+ },
+ {
+  "id": "serpneon",
+  "nom": "SERPNEON",
+  "region": "ashikawa",
+  "types": [
+   "neon",
+   "poison"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "serpent",
+  "pal": [
+   "#2a2a4a",
+   "#e040c8",
+   "#40e0ff",
+   "#0e0e20"
+  ],
+  "scale": 1.3,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Serpent d'hologrammes qui glisse dans les câbles de Néotokya.",
+  "boosts": {}
+ },
+ {
+  "id": "mechadra",
+  "nom": "MECHADRA",
+  "region": "ashikawa",
+  "types": [
+   "neon",
+   "acier"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "dragon",
+  "pal": [
+   "#5a6a8a",
+   "#c8d8f0",
+   "#e040c8",
+   "#1a2030"
+  ],
+  "scale": 1.45,
+  "tail": null,
+  "extras": [
+   "wings",
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Dragon de circuits imprimés, né d'une rumeur de laboratoire.",
+  "boosts": {}
+ },
+ {
+  "id": "pixelot",
+  "nom": "PIXELOT",
+  "region": "ashikawa",
+  "types": [
+   "neon",
+   "electrik"
+  ],
+  "stats": {
+   "pv": 47,
+   "attaque": 55,
+   "defense": 44,
+   "attaqueSpeciale": 55,
+   "defenseSpeciale": 44,
+   "vitesse": 85
+  },
+  "arch": "hog",
+  "pal": [
+   "#3a3a5a",
+   "#e0e8ff",
+   "#40e0ff",
+   "#10102a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "spikes"
+  ],
+  "glow": true,
+  "evolutions": [
+   {
+    "vers": "mechadra",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Bloc de pixels ambulant qui bégaye au passage des drones.",
+  "boosts": {}
+ },
+ {
+  "id": "runvald",
+  "nom": "RUNVALD",
+  "region": "euroterra",
+  "types": [
+   "rune",
+   "combat"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#6a7a9a",
+   "#c8d8e8",
+   "#7ee0ff",
+   "#2a3248"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Guerrier gravé de runes qui ne connaît pas la défaite sans serment.",
+  "boosts": {}
+ },
+ {
+  "id": "stenhir",
+  "nom": "STENHIR",
+  "region": "euroterra",
+  "types": [
+   "rune",
+   "roche"
+  ],
+  "stats": {
+   "pv": 74,
+   "attaque": 60,
+   "defense": 101,
+   "attaqueSpeciale": 47,
+   "defenseSpeciale": 81,
+   "vitesse": 47
+  },
+  "arch": "golem",
+  "pal": [
+   "#8a8f88",
+   "#d8dcd4",
+   "#7ee0ff",
+   "#33383a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "crystals"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Menhir gravé qui veille sur les pierres levées du Nord.",
+  "boosts": {}
+ },
+ {
+  "id": "drakrun",
+  "nom": "DRAKRUN",
+  "region": "euroterra",
+  "types": [
+   "rune",
+   "eau"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "serpent",
+  "pal": [
+   "#4a6a8a",
+   "#c0d8e8",
+   "#7ee0ff",
+   "#1e2a3a"
+  ],
+  "scale": 1.35,
+  "tail": "fin",
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Serpent des fjords dont les écailles portent des runes de marée.",
+  "boosts": {}
+ },
+ {
+  "id": "brumelin",
+  "nom": "BRUMELIN",
+  "region": "euroterra",
+  "types": [
+   "brume",
+   "fee"
+  ],
+  "stats": {
+   "pv": 55,
+   "attaque": 36,
+   "defense": 50,
+   "attaqueSpeciale": 80,
+   "defenseSpeciale": 55,
+   "vitesse": 55
+  },
+  "arch": "spirit",
+  "pal": [
+   "#c8c0d8",
+   "#f4f0ff",
+   "#b48cff",
+   "#40384a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [
+   {
+    "vers": "vesperon",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Esprit de brume qui danse au bord des forêts noires.",
+  "boosts": {}
+ },
+ {
+  "id": "loupbrume",
+  "nom": "LOUPBRUME",
+  "region": "euroterra",
+  "types": [
+   "brume",
+   "tenebres"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "fox",
+  "pal": [
+   "#4a4a5e",
+   "#a8a8bc",
+   "#b48cff",
+   "#16161f"
+  ],
+  "scale": 1.35,
+  "tail": "long",
+  "extras": [
+   "mane"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Loup des contes qui n'apparaît que lorsque le brouillard se lève.",
+  "boosts": {}
+ },
+ {
+  "id": "vesperon",
+  "nom": "VESPERON",
+  "region": "euroterra",
+  "types": [
+   "brume",
+   "vol"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "bat",
+  "pal": [
+   "#8a7fa0",
+   "#d8d0e8",
+   "#e8e0f8",
+   "#2e2a3a"
+  ],
+  "scale": 1.2,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Chauve-souris des cathédrales qui se fond dans la brume.",
+  "boosts": {}
+ },
+ {
+  "id": "cavalorn",
+  "nom": "CAVALORN",
+  "region": "euroterra",
+  "types": [
+   "chevalerie",
+   "combat"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "beast",
+  "pal": [
+   "#c9b26a",
+   "#f0e8d0",
+   "#8a8f88",
+   "#3a3426"
+  ],
+  "scale": 1.35,
+  "tail": null,
+  "extras": [
+   "mane",
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Destrier d'arène qui n'a jamais perdu un duel loyal.",
+  "boosts": {}
+ },
+ {
+  "id": "pageclair",
+  "nom": "PAGECLAIR",
+  "region": "euroterra",
+  "types": [
+   "chevalerie",
+   "normal"
+  ],
+  "stats": {
+   "pv": 60,
+   "attaque": 49,
+   "defense": 81,
+   "attaqueSpeciale": 38,
+   "defenseSpeciale": 65,
+   "vitesse": 38
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#e8e4d8",
+   "#ffffff",
+   "#c9a24a",
+   "#4a4438"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "cavalorn",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Jeune page qui tient l'épée à deux mains… presque.",
+  "boosts": {}
+ },
+ {
+  "id": "paladinor",
+  "nom": "PALADINOR",
+  "region": "euroterra",
+  "types": [
+   "chevalerie",
+   "fee"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#d8d8e8",
+   "#ffffff",
+   "#ffd24a",
+   "#3a3a4a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "crest"
+  ],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Gardien des vitraux qui abat son jugement en lumière.",
+  "boosts": {}
+ },
+ {
+  "id": "pendulon",
+  "nom": "PENDULON",
+  "region": "euroterra",
+  "types": [
+   "temps",
+   "psy"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "golem",
+  "pal": [
+   "#b07a3a",
+   "#e8d8a8",
+   "#ffd24a",
+   "#4a3a1e"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "shell"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Horloge ancienne dont le balancier mesure les pensées.",
+  "boosts": {}
+ },
+ {
+  "id": "machinex",
+  "nom": "MACHINEX",
+  "region": "euroterra",
+  "types": [
+   "temps",
+   "electrik"
+  ],
+  "stats": {
+   "pv": 58,
+   "attaque": 68,
+   "defense": 55,
+   "attaqueSpeciale": 68,
+   "defenseSpeciale": 55,
+   "vitesse": 106
+  },
+  "arch": "humanoid",
+  "pal": [
+   "#7a6a5a",
+   "#d8c8b0",
+   "#ffd23f",
+   "#2a241e"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "spikes"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Automate de compagnie réglé à la seconde près.",
+  "boosts": {}
+ },
+ {
+  "id": "engrenix",
+  "nom": "ENGRENIX",
+  "region": "euroterra",
+  "types": [
+   "temps",
+   "acier"
+  ],
+  "stats": {
+   "pv": 60,
+   "attaque": 49,
+   "defense": 81,
+   "attaqueSpeciale": 38,
+   "defenseSpeciale": 65,
+   "vitesse": 38
+  },
+  "arch": "bug",
+  "pal": [
+   "#8a8f88",
+   "#d0d4cc",
+   "#b07a3a",
+   "#33383a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [
+   "shell"
+  ],
+  "glow": false,
+  "evolutions": [
+   {
+    "vers": "pendulon",
+    "niveau": 30
+   }
+  ],
+  "legendaire": false,
+  "stade": 1,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Petit engrenage vivant qui grince quand on le chatouille.",
+  "boosts": {}
+ },
+ {
+  "id": "drakkarin",
+  "nom": "DRAKKARIN",
+  "region": "euroterra",
+  "types": [
+   "marin",
+   "combat"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 99,
+   "defense": 68,
+   "attaqueSpeciale": 44,
+   "defenseSpeciale": 62,
+   "vitesse": 68
+  },
+  "arch": "serpent",
+  "pal": [
+   "#3f5a6a",
+   "#c8d8e0",
+   "#1f8a8a",
+   "#16242e"
+  ],
+  "scale": 1.35,
+  "tail": "fin",
+  "extras": [],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Serpent de proue qui défie les tempêtes du Nord.",
+  "boosts": {}
+ },
+ {
+  "id": "krakelin",
+  "nom": "KRAKELIN",
+  "region": "euroterra",
+  "types": [
+   "marin",
+   "roche"
+  ],
+  "stats": {
+   "pv": 99,
+   "attaque": 60,
+   "defense": 86,
+   "attaqueSpeciale": 46,
+   "defenseSpeciale": 79,
+   "vitesse": 40
+  },
+  "arch": "beast",
+  "pal": [
+   "#5a6a7a",
+   "#c0ccd8",
+   "#1f8a8a",
+   "#1e2a33"
+  ],
+  "scale": 1.4,
+  "tail": null,
+  "extras": [
+   "spikes",
+   "horns"
+  ],
+  "glow": false,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Étrave de corail qui échoue les drakkars sur les récifs.",
+  "boosts": {}
+ },
+ {
+  "id": "nordlys",
+  "nom": "NORDLYS",
+  "region": "euroterra",
+  "types": [
+   "marin",
+   "glace"
+  ],
+  "stats": {
+   "pv": 68,
+   "attaque": 44,
+   "defense": 62,
+   "attaqueSpeciale": 99,
+   "defenseSpeciale": 68,
+   "vitesse": 68
+  },
+  "arch": "spirit",
+  "pal": [
+   "#a8e0f0",
+   "#ffffff",
+   "#7ee0ff",
+   "#2a4a5a"
+  ],
+  "scale": 1,
+  "tail": null,
+  "extras": [],
+  "glow": true,
+  "evolutions": [],
+  "legendaire": false,
+  "stade": 2,
+  "tauxCapture": 190,
+  "expBase": 62,
+  "description": "Aurore boréale condensée qui danse sur les flots gelés.",
+  "boosts": {}
+ }
+]

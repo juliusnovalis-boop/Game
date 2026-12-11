@@ -1,0 +1,51 @@
+[
+ { "id": "sphere", "nom": "Sphère", "categorie": "sphere", "prix": 100, "bonus": { "multiplicateur": 1, "partout": true }, "description": "Capture une créature sauvage." },
+ { "id": "super_sphere", "nom": "Super Sphère", "categorie": "sphere", "prix": 300, "bonus": { "multiplicateur": 1.6, "partout": true }, "description": "Meilleur taux de capture." },
+
+ { "id": "savane_ball", "nom": "Savane Ball", "categorie": "ball", "region": "afikala", "prix": 250, "bonus": { "zones": ["plains"], "multiplicateur": 3 }, "description": "×3 dans la savane et les herbes hautes." },
+ { "id": "djembe_ball", "nom": "Djembé Ball", "categorie": "ball", "region": "afikala", "prix": 250, "bonus": { "types": ["sonore", "normal"], "multiplicateur": 2 }, "description": "×2 sur les types Sonore et Normal." },
+ { "id": "baobab_ball", "nom": "Baobab Ball", "categorie": "ball", "region": "afikala", "prix": 300, "bonus": { "types": ["plante"], "multiplicateur": 3 }, "description": "×3 sur les créatures Plante." },
+ { "id": "oasis_ball", "nom": "Oasis Ball", "categorie": "ball", "region": "afikala", "prix": 350, "bonus": { "zones": ["far"], "multiplicateur": 4 }, "description": "×4 dans les zones désertiques." },
+ { "id": "masque_ball", "nom": "Masque Ball", "categorie": "ball", "region": "afikala", "prix": 350, "bonus": { "types": ["spectre", "psy"], "multiplicateur": 3 }, "description": "×3 sur Spectre et Psy." },
+ { "id": "safari_afik", "nom": "Safari Ball Afik", "categorie": "ball", "region": "afikala", "prix": 400, "bonus": { "partout": true, "multiplicateur": 2 }, "description": "×2 ; la créature capturée gagne en vitesse." },
+
+ { "id": "canyon_ball", "nom": "Canyon Ball", "categorie": "ball", "region": "ameritopia", "prix": 250, "bonus": { "zones": ["hills"], "multiplicateur": 3 }, "description": "×3 dans les canyons et collines." },
+ { "id": "liberty_ball", "nom": "Liberty Ball", "categorie": "ball", "region": "ameritopia", "prix": 300, "bonus": { "partout": true, "multiplicateur": 1.5 }, "description": "×1.5 partout." },
+ { "id": "totem_ball", "nom": "Totem Ball", "categorie": "ball", "region": "ameritopia", "prix": 300, "bonus": { "types": ["totem", "orage"], "multiplicateur": 3 }, "description": "×3 sur Totem et Orage." },
+ { "id": "jungle_ball", "nom": "Jungle Ball", "categorie": "ball", "region": "ameritopia", "prix": 300, "bonus": { "zones": ["forest"], "types": ["jungle"], "multiplicateur": 3 }, "description": "×3 en jungle." },
+ { "id": "glacier_ball", "nom": "Glacier Ball", "categorie": "ball", "region": "ameritopia", "prix": 350, "bonus": { "types": ["glace", "boreal"], "multiplicateur": 3 }, "description": "×3 sur Glace et Boréal." },
+ { "id": "rodeo_ball", "nom": "Rodéo Ball", "categorie": "ball", "region": "ameritopia", "prix": 350, "bonus": { "types": ["normal", "combat"], "multiplicateur": 2.5 }, "description": "×2.5 sur Normal et Combat." },
+
+ { "id": "zen_ball", "nom": "Zen Ball", "categorie": "ball", "region": "ashikawa", "prix": 300, "bonus": { "types": ["karma", "psy"], "multiplicateur": 3 }, "description": "×3 sur Karma et Psy." },
+ { "id": "origami_ball", "nom": "Origami Ball", "categorie": "ball", "region": "ashikawa", "prix": 300, "bonus": { "types": ["vol", "vent"], "multiplicateur": 3 }, "description": "×3 sur Vol et Vent." },
+ { "id": "samourai_ball", "nom": "Samouraï Ball", "categorie": "ball", "region": "ashikawa", "prix": 300, "bonus": { "types": ["combat", "acier"], "multiplicateur": 3 }, "description": "×3 sur Combat et Acier." },
+ { "id": "lotus_ball", "nom": "Lotus Ball", "categorie": "ball", "region": "ashikawa", "prix": 300, "bonus": { "zones": ["shore"], "multiplicateur": 3 }, "description": "×3 près de l'eau." },
+ { "id": "encens_ball", "nom": "Encens Ball", "categorie": "ball", "region": "ashikawa", "prix": 350, "bonus": { "types": ["yokai", "spectre"], "multiplicateur": 3 }, "description": "×3 sur Yōkai et Spectre." },
+ { "id": "dragon_ball", "nom": "Dragon Ball Ryū", "categorie": "ball", "region": "ashikawa", "prix": 400, "bonus": { "types": ["dragon"], "multiplicateur": 3 }, "description": "×3 sur Dragon." },
+
+ { "id": "chevalier_ball", "nom": "Chevalier Ball", "categorie": "ball", "region": "euroterra", "prix": 300, "bonus": { "types": ["chevalerie", "acier", "combat"], "multiplicateur": 3 }, "description": "×3 sur Chevalerie, Acier, Combat." },
+ { "id": "gothique_ball", "nom": "Gothique Ball", "categorie": "ball", "region": "euroterra", "prix": 300, "bonus": { "types": ["brume", "tenebres", "spectre"], "multiplicateur": 3 }, "description": "×3 sur Brume, Ténèbres, Spectre." },
+ { "id": "couronne_ball", "nom": "Couronne Ball", "categorie": "ball", "region": "euroterra", "prix": 400, "bonus": { "partout": true, "multiplicateur": 1.5 }, "description": "×1.5 partout." },
+ { "id": "rune_ball", "nom": "Rune Ball", "categorie": "ball", "region": "euroterra", "prix": 350, "bonus": { "types": ["rune", "glace"], "multiplicateur": 3 }, "description": "×3 sur Runique et Glace." },
+ { "id": "rose_ball", "nom": "Rose Ball", "categorie": "ball", "region": "euroterra", "prix": 300, "bonus": { "types": ["fee", "plante"], "multiplicateur": 3 }, "description": "×3 sur Fée et Plante." },
+ { "id": "horloge_ball", "nom": "Horloge Ball", "categorie": "ball", "region": "euroterra", "prix": 350, "bonus": { "types": ["temps", "acier"], "multiplicateur": 3 }, "description": "×3 sur Temps et Acier." },
+
+ { "id": "potion", "nom": "Potion", "categorie": "soin", "prix": 150, "soin": 30, "description": "Rend 30 PV." },
+ { "id": "super_potion", "nom": "Super Potion", "categorie": "soin", "prix": 400, "soin": 80, "description": "Rend 80 PV." },
+ { "id": "hyper_potion", "nom": "Hyper Potion", "categorie": "soin", "prix": 900, "soin": 200, "description": "Rend 200 PV." },
+ { "id": "rappel", "nom": "Rappel", "categorie": "soin", "prix": 1200, "soin": 0.5, "ranime": true, "description": "Ranime une créature K.O. avec la moitié de ses PV." },
+ { "id": "antidote", "nom": "Remède Universel", "categorie": "soin", "prix": 300, "soinStatut": true, "description": "Soigne tout problème de statut." },
+
+ { "id": "gemme_ascendance", "nom": "Gemme d'Ascendance", "categorie": "boost_hold", "typeBoost": "ascendance", "description": "Objet tenu : permet l'Ascendance (forme de combat)." },
+ { "id": "relique_heritage_normal", "nom": "Relique Héritage (Normal)", "categorie": "boost_hold", "typeBoost": "frappe_heritage", "typeRelique": "normal", "description": "Amplifie une capacité Normal." },
+ { "id": "relique_heritage_solaire", "nom": "Relique Héritage (Solaire)", "categorie": "boost_hold", "typeBoost": "frappe_heritage", "typeRelique": "solaire", "description": "Amplifie une capacité Solaire." },
+ { "id": "relique_heritage_feu", "nom": "Relique Héritage (Feu)", "categorie": "boost_hold", "typeBoost": "frappe_heritage", "typeRelique": "feu", "description": "Amplifie une capacité Feu." },
+ { "id": "relique_heritage_eau", "nom": "Relique Héritage (Eau)", "categorie": "boost_hold", "typeBoost": "frappe_heritage", "typeRelique": "eau", "description": "Amplifie une capacité Eau." },
+ { "id": "relique_heritage_plante", "nom": "Relique Héritage (Plante)", "categorie": "boost_hold", "typeBoost": "frappe_heritage", "typeRelique": "plante", "description": "Amplifie une capacité Plante." },
+ { "id": "masque_ancestral", "nom": "Masque Ancestral", "categorie": "boost_hold", "typeBoost": "masqueveil", "description": "Objet tenu : permet le Masqu'Éveil (Afikala)." },
+ { "id": "totem_esprit", "nom": "Totem d'Esprit", "categorie": "boost_hold", "typeBoost": "totem_spirit", "description": "Objet tenu : permet le Totem-Spirit (Ameritopia)." },
+ { "id": "parchemin_satori", "nom": "Parchemin Satori", "categorie": "boost_hold", "typeBoost": "satori_yokai", "description": "Objet tenu : permet le Satori-Yōkai (Ashikawa)." },
+ { "id": "rune_serment", "nom": "Rune du Serment", "categorie": "boost_hold", "typeBoost": "benediction_runique", "description": "Objet tenu : permet la Bénédiction Runique (Euroterra)." },
+
+ { "id": "carte_continents", "nom": "Carte des Quatre Continents", "categorie": "cle", "description": "Ouvre la carte mondiale (touche Y)." }
+]

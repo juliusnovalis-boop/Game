@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+:root {
+  --font-ui: "Trebuchet MS", "Segoe UI", "Helvetica Neue", system-ui, sans-serif;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #0b1030;
+  color: #fff;
+  font-family: var(--font-ui);
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+canvas {
+  display: block;
+  touch-action: none;
+  outline: none;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+button:disabled {
+  cursor: not-allowed;
+}
+
+.glass-panel {
+  background: linear-gradient(135deg, rgba(14, 22, 56, 0.84), rgba(34, 20, 74, 0.8));
+  border: 1.5px solid rgba(125, 249, 255, 0.45);
+  border-radius: 18px;
+  box-shadow: 0 10px 40px rgba(0, 0, 20, 0.45), inset 0 0 30px rgba(125, 249, 255, 0.06);
+  backdrop-filter: blur(10px);
+  color: #fff;
+}
+
+.battle-panel {
+  background: linear-gradient(120deg, rgba(10, 16, 48, 0.9), rgba(44, 22, 84, 0.84));
+  border: 2px solid rgba(255, 255, 255, 0.6);
+  border-radius: 14px 34px 14px 34px;
+  box-shadow: 0 8px 28px rgba(0, 0, 20, 0.5), inset 0 0 22px rgba(125, 249, 255, 0.08);
+  backdrop-filter: blur(6px);
+}
+
+.battle-textbox {
+  background: linear-gradient(135deg, rgba(8, 14, 44, 0.9), rgba(30, 16, 66, 0.86));
+  border: 2.5px solid rgba(255, 255, 255, 0.75);
+  border-radius: 22px;
+  box-shadow: 0 10px 34px rgba(0, 0, 20, 0.55), inset 0 0 26px rgba(125, 249, 255, 0.08);
+  backdrop-filter: blur(8px);
+}
+
+.title-logo {
+  background: linear-gradient(180deg, #ffffff 8%, #aef6ff 45%, #5b86ff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 0 rgba(20, 20, 90, 0.7)) drop-shadow(0 0 28px rgba(125, 249, 255, 0.55));
+  letter-spacing: -0.02em;
+}
+
+.toast-in {
+  animation: toast-in 380ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+}
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(-14px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.prompt-pulse {
+  animation: prompt-pulse 1.4s ease-in-out infinite;
+}
+@keyframes prompt-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(125, 249, 255, 0.5);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 0 22px 4px rgba(125, 249, 255, 0.35);
+  }
+}
+
+.move-btn:not(:disabled):hover {
+  transform: translateY(-2px) scale(1.02);
+  filter: brightness(1.12);
+}
+.move-btn {
+  transition: transform 140ms, filter 140ms;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(125, 249, 255, 0.35);
+  border-radius: 8px;
+}
+
+button:focus-visible {
+  outline: 3px solid #7df9ff;
+  outline-offset: 2px;
+}

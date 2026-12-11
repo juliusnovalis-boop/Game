@@ -1,0 +1,106 @@
+{
+ "travel": { "openFromStart": false, "showLockedRegions": true },
+ "ordre": ["afikala", "ameritopia", "ashikawa", "euroterra"],
+ "regions": {
+  "afikala": {
+   "nom": "Afikala", "continent": "Afrique", "villeDepart": "Village Soleilna", "ligue": "Mont Kilimanjaro",
+   "professeur": { "id": "baobara", "nom": "Prof. Baobara", "specialite": "Symbiose" },
+   "rivaux": ["kofi", "amina"], "infirmiere": { "nom": "Amara", "assistant": "guerilion" },
+   "team": { "nom": "Team Poussière", "chef": "SEKHMET", "admins": ["ARIDUS", "SIROCCA"], "flagChef": "chef_sekhmet_battu" },
+   "boostSignature": "masqueveil", "typesDominants": ["sable", "savane", "solaire", "ancetre", "sonore"],
+   "starters": ["flambaobab", "cameleolia", "hippotide"], "legendaires": ["soleonix", "lunafrika", "gaiatitan"],
+   "niveauBase": 3,
+   "theme": {
+    "seed": 11, "musique": "djembe", "ciel": "chaud_dore",
+    "palette": ["#C98A3B", "#9E4A2E", "#6E7F3C", "#E8B84B"],
+    "terrain": { "grassA": "#9aa645", "grassB": "#6E7F3C", "dry": "#E8B84B", "sand": "#ecd29a", "rock": "#9E4A2E", "dirt": "#C98A3B", "seabed": "#4a7a6a" },
+    "sky": { "sun": [100, 26, 60], "turbidity": 7, "rayleigh": 1.5, "mie": 0.008, "fog": "#f0d8a8", "hemiSky": "#ffe6b0", "hemiGround": "#9a8040", "sunColor": "#ffe2b0", "fogNear": 40, "fogFar": 300 },
+    "water": { "deep": "#2a7a8a", "shallow": "#6ad0c0" },
+    "props": { "arbres": "baobab", "rochers": "gres", "centre": "hutte", "porte": "djembe", "banniereA": "#e8742a", "banniereB": "#2a7a3a" }
+   },
+   "rencontres": {
+    "plains": [["zebrillon", 4, 1], ["termitelle", 3, 1], ["rattamba", 3, 3], ["voltik", 2, 3], ["girafonie", 1, 8]],
+    "forest": [["cameleolia", 2, 1], ["termitelle", 3, 1], ["orchideadly", 2, 8], ["gorilliane", 1, 10]],
+    "hills": [["dunelynx", 3, 1], ["scarabor", 3, 4], ["voltik", 2, 3], ["rhinovolcan", 1, 12]],
+    "shore": [["pelicanor", 4, 1], ["hippotide", 3, 1], ["caimanox", 1, 8], ["tigrabranche", 1, 10]],
+    "far": [["dunelynx", 3, 1], ["scorpiodune", 2, 8], ["guepombre", 1, 10], ["masquespectre", 1, 10]]
+   },
+   "traversee": { "point": "Cap Espérance", "arrivee": "Port Marítimo", "vers": "ameritopia", "condition": { "badges": 8, "flag": "chef_sekhmet_battu", "texte": "8 badges d'Afikala + vaincre Sekhmet" } }
+  },
+  "ameritopia": {
+   "nom": "Ameritopia", "continent": "Amériques", "villeDepart": "Village Maïzena", "ligue": "Glaciers du Grand Nord",
+   "professeur": { "id": "sequoia", "nom": "Prof. Sequoia", "specialite": "Adaptation" },
+   "rivaux": ["diego", "maple"], "infirmiere": { "nom": "Sierra", "assistant": "bisonpanse" },
+   "team": { "nom": "Team Conquête", "chef": "CORTEZ", "admins": ["GOLDEN", "VICTORIA"], "flagChef": "chef_cortez_battu" },
+   "boostSignature": "totem_spirit", "typesDominants": ["orage", "totem", "jungle", "boreal", "industrie"],
+   "starters": ["coyotflamme", "racovert", "castoreau"], "legendaires": ["thundereagal", "quetzacoatl", "wendimoth"],
+   "niveauBase": 46,
+   "theme": {
+    "seed": 23, "musique": "plaines", "ciel": "orageux",
+    "palette": ["#B4553A", "#2E7D4F", "#7FB8D8", "#C47A4A"],
+    "terrain": { "grassA": "#4f9a4a", "grassB": "#2E7D4F", "dry": "#C47A4A", "sand": "#e0b890", "rock": "#B4553A", "dirt": "#a86a4a", "seabed": "#2f6a78" },
+    "sky": { "sun": [60, 36, 100], "turbidity": 3, "rayleigh": 2.0, "mie": 0.004, "fog": "#bcd0e0", "hemiSky": "#c8dcf0", "hemiGround": "#5a6a40", "sunColor": "#fff4e0", "fogNear": 50, "fogFar": 330 },
+    "water": { "deep": "#1a5a9a", "shallow": "#5ac8e0" },
+    "props": { "arbres": "jungle", "rochers": "mesa", "centre": "ranch", "porte": "pyramide", "banniereA": "#B4553A", "banniereB": "#2E7D4F" }
+   },
+   "rencontres": {
+    "plains": [["coyotflamme", 3, 1], ["bisonpanse", 3, 1], ["voltik", 2, 1], ["mentalon", 1, 1]],
+    "forest": [["racovert", 3, 1], ["racolianes", 2, 1], ["castoreau", 2, 1], ["mentalon", 1, 1]],
+    "hills": [["coyotbrasier", 2, 1], ["givrelin", 3, 1], ["voltik", 2, 1], ["bisonpanse", 2, 1]],
+    "shore": [["castoreau", 3, 1], ["castorbarrage", 2, 1], ["givrelin", 1, 1]],
+    "far": [["givrelin", 3, 1], ["coyotinferno", 1, 1], ["sequoiaton", 1, 1], ["titancastor", 1, 1]]
+   },
+   "traversee": { "point": "Côte caraïbe", "arrivee": "Île aux Épices", "vers": "ashikawa", "condition": { "badges": 8, "flag": "chef_cortez_battu", "texte": "8 badges d'Ameritopia + vaincre Cortez" } }
+  },
+  "ashikawa": {
+   "nom": "Ashikawa", "continent": "Asie", "villeDepart": "Village Rizikawa", "ligue": "Himalaya",
+   "professeur": { "id": "ginkgo", "nom": "Prof. Ginkgo", "specialite": "Évolution spirituelle" },
+   "rivaux": ["ren", "hana"], "infirmiere": { "nom": "Sakura", "assistant": "tsurukea" },
+   "team": { "nom": "Shogunate", "chef": "RAIDEN", "admins": ["KUNOICHI", "DAIMYO"], "flagChef": "chef_raiden_battu" },
+   "boostSignature": "satori_yokai", "typesDominants": ["yokai", "bois", "vent", "karma", "neon"],
+   "starters": ["tanukiflam", "pandaboo", "koiryu"], "legendaires": ["shinryujin", "byakkomara", "genbushin"],
+   "niveauBase": 68,
+   "theme": {
+    "seed": 37, "musique": "shakuhachi", "ciel": "brume_verte",
+    "palette": ["#2F3A4A", "#C8402E", "#5E9E5A", "#4A3A6E"],
+    "terrain": { "grassA": "#7ab85a", "grassB": "#5E9E5A", "dry": "#a8c070", "sand": "#d8d0b0", "rock": "#5a6070", "dirt": "#8a7a6a", "seabed": "#2f6a6a" },
+    "sky": { "sun": [-80, 30, 60], "turbidity": 5, "rayleigh": 1.2, "mie": 0.006, "fog": "#c0d8c8", "hemiSky": "#d0f0d8", "hemiGround": "#4a6a50", "sunColor": "#f4ffe8", "fogNear": 35, "fogFar": 260 },
+    "water": { "deep": "#2a7a7a", "shallow": "#7ae0c0" },
+    "props": { "arbres": "bambou", "rochers": "granit", "centre": "pagode", "porte": "torii", "banniereA": "#C8402E", "banniereB": "#4A3A6E" }
+   },
+   "rencontres": {
+    "plains": [["tanukiflam", 3, 1], ["tsurukea", 2, 1], ["ventalon", 2, 1], ["voltneon", 2, 1]],
+    "forest": [["pandaboo", 3, 1], ["pandabambou", 2, 1], ["koiryu", 2, 1], ["tsurukea", 1, 1]],
+    "hills": [["ventalon", 3, 1], ["tanukiyokai", 2, 1], ["voltneon", 2, 1]],
+    "shore": [["koiryu", 3, 1], ["koidragon", 2, 1], ["tsurukea", 1, 1]],
+    "far": [["voltneon", 3, 1], ["yokaiblaze", 1, 1], ["shogunbamboo", 1, 1], ["empereur_ryu", 1, 1]]
+   },
+   "traversee": { "point": "Steppe du Vent", "arrivee": "Fjords du Nord", "vers": "euroterra", "condition": { "badges": 8, "flag": "chef_raiden_battu", "texte": "8 badges d'Ashikawa + vaincre Raiden" } }
+  },
+  "euroterra": {
+   "nom": "Euroterra", "continent": "Europe", "villeDepart": "Village Provencia", "ligue": "Château Excalibur",
+   "professeur": { "id": "darwin", "nom": "Prof. Darwin", "specialite": "Sélection naturelle" },
+   "rivaux": ["arthur", "elara"], "infirmiere": { "nom": "Élise", "assistant": "licornea" },
+   "team": { "nom": "Team Couronne", "chef": "MALACHAR", "admins": ["BARON", "COMTESSE", "INQUISITEUR"], "flagChef": "chef_malachar_battu" },
+   "boostSignature": "benediction_runique", "typesDominants": ["rune", "brume", "chevalerie", "temps", "marin"],
+   "starters": ["dragonnet", "faeloup", "phoquevalier"], "legendaires": ["cervanctus", "fenrixion", "arthurion"],
+   "niveauBase": 83,
+   "theme": {
+    "seed": 53, "musique": "cordes", "ciel": "brume_froide",
+    "palette": ["#8A8F88", "#C9A24A", "#7E9688", "#3E4A66"],
+    "terrain": { "grassA": "#6a9a58", "grassB": "#4a7a48", "dry": "#8aa070", "sand": "#c8c0a8", "rock": "#8A8F88", "dirt": "#7a6a52", "seabed": "#2f5a6a" },
+    "sky": { "sun": [-40, 22, 80], "turbidity": 8, "rayleigh": 0.8, "mie": 0.01, "fog": "#aebcc0", "hemiSky": "#c8d4e0", "hemiGround": "#4a5a48", "sunColor": "#f0f0ff", "fogNear": 30, "fogFar": 240 },
+    "water": { "deep": "#2a5a8a", "shallow": "#6ab0c8" },
+    "props": { "arbres": "chene", "rochers": "ardoise", "centre": "auberge", "porte": "chateau", "banniereA": "#3E4A66", "banniereB": "#C9A24A" }
+   },
+   "rencontres": {
+    "plains": [["dragonnet", 3, 1], ["licornea", 2, 1], ["horlogolem", 2, 1], ["runeur", 1, 1]],
+    "forest": [["faeloup", 3, 1], ["loupfae", 2, 1], ["licornea", 2, 1]],
+    "hills": [["runeur", 3, 1], ["horlogolem", 2, 1], ["dragonnier", 1, 1]],
+    "shore": [["phoquevalier", 3, 1], ["phoquevaillant", 2, 1], ["runeur", 1, 1]],
+    "far": [["runeur", 3, 1], ["garouverne", 1, 1], ["excaliburn", 1, 1], ["vikinguphoque", 1, 1]]
+   },
+   "traversee": null
+  }
+ }
+}

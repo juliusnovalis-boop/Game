@@ -1,0 +1,956 @@
+[
+ {
+  "id": "gym_afikala_1",
+  "region": "afikala",
+  "numero": 1,
+  "champion": "BAYO",
+  "role": "champion",
+  "typeSpecialise": [
+   "normal",
+   "sonore"
+  ],
+  "badge": "badge_rythme",
+  "nomBadge": "Rythme",
+  "lieu": "Cité Djembé",
+  "salle": "Arène musicale : puzzles rythmiques",
+  "phrase": "Le rythme de la savane coule dans mes veines ! Montre-moi ta cadence !",
+  "equipe": [
+   {
+    "espece": "rattamba",
+    "niveau": 9
+   },
+   {
+    "espece": "girafonie",
+    "niveau": 11
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_afikala_2",
+  "region": "afikala",
+  "numero": 2,
+  "champion": "NALA",
+  "role": "champion",
+  "typeSpecialise": [
+   "insecte"
+  ],
+  "badge": "badge_colonie",
+  "nomBadge": "Colonie",
+  "lieu": "Bourgade Termitia",
+  "salle": "Termitière géante : labyrinthe de tunnels",
+  "phrase": "Les insectes bâtissent des empires ! Peux-tu les renverser ?",
+  "equipe": [
+   {
+    "espece": "termitron",
+    "niveau": 15
+   },
+   {
+    "espece": "scarabor",
+    "niveau": 17
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_afikala_3",
+  "region": "afikala",
+  "numero": 3,
+  "champion": "MARIAME",
+  "role": "champion",
+  "typeSpecialise": [
+   "eau"
+  ],
+  "badge": "badge_courant",
+  "nomBadge": "Courant",
+  "lieu": "Ville Fluviana",
+  "salle": "Arène flottante : combats sur des radeaux",
+  "phrase": "Les rivières sont les veines de notre terre. Sens leur puissance !",
+  "equipe": [
+   {
+    "espece": "caimanox",
+    "niveau": 20
+   },
+   {
+    "espece": "marehippo",
+    "niveau": 22
+   },
+   {
+    "espece": "tigrabranche",
+    "niveau": 24
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_afikala_4",
+  "region": "afikala",
+  "numero": 4,
+  "champion": "KWAME",
+  "role": "champion",
+  "typeSpecialise": [
+   "plante",
+   "savane"
+  ],
+  "badge": "badge_canopee",
+  "nomBadge": "Canopée",
+  "lieu": "Forêt de Baobabia",
+  "salle": "Arène dans les canopées : grimper d'arbre en arbre",
+  "phrase": "La forêt est ma famille. Ses racines sont plus fortes que tout !",
+  "equipe": [
+   {
+    "espece": "gorilliane",
+    "niveau": 26
+   },
+   {
+    "espece": "baobabrute",
+    "niveau": 28
+   },
+   {
+    "espece": "orchideadly",
+    "niveau": 30
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_afikala_5",
+  "region": "afikala",
+  "numero": 5,
+  "champion": "ZUBERI",
+  "role": "champion",
+  "typeSpecialise": [
+   "feu",
+   "solaire"
+  ],
+  "badge": "badge_cratere",
+  "nomBadge": "Cratère",
+  "lieu": "Plateau Masakara",
+  "salle": "Cratère volcanique : plateformes au-dessus de la lave",
+  "phrase": "Le feu de la terre brûle en moi ! Ose m'affronter !",
+  "equipe": [
+   {
+    "espece": "hyenalave",
+    "niveau": 32
+   },
+   {
+    "espece": "flamingrage",
+    "niveau": 34
+   },
+   {
+    "espece": "rhinovolcan",
+    "niveau": 36
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_afikala_6",
+  "region": "afikala",
+  "numero": 6,
+  "champion": "SANAA",
+  "role": "champion",
+  "typeSpecialise": [
+   "spectre",
+   "ancetre"
+  ],
+  "badge": "badge_ancetre",
+  "nomBadge": "Ancêtre",
+  "lieu": "Village Espritva",
+  "salle": "Village de nuit : illusions et masques qui bougent",
+  "phrase": "Les esprits des ancêtres me guident. Entends-tu leur voix ?",
+  "equipe": [
+   {
+    "espece": "masquespectre",
+    "niveau": 38
+   },
+   {
+    "espece": "guepombre",
+    "niveau": 40
+   },
+   {
+    "espece": "ancetron",
+    "niveau": 42
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_afikala_7",
+  "region": "afikala",
+  "numero": 7,
+  "champion": "TARIQ",
+  "role": "champion",
+  "typeSpecialise": [
+   "sol",
+   "sable"
+  ],
+  "badge": "badge_mirage",
+  "nomBadge": "Mirage",
+  "lieu": "Oasis Mirajin",
+  "salle": "Temple de sable : tempêtes et illusions",
+  "phrase": "Le désert cache ses secrets sous le sable. Creuse pour les trouver !",
+  "equipe": [
+   {
+    "espece": "scorpiodune",
+    "niveau": 42
+   },
+   {
+    "espece": "fennecsable",
+    "niveau": 44
+   },
+   {
+    "espece": "serpedune",
+    "niveau": 46
+   },
+   {
+    "espece": "scarasable",
+    "niveau": 48
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_afikala_8",
+  "region": "afikala",
+  "numero": 8,
+  "champion": "MANDÉLA",
+  "role": "champion",
+  "typeSpecialise": [
+   "combat"
+  ],
+  "badge": "badge_courage",
+  "nomBadge": "Courage",
+  "lieu": "Cap Espérance",
+  "salle": "Colisée antique : épreuves de courage",
+  "phrase": "La vraie force vient du cœur. Prouve que le tien est indomptable !",
+  "equipe": [
+   {
+    "espece": "zuluguerr",
+    "niveau": 45
+   },
+   {
+    "espece": "buffleguerre",
+    "niveau": 47
+   },
+   {
+    "espece": "aiglemartial",
+    "niveau": 49
+   },
+   {
+    "espece": "lionbataille",
+    "niveau": 51
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_ameritopia_1",
+  "region": "ameritopia",
+  "numero": 1,
+  "champion": "PEPE",
+  "role": "champion",
+  "typeSpecialise": [
+   "plante",
+   "jungle"
+  ],
+  "badge": "badge_recolte",
+  "nomBadge": "Récolte",
+  "lieu": "Village Maïzena",
+  "salle": "Champs de maïs en labyrinthe",
+  "phrase": "Le maïs pousse, la jungle gronde !",
+  "equipe": [
+   {
+    "espece": "auto:plante",
+    "niveau": 46
+   },
+   {
+    "espece": "auto:jungle",
+    "niveau": 48
+   },
+   {
+    "espece": "auto:plante",
+    "niveau": 50
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ameritopia_2",
+  "region": "ameritopia",
+  "numero": 2,
+  "champion": "IXCHEL",
+  "role": "champion",
+  "typeSpecialise": [
+   "psy",
+   "totem"
+  ],
+  "badge": "badge_prophetie",
+  "nomBadge": "Prophétie",
+  "lieu": "Cité Aztékia",
+  "salle": "Pyramide à degrés : visions du futur",
+  "phrase": "Les étoiles m'ont dit que tu viendrais.",
+  "equipe": [
+   {
+    "espece": "auto:psy",
+    "niveau": 49
+   },
+   {
+    "espece": "auto:totem",
+    "niveau": 51
+   },
+   {
+    "espece": "auto:psy",
+    "niveau": 53
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ameritopia_3",
+  "region": "ameritopia",
+  "numero": 3,
+  "champion": "CLAY",
+  "role": "champion",
+  "typeSpecialise": [
+   "roche"
+  ],
+  "badge": "badge_strate",
+  "nomBadge": "Strate",
+  "lieu": "Canyon Rouge",
+  "salle": "Parois de canyon et éboulis",
+  "phrase": "Chaque strate raconte une histoire !",
+  "equipe": [
+   {
+    "espece": "auto:roche",
+    "niveau": 52
+   },
+   {
+    "espece": "auto:roche",
+    "niveau": 54
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ameritopia_4",
+  "region": "ameritopia",
+  "numero": 4,
+  "champion": "FLORA",
+  "role": "champion",
+  "typeSpecialise": [
+   "poison",
+   "jungle"
+  ],
+  "badge": "badge_venin",
+  "nomBadge": "Venin",
+  "lieu": "Jungle Amazonia",
+  "salle": "Pont de lianes au-dessus du fleuve",
+  "phrase": "Ma jungle est belle… et mortelle.",
+  "equipe": [
+   {
+    "espece": "auto:poison",
+    "niveau": 55
+   },
+   {
+    "espece": "auto:jungle",
+    "niveau": 57
+   },
+   {
+    "espece": "auto:poison",
+    "niveau": 59
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ameritopia_5",
+  "region": "ameritopia",
+  "numero": 5,
+  "champion": "STONE",
+  "role": "champion",
+  "typeSpecialise": [
+   "electrik",
+   "industrie"
+  ],
+  "badge": "badge_neon",
+  "nomBadge": "Néon",
+  "lieu": "Mégapole Liberta",
+  "salle": "Usine électrifiée sous la pluie",
+  "phrase": "La ville ne dort jamais, mes machines non plus !",
+  "equipe": [
+   {
+    "espece": "auto:electrik",
+    "niveau": 58
+   },
+   {
+    "espece": "auto:industrie",
+    "niveau": 60
+   },
+   {
+    "espece": "auto:electrik",
+    "niveau": 62
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ameritopia_6",
+  "region": "ameritopia",
+  "numero": 6,
+  "champion": "AUTUMN",
+  "role": "champion",
+  "typeSpecialise": [
+   "fee"
+  ],
+  "badge": "badge_enchantement",
+  "nomBadge": "Enchantement",
+  "lieu": "Forêt d'Érable",
+  "salle": "Clairière de feuilles rousses",
+  "phrase": "Les feuilles tombent, la magie reste.",
+  "equipe": [
+   {
+    "espece": "auto:fee",
+    "niveau": 61
+   },
+   {
+    "espece": "auto:fee",
+    "niveau": 63
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_ameritopia_7",
+  "region": "ameritopia",
+  "numero": 7,
+  "champion": "GRIZZWALD",
+  "role": "champion",
+  "typeSpecialise": [
+   "acier"
+  ],
+  "badge": "badge_forge",
+  "nomBadge": "Forge",
+  "lieu": "Montagnes Rocheuses",
+  "salle": "Forge de mine géante",
+  "phrase": "L'acier se forge dans le feu et la patience.",
+  "equipe": [
+   {
+    "espece": "auto:acier",
+    "niveau": 64
+   },
+   {
+    "espece": "auto:acier",
+    "niveau": 66
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_ameritopia_8",
+  "region": "ameritopia",
+  "numero": 8,
+  "champion": "AURORA",
+  "role": "champion",
+  "typeSpecialise": [
+   "glace",
+   "boreal"
+  ],
+  "badge": "badge_polaire",
+  "nomBadge": "Polaire",
+  "lieu": "Glaciers du Nord",
+  "salle": "Palais de glace sous l'aurore",
+  "phrase": "Le Grand Nord ne pardonne pas.",
+  "equipe": [
+   {
+    "espece": "auto:glace",
+    "niveau": 67
+   },
+   {
+    "espece": "auto:boreal",
+    "niveau": 69
+   },
+   {
+    "espece": "auto:glace",
+    "niveau": 71
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_ashikawa_1",
+  "region": "ashikawa",
+  "numero": 1,
+  "champion": "RAJAN",
+  "role": "champion",
+  "typeSpecialise": [
+   "feu"
+  ],
+  "badge": "badge_epice",
+  "nomBadge": "Épice",
+  "lieu": "Île aux Épices",
+  "salle": "Marché de braises et d'épices",
+  "phrase": "Mes piments brûlent plus fort que ton courage !",
+  "equipe": [
+   {
+    "espece": "auto:feu",
+    "niveau": 68
+   },
+   {
+    "espece": "auto:feu",
+    "niveau": 70
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ashikawa_2",
+  "region": "ashikawa",
+  "numero": 2,
+  "champion": "CORALIA",
+  "role": "champion",
+  "typeSpecialise": [
+   "eau"
+  ],
+  "badge": "badge_perle",
+  "nomBadge": "Perle",
+  "lieu": "Côte des Perles",
+  "salle": "Bassin de koï et plongeoirs",
+  "phrase": "La perle naît dans la patience de l'eau.",
+  "equipe": [
+   {
+    "espece": "auto:eau",
+    "niveau": 70
+   },
+   {
+    "espece": "auto:eau",
+    "niveau": 72
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ashikawa_3",
+  "region": "ashikawa",
+  "numero": 3,
+  "champion": "TETSUO",
+  "role": "champion",
+  "typeSpecialise": [
+   "acier",
+   "chevalerie"
+  ],
+  "badge": "badge_lame",
+  "nomBadge": "Lame",
+  "lieu": "Forge des Lames",
+  "salle": "Dojo de forgerons",
+  "phrase": "Ma lame ne connaît pas la peur.",
+  "equipe": [
+   {
+    "espece": "auto:acier",
+    "niveau": 72
+   },
+   {
+    "espece": "auto:chevalerie",
+    "niveau": 74
+   },
+   {
+    "espece": "auto:acier",
+    "niveau": 76
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ashikawa_4",
+  "region": "ashikawa",
+  "numero": 4,
+  "champion": "HINATA",
+  "role": "champion",
+  "typeSpecialise": [
+   "roche",
+   "temps"
+  ],
+  "badge": "badge_magma",
+  "nomBadge": "Magma",
+  "lieu": "Montagne de Magma",
+  "salle": "Temple de lave et d'horloges",
+  "phrase": "Le temps érode même la roche.",
+  "equipe": [
+   {
+    "espece": "auto:roche",
+    "niveau": 74
+   },
+   {
+    "espece": "auto:temps",
+    "niveau": 76
+   },
+   {
+    "espece": "auto:roche",
+    "niveau": 78
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ashikawa_5",
+  "region": "ashikawa",
+  "numero": 5,
+  "champion": "CYBER",
+  "role": "champion",
+  "typeSpecialise": [
+   "electrik",
+   "neon"
+  ],
+  "badge": "badge_circuit",
+  "nomBadge": "Circuit",
+  "lieu": "Néotokya",
+  "salle": "Rues de néon et hologrammes",
+  "phrase": "Connecte-toi, dresseur, si tu l'oses !",
+  "equipe": [
+   {
+    "espece": "auto:electrik",
+    "niveau": 76
+   },
+   {
+    "espece": "auto:neon",
+    "niveau": 78
+   },
+   {
+    "espece": "auto:electrik",
+    "niveau": 80
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_ashikawa_6",
+  "region": "ashikawa",
+  "numero": 6,
+  "champion": "MEI LIN",
+  "role": "champion",
+  "typeSpecialise": [
+   "plante",
+   "bois"
+  ],
+  "badge": "badge_bambou",
+  "nomBadge": "Bambou",
+  "lieu": "Forêt de Bambou",
+  "salle": "Dojo de bambous mouvants",
+  "phrase": "Plie comme le bambou, ne romps jamais.",
+  "equipe": [
+   {
+    "espece": "auto:plante",
+    "niveau": 78
+   },
+   {
+    "espece": "auto:bois",
+    "niveau": 80
+   },
+   {
+    "espece": "auto:plante",
+    "niveau": 82
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_ashikawa_7",
+  "region": "ashikawa",
+  "numero": 7,
+  "champion": "BODHI",
+  "role": "champion",
+  "typeSpecialise": [
+   "psy",
+   "karma"
+  ],
+  "badge": "badge_nirvana",
+  "nomBadge": "Nirvana",
+  "lieu": "Temple d'Éveil",
+  "salle": "Jardin zen aux illusions",
+  "phrase": "La paix est un combat intérieur.",
+  "equipe": [
+   {
+    "espece": "auto:psy",
+    "niveau": 80
+   },
+   {
+    "espece": "auto:karma",
+    "niveau": 82
+   },
+   {
+    "espece": "auto:psy",
+    "niveau": 84
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_ashikawa_8",
+  "region": "ashikawa",
+  "numero": 8,
+  "champion": "KHAN",
+  "role": "champion",
+  "typeSpecialise": [
+   "dragon",
+   "vent"
+  ],
+  "badge": "badge_dynaste",
+  "nomBadge": "Dynaste",
+  "lieu": "Steppe du Vent",
+  "salle": "Plateau de cavalerie céleste",
+  "phrase": "Chevauche le vent ou sois balayé !",
+  "equipe": [
+   {
+    "espece": "auto:dragon",
+    "niveau": 82
+   },
+   {
+    "espece": "auto:vent",
+    "niveau": 84
+   },
+   {
+    "espece": "auto:dragon",
+    "niveau": 86
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_euroterra_1",
+  "region": "euroterra",
+  "numero": 1,
+  "champion": "OLIVIA",
+  "role": "champion",
+  "typeSpecialise": [
+   "plante"
+  ],
+  "badge": "badge_provence",
+  "nomBadge": "Provence",
+  "lieu": "Village Provencia",
+  "salle": "Oliveraie et lavande",
+  "phrase": "Les oliviers me murmurent tes secrets.",
+  "equipe": [
+   {
+    "espece": "auto:plante",
+    "niveau": 83
+   },
+   {
+    "espece": "auto:plante",
+    "niveau": 85
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_euroterra_2",
+  "region": "euroterra",
+  "numero": 2,
+  "champion": "MARCO",
+  "role": "champion",
+  "typeSpecialise": [
+   "eau",
+   "marin"
+  ],
+  "badge": "badge_ancre",
+  "nomBadge": "Ancre",
+  "lieu": "Port d'Ancre",
+  "salle": "Pont de drakkar amarré",
+  "phrase": "Larguez les amarres, moussaillon !",
+  "equipe": [
+   {
+    "espece": "auto:eau",
+    "niveau": 85
+   },
+   {
+    "espece": "auto:marin",
+    "niveau": 87
+   },
+   {
+    "espece": "auto:eau",
+    "niveau": 89
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_euroterra_3",
+  "region": "euroterra",
+  "numero": 3,
+  "champion": "BELLA",
+  "role": "champion",
+  "typeSpecialise": [
+   "normal"
+  ],
+  "badge": "badge_artiste",
+  "nomBadge": "Artiste",
+  "lieu": "Cité des Artistes",
+  "salle": "Atelier de peintres et sculpteurs",
+  "phrase": "L'art est ma force, la grâce mon arme.",
+  "equipe": [
+   {
+    "espece": "auto:normal",
+    "niveau": 87
+   },
+   {
+    "espece": "auto:normal",
+    "niveau": 89
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_euroterra_4",
+  "region": "euroterra",
+  "numero": 4,
+  "champion": "GLADIUS",
+  "role": "champion",
+  "typeSpecialise": [
+   "combat",
+   "chevalerie"
+  ],
+  "badge": "badge_gladiateur",
+  "nomBadge": "Gladiateur",
+  "lieu": "Arènes de Gladius",
+  "salle": "Colisée de chevaliers",
+  "phrase": "Honneur et acier, voilà mon credo !",
+  "equipe": [
+   {
+    "espece": "auto:combat",
+    "niveau": 89
+   },
+   {
+    "espece": "auto:chevalerie",
+    "niveau": 91
+   },
+   {
+    "espece": "auto:combat",
+    "niveau": 93
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_euroterra_5",
+  "region": "euroterra",
+  "numero": 5,
+  "champion": "VULCAIN",
+  "role": "champion",
+  "typeSpecialise": [
+   "acier",
+   "temps"
+  ],
+  "badge": "badge_engrenage",
+  "nomBadge": "Engrenage",
+  "lieu": "Cité des Engrenages",
+  "salle": "Usine d'horloges géantes",
+  "phrase": "Chaque seconde compte, chaque rouage aussi.",
+  "equipe": [
+   {
+    "espece": "auto:acier",
+    "niveau": 91
+   },
+   {
+    "espece": "auto:temps",
+    "niveau": 93
+   },
+   {
+    "espece": "auto:acier",
+    "niveau": 95
+   }
+  ],
+  "boost": null
+ },
+ {
+  "id": "gym_euroterra_6",
+  "region": "euroterra",
+  "numero": 6,
+  "champion": "CÉLESTIA",
+  "role": "champion",
+  "typeSpecialise": [
+   "fee",
+   "lumiere"
+  ],
+  "badge": "badge_vitrail",
+  "nomBadge": "Vitrail",
+  "lieu": "Cathédrale de Luminis",
+  "salle": "Nef de vitraux scintillants",
+  "phrase": "La lumière te guidera… ou t'aveuglera.",
+  "equipe": [
+   {
+    "espece": "auto:fee",
+    "niveau": 93
+   },
+   {
+    "espece": "auto:lumiere",
+    "niveau": 95
+   },
+   {
+    "espece": "auto:fee",
+    "niveau": 97
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_euroterra_7",
+  "region": "euroterra",
+  "numero": 7,
+  "champion": "GRIMM",
+  "role": "champion",
+  "typeSpecialise": [
+   "tenebres",
+   "brume"
+  ],
+  "badge": "badge_crepuscule",
+  "nomBadge": "Crépuscule",
+  "lieu": "Forêt Noire",
+  "salle": "Sentier de brume et de contes",
+  "phrase": "Dans la brume, les contes prennent vie.",
+  "equipe": [
+   {
+    "espece": "auto:tenebres",
+    "niveau": 95
+   },
+   {
+    "espece": "auto:brume",
+    "niveau": 97
+   },
+   {
+    "espece": "auto:tenebres",
+    "niveau": 99
+   }
+  ],
+  "boost": "regional"
+ },
+ {
+  "id": "gym_euroterra_8",
+  "region": "euroterra",
+  "numero": 8,
+  "champion": "BJORN",
+  "role": "champion",
+  "typeSpecialise": [
+   "glace",
+   "rune"
+  ],
+  "badge": "badge_fjord",
+  "nomBadge": "Fjord",
+  "lieu": "Fjords du Nord",
+  "salle": "Drakkar gelé et runes",
+  "phrase": "Par les runes de mes pères, tu ne passeras pas !",
+  "equipe": [
+   {
+    "espece": "auto:glace",
+    "niveau": 97
+   },
+   {
+    "espece": "auto:rune",
+    "niveau": 99
+   },
+   {
+    "espece": "auto:glace",
+    "niveau": 101
+   }
+  ],
+  "boost": "regional"
+ }
+]

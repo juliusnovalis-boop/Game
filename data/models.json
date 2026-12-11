@@ -1,0 +1,381 @@
+{
+  "version": 2,
+  "regle": "Tout asset manquant est remplacé par une primitive de même enveloppe ; le jeu ne plante jamais pour un asset absent.",
+  "modeles": [
+    {
+      "id": "creatures",
+      "source": "procedural",
+      "chemin": "src/components/three/CreatureModel.tsx",
+      "licence": "original",
+      "auteur": "Arena",
+      "placeholder": "ellipsoïdes toon + contour"
+    },
+    {
+      "id": "dresseurs",
+      "source": "procedural",
+      "chemin": "src/components/three/TrainerModel.tsx",
+      "licence": "original",
+      "auteur": "Arena",
+      "placeholder": "capsules toon"
+    },
+    {
+      "id": "decors_regions",
+      "source": "procedural",
+      "chemin": "src/components/three/Landmarks.tsx",
+      "licence": "original",
+      "auteur": "Arena",
+      "placeholder": "primitives par thème (hutte, ranch, pagode, auberge)"
+    },
+    {
+      "id": "vegetation",
+      "source": "procedural",
+      "chemin": "src/components/three/Vegetation.tsx",
+      "licence": "original",
+      "auteur": "Arena",
+      "placeholder": "arbres fusionnés + herbe shader"
+    },
+    {
+      "id": "glb_externes",
+      "source": "cc0",
+      "chemin": "public/models/",
+      "licence": "CC0 (Kenney / Quaternius / KayKit) — à renseigner par fichier",
+      "auteur": "",
+      "placeholder": "primitive grise portant l'ID"
+    },
+    {
+      "id": "soleonix_glb",
+      "categorie": "creature",
+      "espece": "soleonix",
+      "fichier": "soleonix.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 1.5707963267948966,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Image source originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/soleonix.png",
+      "placeholder": "créature procédurale (CreatureModel)",
+      "calage": {
+        "iou": 0.67,
+        "miroir": false,
+        "ambigu": false
+      },
+      "couleurs": "soleonix.color.jpg",
+      "lacet": 0.2182,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "fox",
+        "squelette": 53,
+        "animations": [
+          "Idle",
+          "Walk",
+          "Trot",
+          "Run",
+          "Bite",
+          "Death",
+          "Jump"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    },
+    {
+      "id": "flambaobab_glb",
+      "categorie": "creature",
+      "espece": "flambaobab",
+      "fichier": "flambaobab.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 1.5707963267948966,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Illustration originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/flambaobab.png",
+      "placeholder": "créature procédurale (CreatureModel)",
+      "calage": {
+        "iou": 0.77,
+        "miroir": false,
+        "ambigu": false
+      },
+      "couleurs": "flambaobab.color.jpg",
+      "lacet": 0,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "fox",
+        "squelette": 53,
+        "animations": [
+          "Idle",
+          "Walk",
+          "Trot",
+          "Run",
+          "Bite",
+          "Death",
+          "Jump"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    },
+    {
+      "id": "cameleolia_glb",
+      "categorie": "creature",
+      "espece": "cameleolia",
+      "fichier": "cameleolia.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 1.5707963267948966,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Illustration originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/cameleolia.png",
+      "placeholder": "créature procédurale (CreatureModel)",
+      "calage": {
+        "iou": 0.73,
+        "miroir": false,
+        "ambigu": false
+      },
+      "couleurs": "cameleolia.color.jpg",
+      "lacet": 0.2531,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "fox",
+        "squelette": 53,
+        "animations": [
+          "Idle",
+          "Walk",
+          "Trot",
+          "Run",
+          "Bite",
+          "Death",
+          "Jump"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    },
+    {
+      "id": "hippotide_glb",
+      "categorie": "creature",
+      "espece": "hippotide",
+      "fichier": "hippotide.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 1.5707963267948966,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Illustration originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/hippotide.png",
+      "placeholder": "créature procédurale (CreatureModel)",
+      "calage": {
+        "iou": 0.9,
+        "miroir": false,
+        "ambigu": false
+      },
+      "couleurs": "hippotide.color.jpg",
+      "lacet": -0.6283,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "fox",
+        "squelette": 53,
+        "animations": [
+          "Idle",
+          "Walk",
+          "Trot",
+          "Run",
+          "Bite",
+          "Death",
+          "Jump"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    },
+    {
+      "id": "infernobaobab_glb",
+      "categorie": "creature",
+      "espece": "infernobaobab",
+      "fichier": "infernobaobab.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 1.5707963267948966,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Illustration originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/infernobaobab.png",
+      "placeholder": "créature procédurale (CreatureModel)",
+      "calage": {
+        "iou": 0.68,
+        "miroir": false,
+        "ambigu": true
+      },
+      "couleurs": "infernobaobab.color.jpg",
+      "lacet": 0,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "fox",
+        "squelette": 53,
+        "animations": [
+          "Idle",
+          "Walk",
+          "Trot",
+          "Run",
+          "Bite",
+          "Death",
+          "Jump"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    },
+    {
+      "id": "junglemorphe_glb",
+      "categorie": "creature",
+      "espece": "junglemorphe",
+      "fichier": "junglemorphe.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 1.5707963267948966,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Illustration originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/junglemorphe.png",
+      "placeholder": "créature procédurale (CreatureModel)",
+      "calage": {
+        "iou": 0.78,
+        "miroir": false,
+        "ambigu": false
+      },
+      "couleurs": "junglemorphe.color.jpg",
+      "lacet": 0,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "fox",
+        "squelette": 53,
+        "animations": [
+          "Idle",
+          "Walk",
+          "Trot",
+          "Run",
+          "Bite",
+          "Death",
+          "Jump"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    },
+    {
+      "id": "tsunamphibe_glb",
+      "categorie": "creature",
+      "espece": "tsunamphibe",
+      "fichier": "tsunamphibe.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 1.5707963267948966,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Illustration originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/tsunamphibe.png",
+      "placeholder": "créature procédurale (CreatureModel)",
+      "calage": {
+        "iou": 0.77,
+        "miroir": false,
+        "ambigu": false
+      },
+      "couleurs": "tsunamphibe.color.jpg",
+      "lacet": 0,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "fox",
+        "squelette": 53,
+        "animations": [
+          "Idle",
+          "Walk",
+          "Trot",
+          "Run",
+          "Bite",
+          "Death",
+          "Jump"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    },
+    {
+      "id": "kofi_glb",
+      "categorie": "dresseur",
+      "dresseur": "kofi",
+      "fichier": "kofi.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 0,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Illustration originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/kofi.png",
+      "placeholder": "dresseur procédural (TrainerModel)",
+      "calage": {
+        "iou": 0.74,
+        "miroir": false,
+        "ambigu": true
+      },
+      "couleurs": "kofi.color.jpg",
+      "lacet": 0,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "human",
+        "squelette": 28,
+        "animations": [
+          "Idle_A",
+          "Walk_Happy",
+          "Jog",
+          "Victory",
+          "Greeting",
+          "Jump_air"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    },
+    {
+      "id": "amina_glb",
+      "categorie": "dresseur",
+      "dresseur": "amina",
+      "fichier": "amina.glb",
+      "actif": true,
+      "faces": 40000,
+      "orientation": 0,
+      "source": "hy3d.dev — Hunyuan3D (image vers 3D, forme seule, 40K faces) + squelette et animations Mesh2Motion (MIT / CC0) ; couleurs reprojetées depuis l'illustration d'origine",
+      "licence": "Tencent Hunyuan 3D Community License : ne s'applique PAS dans l'Union européenne, le Royaume-Uni et la Corée du Sud. Usage de l'auteur en Afrique : dans le territoire couvert. Ne pas diffuser le jeu avec ces modèles vers l'UE/RU/Corée du Sud (interrupteur dans les options et dans data/models.json).",
+      "auteur": "Illustration originale produite pour ce projet ; maillage généré par Hunyuan3D via hy3d.dev",
+      "date": "2026-12-02",
+      "image": "assets_src/amina.png",
+      "placeholder": "dresseur procédural (TrainerModel)",
+      "calage": {
+        "iou": 0.69,
+        "miroir": false,
+        "ambigu": true
+      },
+      "couleurs": "amina.color.jpg",
+      "lacet": -0.1833,
+      "riggage": {
+        "outil": "Mesh2Motion (app.mesh2motion.org, copie locale)",
+        "gabarit": "human",
+        "squelette": 28,
+        "animations": [
+          "Idle_A",
+          "Walk_Happy",
+          "Jog",
+          "Victory",
+          "Greeting",
+          "Jump_air"
+        ],
+        "compression": "meshopt (gltf-transform)"
+      }
+    }
+  ],
+  "reglages": {
+    "utiliserModelesGeneres": true,
+    "note": "Modèles générés par IA (Hunyuan3D) : licence à territoire restreint (hors UE, Royaume-Uni, Corée du Sud). Voir LEGAL.md. Mettre utiliserModelesGeneres à false pour une diffusion mondiale."
+  }
+}

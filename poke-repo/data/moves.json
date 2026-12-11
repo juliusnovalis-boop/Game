@@ -1,0 +1,1926 @@
+[
+ {
+  "id": "normal_1",
+  "nom": "Charge",
+  "types": [
+   "normal"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "normal_2",
+  "nom": "Plaquage",
+  "types": [
+   "normal"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "normal_3",
+  "nom": "Méga-Charge",
+  "types": [
+   "normal"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "feu_1",
+  "nom": "Braise",
+  "types": [
+   "feu"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "feu_2",
+  "nom": "Crocs de Feu",
+  "types": [
+   "feu"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "brulure",
+    "chance": 0.3
+   }
+  }
+ },
+ {
+  "id": "feu_3",
+  "nom": "Lance-Flammes",
+  "types": [
+   "feu"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "brulure",
+    "chance": 0.3
+   }
+  }
+ },
+ {
+  "id": "eau_1",
+  "nom": "Bulles d'O",
+  "types": [
+   "eau"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "eau_2",
+  "nom": "Aqua-Jet",
+  "types": [
+   "eau"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "eau_3",
+  "nom": "Cascade",
+  "types": [
+   "eau"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "plante_1",
+  "nom": "Fouet Lianes",
+  "types": [
+   "plante"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "plante_2",
+  "nom": "Lame-Feuille",
+  "types": [
+   "plante"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "plante_3",
+  "nom": "Bomb-Graine",
+  "types": [
+   "plante"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "electrik_1",
+  "nom": "Choc Électrique",
+  "types": [
+   "electrik"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "electrik_2",
+  "nom": "Étincelle",
+  "types": [
+   "electrik"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "paralysie",
+    "chance": 0.3
+   }
+  }
+ },
+ {
+  "id": "electrik_3",
+  "nom": "Coup d'Jus",
+  "types": [
+   "electrik"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "paralysie",
+    "chance": 0.3
+   }
+  }
+ },
+ {
+  "id": "glace_1",
+  "nom": "Givre Léger",
+  "types": [
+   "glace"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "glace_2",
+  "nom": "Éclat de Glace",
+  "types": [
+   "glace"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "gel",
+    "chance": 0.1
+   }
+  }
+ },
+ {
+  "id": "glace_3",
+  "nom": "Blizzard Polaire",
+  "types": [
+   "glace"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "gel",
+    "chance": 0.1
+   }
+  }
+ },
+ {
+  "id": "combat_1",
+  "nom": "Coup de Poing",
+  "types": [
+   "combat"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "combat_2",
+  "nom": "Balayage",
+  "types": [
+   "combat"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "combat_3",
+  "nom": "Poing Titan",
+  "types": [
+   "combat"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "poison_1",
+  "nom": "Dard Venin",
+  "types": [
+   "poison"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "poison_2",
+  "nom": "Crachat Toxique",
+  "types": [
+   "poison"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "poison",
+    "chance": 0.4
+   }
+  }
+ },
+ {
+  "id": "poison_3",
+  "nom": "Bombe Vénéneuse",
+  "types": [
+   "poison"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "poison",
+    "chance": 0.4
+   }
+  }
+ },
+ {
+  "id": "sol_1",
+  "nom": "Jet de Sable",
+  "types": [
+   "sol"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "sol_2",
+  "nom": "Tir de Boue",
+  "types": [
+   "sol"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "sol_3",
+  "nom": "Séisme",
+  "types": [
+   "sol"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "vol_1",
+  "nom": "Piqué",
+  "types": [
+   "vol"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "vol_2",
+  "nom": "Rafale",
+  "types": [
+   "vol"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "vol_3",
+  "nom": "Aile Tranchante",
+  "types": [
+   "vol"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "psy_1",
+  "nom": "Choc Mental",
+  "types": [
+   "psy"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "psy_2",
+  "nom": "Psyko-Onde",
+  "types": [
+   "psy"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "psy_3",
+  "nom": "Vision Astrale",
+  "types": [
+   "psy"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "insecte_1",
+  "nom": "Piqûre",
+  "types": [
+   "insecte"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "insecte_2",
+  "nom": "Dard-Nuée",
+  "types": [
+   "insecte"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "insecte_3",
+  "nom": "Ruée Insecte",
+  "types": [
+   "insecte"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "roche_1",
+  "nom": "Jet-Pierres",
+  "types": [
+   "roche"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "roche_2",
+  "nom": "Éboulement",
+  "types": [
+   "roche"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "roche_3",
+  "nom": "Poing Rocheux",
+  "types": [
+   "roche"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "spectre_1",
+  "nom": "Lèche-Ombre",
+  "types": [
+   "spectre"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "spectre_2",
+  "nom": "Ombre Portée",
+  "types": [
+   "spectre"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "spectre_3",
+  "nom": "Hantise",
+  "types": [
+   "spectre"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "dragon_1",
+  "nom": "Souffle Draco",
+  "types": [
+   "dragon"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "dragon_2",
+  "nom": "Griffe Draconique",
+  "types": [
+   "dragon"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "dragon_3",
+  "nom": "Colère Dragon",
+  "types": [
+   "dragon"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "tenebres_1",
+  "nom": "Morsure Sombre",
+  "types": [
+   "tenebres"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "tenebres_2",
+  "nom": "Ténèbres",
+  "types": [
+   "tenebres"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "tenebres_3",
+  "nom": "Éclipse",
+  "types": [
+   "tenebres"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "acier_1",
+  "nom": "Griffe d'Acier",
+  "types": [
+   "acier"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "acier_2",
+  "nom": "Tête de Fer",
+  "types": [
+   "acier"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "acier_3",
+  "nom": "Canon d'Acier",
+  "types": [
+   "acier"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "fee_1",
+  "nom": "Éclat Féerique",
+  "types": [
+   "fee"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "fee_2",
+  "nom": "Rayon de Lune",
+  "types": [
+   "fee"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "fee_3",
+  "nom": "Câlinerie",
+  "types": [
+   "fee"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "solaire_1",
+  "nom": "Rayon Doré",
+  "types": [
+   "solaire"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "solaire_2",
+  "nom": "Lance-Soleil",
+  "types": [
+   "solaire"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "solaire_3",
+  "nom": "Aube Ardente",
+  "types": [
+   "solaire"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "sonore_1",
+  "nom": "Cri Rythmé",
+  "types": [
+   "sonore"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "sonore_2",
+  "nom": "Onde de Djembé",
+  "types": [
+   "sonore"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "paralysie",
+    "chance": 0.2
+   }
+  }
+ },
+ {
+  "id": "sonore_3",
+  "nom": "Symphonie Sauvage",
+  "types": [
+   "sonore"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "paralysie",
+    "chance": 0.2
+   }
+  }
+ },
+ {
+  "id": "sable_1",
+  "nom": "Rafale de Sable",
+  "types": [
+   "sable"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "sable_2",
+  "nom": "Dune Mouvante",
+  "types": [
+   "sable"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "sable_3",
+  "nom": "Tempête d'Ocre",
+  "types": [
+   "sable"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "ancetre_1",
+  "nom": "Murmure Ancien",
+  "types": [
+   "ancetre"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "ancetre_2",
+  "nom": "Masque Hanté",
+  "types": [
+   "ancetre"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "ancetre_3",
+  "nom": "Appel des Ancêtres",
+  "types": [
+   "ancetre"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "savane_1",
+  "nom": "Herbe Sèche",
+  "types": [
+   "savane"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "savane_2",
+  "nom": "Charge de Savane",
+  "types": [
+   "savane"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "savane_3",
+  "nom": "Ruée des Baobabs",
+  "types": [
+   "savane"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "totem_1",
+  "nom": "Coup de Totem",
+  "types": [
+   "totem"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "totem_2",
+  "nom": "Esprit Gardien",
+  "types": [
+   "totem"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "totem_3",
+  "nom": "Chant du Totem",
+  "types": [
+   "totem"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "orage_1",
+  "nom": "Éclair de Plaine",
+  "types": [
+   "orage"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "orage_2",
+  "nom": "Foudre Plumée",
+  "types": [
+   "orage"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "orage_3",
+  "nom": "Tonnerre Sacré",
+  "types": [
+   "orage"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "jungle_1",
+  "nom": "Liane Venimeuse",
+  "types": [
+   "jungle"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "jungle_2",
+  "nom": "Spores de Jungle",
+  "types": [
+   "jungle"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "poison",
+    "chance": 0.3
+   }
+  }
+ },
+ {
+  "id": "jungle_3",
+  "nom": "Étreinte Verte",
+  "types": [
+   "jungle"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "poison",
+    "chance": 0.3
+   }
+  }
+ },
+ {
+  "id": "boreal_1",
+  "nom": "Souffle Boréal",
+  "types": [
+   "boreal"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "boreal_2",
+  "nom": "Givre du Nord",
+  "types": [
+   "boreal"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "boreal_3",
+  "nom": "Hurlement Blanc",
+  "types": [
+   "boreal"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "industrie_1",
+  "nom": "Piston Furieux",
+  "types": [
+   "industrie"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "industrie_2",
+  "nom": "Rouage Brûlant",
+  "types": [
+   "industrie"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "industrie_3",
+  "nom": "Charge Locomotive",
+  "types": [
+   "industrie"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "yokai_1",
+  "nom": "Feu Follet",
+  "types": [
+   "yokai"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "yokai_2",
+  "nom": "Illusion Yōkai",
+  "types": [
+   "yokai"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "sommeil",
+    "chance": 0.15
+   }
+  }
+ },
+ {
+  "id": "yokai_3",
+  "nom": "Parade des Esprits",
+  "types": [
+   "yokai"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "sommeil",
+    "chance": 0.15
+   }
+  }
+ },
+ {
+  "id": "bois_1",
+  "nom": "Bambou Fouet",
+  "types": [
+   "bois"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "bois_2",
+  "nom": "Pousse Bambou",
+  "types": [
+   "bois"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "bois_3",
+  "nom": "Danse du Dojo",
+  "types": [
+   "bois"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "vent_1",
+  "nom": "Coup de Vent",
+  "types": [
+   "vent"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 1
+ },
+ {
+  "id": "vent_2",
+  "nom": "Galop des Steppes",
+  "types": [
+   "vent"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "vent_3",
+  "nom": "Cavalcade Céleste",
+  "types": [
+   "vent"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "karma_1",
+  "nom": "Méditation Vive",
+  "types": [
+   "karma"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "karma_2",
+  "nom": "Onde de Sagesse",
+  "types": [
+   "karma"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "karma_3",
+  "nom": "Rayon Satori",
+  "types": [
+   "karma"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "neon_1",
+  "nom": "Flash Néon",
+  "types": [
+   "neon"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "neon_2",
+  "nom": "Circuit Fou",
+  "types": [
+   "neon"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "neon_3",
+  "nom": "Hologramme Choc",
+  "types": [
+   "neon"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "rune_1",
+  "nom": "Rune Gelée",
+  "types": [
+   "rune"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "rune_2",
+  "nom": "Sceau Nordique",
+  "types": [
+   "rune"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "rune_3",
+  "nom": "Serment des Runes",
+  "types": [
+   "rune"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "brume_1",
+  "nom": "Voile de Brume",
+  "types": [
+   "brume"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "brume_2",
+  "nom": "Griffe Brumeuse",
+  "types": [
+   "brume"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "sommeil",
+    "chance": 0.1
+   }
+  }
+ },
+ {
+  "id": "brume_3",
+  "nom": "Nuit Noire",
+  "types": [
+   "brume"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "sommeil",
+    "chance": 0.1
+   }
+  }
+ },
+ {
+  "id": "chevalerie_1",
+  "nom": "Estoc Loyal",
+  "types": [
+   "chevalerie"
+  ],
+  "categorie": "physique",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "chevalerie_2",
+  "nom": "Serment d'Honneur",
+  "types": [
+   "chevalerie"
+  ],
+  "categorie": "physique",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "chevalerie_3",
+  "nom": "Excalibrade",
+  "types": [
+   "chevalerie"
+  ],
+  "categorie": "physique",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "temps_1",
+  "nom": "Tic-Tac",
+  "types": [
+   "temps"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "temps_2",
+  "nom": "Rouage du Temps",
+  "types": [
+   "temps"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "temps_3",
+  "nom": "Horloge Funeste",
+  "types": [
+   "temps"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "marin_1",
+  "nom": "Vague du Nord",
+  "types": [
+   "marin"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "marin_2",
+  "nom": "Drakkar Furieux",
+  "types": [
+   "marin"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "marin_3",
+  "nom": "Maelström",
+  "types": [
+   "marin"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "lumiere_1",
+  "nom": "Éclat de Vitrail",
+  "types": [
+   "lumiere"
+  ],
+  "categorie": "special",
+  "puissance": 40,
+  "precision": 100,
+  "pp": 30,
+  "priorite": 0
+ },
+ {
+  "id": "lumiere_2",
+  "nom": "Rayon d'Aurore",
+  "types": [
+   "lumiere"
+  ],
+  "categorie": "special",
+  "puissance": 65,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0
+ },
+ {
+  "id": "lumiere_3",
+  "nom": "Jugement Lumineux",
+  "types": [
+   "lumiere"
+  ],
+  "categorie": "special",
+  "puissance": 95,
+  "precision": 90,
+  "pp": 10,
+  "priorite": 0
+ },
+ {
+  "id": "rugissement",
+  "nom": "Rugissement",
+  "types": [
+   "normal"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 40,
+  "priorite": 0,
+  "effet": {
+   "stat": {
+    "stat": "atk",
+    "stages": -1,
+    "cible": "adversaire"
+   }
+  }
+ },
+ {
+  "id": "regard_sinistre",
+  "nom": "Regard Sinistre",
+  "types": [
+   "tenebres"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "stat": {
+    "stat": "def",
+    "stages": -1,
+    "cible": "adversaire"
+   }
+  }
+ },
+ {
+  "id": "voile",
+  "nom": "Voile d'Eau",
+  "types": [
+   "eau"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "stat": {
+    "stat": "def",
+    "stages": 1,
+    "cible": "soi"
+   }
+  }
+ },
+ {
+  "id": "carapace",
+  "nom": "Carapace",
+  "types": [
+   "roche"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "stat": {
+    "stat": "def",
+    "stages": 2,
+    "cible": "soi"
+   }
+  }
+ },
+ {
+  "id": "concentration",
+  "nom": "Concentration",
+  "types": [
+   "feu"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "stat": {
+    "stat": "spa",
+    "stages": 1,
+    "cible": "soi"
+   }
+  }
+ },
+ {
+  "id": "survolt",
+  "nom": "Survolt",
+  "types": [
+   "electrik"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "stat": {
+    "stat": "spe",
+    "stages": 2,
+    "cible": "soi"
+   }
+  }
+ },
+ {
+  "id": "danse_etoilee",
+  "nom": "Danse Étoilée",
+  "types": [
+   "fee"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "stat": {
+    "stat": "spa",
+    "stages": 1,
+    "cible": "soi"
+   }
+  }
+ },
+ {
+  "id": "soin",
+  "nom": "Soin Sylvestre",
+  "types": [
+   "plante"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 8,
+  "priorite": 0,
+  "effet": {
+   "soin": 0.5
+  }
+ },
+ {
+  "id": "sieste",
+  "nom": "Sieste",
+  "types": [
+   "normal"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 100,
+  "pp": 5,
+  "priorite": 0,
+  "effet": {
+   "soin": 0.5
+  }
+ },
+ {
+  "id": "poudre_toxik",
+  "nom": "Poudre Toxik",
+  "types": [
+   "poison"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 90,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "poison",
+    "chance": 1
+   }
+  }
+ },
+ {
+  "id": "cage_eclair",
+  "nom": "Cage-Éclair",
+  "types": [
+   "electrik"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 90,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "paralysie",
+    "chance": 1
+   }
+  }
+ },
+ {
+  "id": "berceuse",
+  "nom": "Berceuse du Djembé",
+  "types": [
+   "sonore"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 75,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "sommeil",
+    "chance": 1
+   }
+  }
+ },
+ {
+  "id": "flamme_follet",
+  "nom": "Flamme Follette",
+  "types": [
+   "feu"
+  ],
+  "categorie": "statut",
+  "puissance": 0,
+  "precision": 85,
+  "pp": 20,
+  "priorite": 0,
+  "effet": {
+   "statut": {
+    "id": "brulure",
+    "chance": 1
+   }
+  }
+ },
+ {
+  "id": "rugissement_aurore",
+  "nom": "Rugissement d'Aurore",
+  "types": [
+   "solaire",
+   "feu"
+  ],
+  "categorie": "special",
+  "puissance": 150,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true,
+  "effet": {
+   "metMeteo": "soleilIntense"
+  }
+ },
+ {
+  "id": "eclipse_nocturne",
+  "nom": "Éclipse Nocturne",
+  "types": [
+   "tenebres",
+   "ancetre"
+  ],
+  "categorie": "special",
+  "puissance": 150,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true,
+  "effet": {
+   "metMeteo": "nuit"
+  }
+ },
+ {
+  "id": "seisme_originel",
+  "nom": "Séisme Originel",
+  "types": [
+   "sol",
+   "dragon"
+  ],
+  "categorie": "special",
+  "puissance": 180,
+  "precision": 85,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true,
+  "effet": {
+   "metMeteo": "sable"
+  }
+ },
+ {
+  "id": "foudre_ailee",
+  "nom": "Foudre Ailée",
+  "types": [
+   "orage",
+   "vol"
+  ],
+  "categorie": "special",
+  "puissance": 140,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true,
+  "effet": {
+   "metMeteo": "orage"
+  }
+ },
+ {
+  "id": "souffle_plumes",
+  "nom": "Souffle des Plumes d'Or",
+  "types": [
+   "dragon",
+   "totem"
+  ],
+  "categorie": "special",
+  "puissance": 140,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true
+ },
+ {
+  "id": "hurlement_polaire",
+  "nom": "Hurlement Polaire",
+  "types": [
+   "boreal",
+   "spectre"
+  ],
+  "categorie": "special",
+  "puissance": 140,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true,
+  "effet": {
+   "metMeteo": "neige"
+  }
+ },
+ {
+  "id": "dragon_vitrail",
+  "nom": "Dragon de Vitrail",
+  "types": [
+   "dragon",
+   "lumiere"
+  ],
+  "categorie": "special",
+  "puissance": 150,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true
+ },
+ {
+  "id": "eclair_blanc",
+  "nom": "Éclair Blanc Néotokya",
+  "types": [
+   "neon",
+   "combat"
+  ],
+  "categorie": "special",
+  "puissance": 140,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true
+ },
+ {
+  "id": "carapace_zen",
+  "nom": "Marée de Sagesse",
+  "types": [
+   "karma",
+   "roche"
+  ],
+  "categorie": "special",
+  "puissance": 140,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true
+ },
+ {
+  "id": "bramement_sacre",
+  "nom": "Bramement Sacré",
+  "types": [
+   "lumiere",
+   "fee"
+  ],
+  "categorie": "special",
+  "puissance": 140,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true,
+  "effet": {
+   "metMeteo": "soleilIntense"
+  }
+ },
+ {
+  "id": "morsure_ragnarok",
+  "nom": "Morsure du Ragnarök",
+  "types": [
+   "tenebres",
+   "brume"
+  ],
+  "categorie": "special",
+  "puissance": 140,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true,
+  "effet": {
+   "metMeteo": "brume"
+  }
+ },
+ {
+  "id": "excalibrade_royale",
+  "nom": "Excalibrade Royale",
+  "types": [
+   "acier",
+   "chevalerie"
+  ],
+  "categorie": "special",
+  "puissance": 150,
+  "precision": 90,
+  "pp": 5,
+  "priorite": 0,
+  "signature": true
+ }
+]

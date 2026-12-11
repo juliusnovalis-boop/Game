@@ -1,0 +1,1138 @@
+{
+ "meta": {
+  "region": "euroterra",
+  "continent": "Europe",
+  "depart": "eur_village_provencia",
+  "arrivee": "eur_fjords_debarcadere",
+  "trainer": "Écuyer",
+  "bounds": {
+   "w": 1,
+   "h": 0.8406
+  },
+  "silhouette": [
+   [
+    0.0071,
+    0.7757
+   ],
+   [
+    0.0143,
+    0.8166
+   ],
+   [
+    0.0529,
+    0.8358
+   ],
+   [
+    0.0657,
+    0.8406
+   ],
+   [
+    0.1143,
+    0.8238
+   ],
+   [
+    0.1357,
+    0.7877
+   ],
+   [
+    0.1457,
+    0.7565
+   ],
+   [
+    0.1543,
+    0.7205
+   ],
+   [
+    0.1886,
+    0.6989
+   ],
+   [
+    0.1886,
+    0.6653
+   ],
+   [
+    0.2286,
+    0.6701
+   ],
+   [
+    0.25,
+    0.6533
+   ],
+   [
+    0.2686,
+    0.6412
+   ],
+   [
+    0.2886,
+    0.6557
+   ],
+   [
+    0.3186,
+    0.7037
+   ],
+   [
+    0.3686,
+    0.7445
+   ],
+   [
+    0.3729,
+    0.7926
+   ],
+   [
+    0.3871,
+    0.7685
+   ],
+   [
+    0.3786,
+    0.7565
+   ],
+   [
+    0.4071,
+    0.7421
+   ],
+   [
+    0.3743,
+    0.6989
+   ],
+   [
+    0.3457,
+    0.6869
+   ],
+   [
+    0.3371,
+    0.6581
+   ],
+   [
+    0.3186,
+    0.6268
+   ],
+   [
+    0.3386,
+    0.61
+   ],
+   [
+    0.3571,
+    0.6485
+   ],
+   [
+    0.3929,
+    0.6797
+   ],
+   [
+    0.42,
+    0.7013
+   ],
+   [
+    0.4214,
+    0.7397
+   ],
+   [
+    0.4429,
+    0.7853
+   ],
+   [
+    0.4643,
+    0.8286
+   ],
+   [
+    0.4786,
+    0.7926
+   ],
+   [
+    0.4857,
+    0.7445
+   ],
+   [
+    0.5143,
+    0.7253
+   ],
+   [
+    0.5429,
+    0.7085
+   ],
+   [
+    0.5571,
+    0.6605
+   ],
+   [
+    0.5529,
+    0.6244
+   ],
+   [
+    0.5714,
+    0.6004
+   ],
+   [
+    0.6214,
+    0.6364
+   ],
+   [
+    0.6286,
+    0.6148
+   ],
+   [
+    0.6643,
+    0.6172
+   ],
+   [
+    0.6857,
+    0.5764
+   ],
+   [
+    0.7143,
+    0.6605
+   ],
+   [
+    0.8286,
+    0.5764
+   ],
+   [
+    0.8857,
+    0.4803
+   ],
+   [
+    1,
+    0.3843
+   ],
+   [
+    1,
+    0.048
+   ],
+   [
+    0.7857,
+    0.06
+   ],
+   [
+    0.7429,
+    0.1201
+   ],
+   [
+    0.6429,
+    0.1081
+   ],
+   [
+    0.6143,
+    0.036
+   ],
+   [
+    0.5429,
+    0
+   ],
+   [
+    0.4286,
+    0.024
+   ],
+   [
+    0.3571,
+    0.06
+   ],
+   [
+    0.3,
+    0.1561
+   ],
+   [
+    0.2286,
+    0.2162
+   ],
+   [
+    0.2143,
+    0.2882
+   ],
+   [
+    0.2386,
+    0.3122
+   ],
+   [
+    0.2929,
+    0.2882
+   ],
+   [
+    0.3071,
+    0.293
+   ],
+   [
+    0.3214,
+    0.3603
+   ],
+   [
+    0.35,
+    0.3603
+   ],
+   [
+    0.3714,
+    0.3554
+   ],
+   [
+    0.4071,
+    0.2642
+   ],
+   [
+    0.4143,
+    0.2162
+   ],
+   [
+    0.45,
+    0.1321
+   ],
+   [
+    0.5,
+    0.1393
+   ],
+   [
+    0.4571,
+    0.1921
+   ],
+   [
+    0.4486,
+    0.2402
+   ],
+   [
+    0.4643,
+    0.2642
+   ],
+   [
+    0.5429,
+    0.2522
+   ],
+   [
+    0.4857,
+    0.2762
+   ],
+   [
+    0.45,
+    0.3242
+   ],
+   [
+    0.4429,
+    0.3723
+   ],
+   [
+    0.4143,
+    0.3963
+   ],
+   [
+    0.3429,
+    0.4083
+   ],
+   [
+    0.2929,
+    0.4035
+   ],
+   [
+    0.2829,
+    0.3242
+   ],
+   [
+    0.2614,
+    0.3434
+   ],
+   [
+    0.2643,
+    0.4083
+   ],
+   [
+    0.2143,
+    0.4227
+   ],
+   [
+    0.2,
+    0.4611
+   ],
+   [
+    0.1857,
+    0.4755
+   ],
+   [
+    0.1657,
+    0.4851
+   ],
+   [
+    0.1643,
+    0.5092
+   ],
+   [
+    0.1214,
+    0.5116
+   ],
+   [
+    0.0786,
+    0.5428
+   ],
+   [
+    0.1257,
+    0.6004
+   ],
+   [
+    0.1171,
+    0.6629
+   ],
+   [
+    0.0286,
+    0.6557
+   ],
+   [
+    0.01,
+    0.6725
+   ],
+   [
+    0.0157,
+    0.7013
+   ]
+  ],
+  "islands": [
+   [
+    [
+     0.0643,
+     0.5044
+    ],
+    [
+     0.1629,
+     0.4755
+    ],
+    [
+     0.1671,
+     0.4395
+    ],
+    [
+     0.1429,
+     0.4203
+    ],
+    [
+     0.1143,
+     0.3723
+    ],
+    [
+     0.1143,
+     0.3242
+    ],
+    [
+     0.0929,
+     0.2978
+    ],
+    [
+     0.07,
+     0.3002
+    ],
+    [
+     0.0571,
+     0.3482
+    ],
+    [
+     0.0714,
+     0.3843
+    ],
+    [
+     0.1,
+     0.3939
+    ],
+    [
+     0.1,
+     0.4227
+    ],
+    [
+     0.0786,
+     0.4251
+    ],
+    [
+     0.0714,
+     0.4635
+    ],
+    [
+     0.0929,
+     0.4755
+    ]
+   ],
+   [
+    [
+     0.0571,
+     0.4563
+    ],
+    [
+     0.0571,
+     0.4035
+    ],
+    [
+     0.0286,
+     0.3795
+    ],
+    [
+     0,
+     0.4083
+    ],
+    [
+     0.0029,
+     0.4635
+    ]
+   ]
+  ]
+ },
+ "towns": [
+  {
+   "id": "eur_village_provencia",
+   "nom": "Village Provencia",
+   "kind": "depart",
+   "pos": {
+    "x": 0.22,
+    "z": 0.6509
+   },
+   "biome": "prairie",
+   "gymId": "gym_euroterra_1",
+   "nurse": true,
+   "shop": true,
+   "depart": true
+  },
+  {
+   "id": "eur_port_maritimo",
+   "nom": "Port Marítimo",
+   "kind": "port",
+   "pos": {
+    "x": 0.1686,
+    "z": 0.6989
+   },
+   "biome": "cote",
+   "gymId": "gym_euroterra_2",
+   "nurse": true
+  },
+  {
+   "id": "eur_villa_toscana",
+   "nom": "Villa Toscana",
+   "kind": "ville",
+   "pos": {
+    "x": 0.3029,
+    "z": 0.6629
+   },
+   "biome": "prairie",
+   "gymId": "gym_euroterra_3",
+   "shop": true
+  },
+  {
+   "id": "eur_colisee_eternel",
+   "nom": "Colisée Éternel",
+   "kind": "cite",
+   "pos": {
+    "x": 0.3229,
+    "z": 0.6917
+   },
+   "biome": "ruines",
+   "gymId": "gym_euroterra_4",
+   "nurse": true
+  },
+  {
+   "id": "eur_cite_forgeron",
+   "nom": "Cité Industrielle Forgeron",
+   "kind": "ville",
+   "pos": {
+    "x": 0.2457,
+    "z": 0.4755
+   },
+   "biome": "ville",
+   "gymId": "gym_euroterra_5",
+   "shop": true
+  },
+  {
+   "id": "eur_cathedrale_luminis",
+   "nom": "Cathédrale Luminis",
+   "kind": "cite",
+   "pos": {
+    "x": 0.1686,
+    "z": 0.538
+   },
+   "biome": "ville",
+   "gymId": "gym_euroterra_6",
+   "nurse": true
+  },
+  {
+   "id": "eur_foret_noire",
+   "nom": "Forêt Noire Mystica",
+   "kind": "nature",
+   "pos": {
+    "x": 0.26,
+    "z": 0.55
+   },
+   "biome": "brume",
+   "gymId": "gym_euroterra_7",
+   "shop": true
+  },
+  {
+   "id": "eur_fjords_grand_nord",
+   "nom": "Fjords du Grand Nord",
+   "kind": "nature",
+   "pos": {
+    "x": 0.2543,
+    "z": 0.2282
+   },
+   "biome": "fjord",
+   "gymId": "gym_euroterra_8",
+   "nurse": true
+  },
+  {
+   "id": "eur_fjords_debarcadere",
+   "nom": "Fjords du Nord",
+   "kind": "port",
+   "pos": {
+    "x": 0.3214,
+    "z": 0.1801
+   },
+   "biome": "fjord",
+   "nurse": true,
+   "shop": true
+  },
+  {
+   "id": "eur_chateau_excalibur",
+   "nom": "Château Royal Excalibur",
+   "kind": "ligue",
+   "pos": {
+    "x": 0.1057,
+    "z": 0.4683
+   },
+   "biome": "prairie",
+   "nurse": true,
+   "ligue": true
+  }
+ ],
+ "arenas": [
+  {
+   "gymId": "gym_euroterra_1",
+   "town": "eur_village_provencia",
+   "pos": {
+    "x": 0.22,
+    "z": 0.6509
+   },
+   "batiment": "Oliveraie fortifiée",
+   "sallePuzzle": "Oliveraie et lavande",
+   "chef": "OLIVIA"
+  },
+  {
+   "gymId": "gym_euroterra_2",
+   "town": "eur_port_maritimo",
+   "pos": {
+    "x": 0.1686,
+    "z": 0.6989
+   },
+   "batiment": "Pont de drakkar amarré",
+   "sallePuzzle": "Pont de drakkar amarré",
+   "chef": "MARCO"
+  },
+  {
+   "gymId": "gym_euroterra_3",
+   "town": "eur_villa_toscana",
+   "pos": {
+    "x": 0.3029,
+    "z": 0.6629
+   },
+   "batiment": "Atelier de peintres",
+   "sallePuzzle": "Atelier de peintres et sculpteurs",
+   "chef": "BELLA"
+  },
+  {
+   "gymId": "gym_euroterra_4",
+   "town": "eur_colisee_eternel",
+   "pos": {
+    "x": 0.3229,
+    "z": 0.6917
+   },
+   "batiment": "Colisée de chevaliers",
+   "sallePuzzle": "Colisée de chevaliers",
+   "chef": "GLADIUS"
+  },
+  {
+   "gymId": "gym_euroterra_5",
+   "town": "eur_cite_forgeron",
+   "pos": {
+    "x": 0.2457,
+    "z": 0.4755
+   },
+   "batiment": "Usine d'horloges géantes",
+   "sallePuzzle": "Usine d'horloges géantes",
+   "chef": "VULCAIN"
+  },
+  {
+   "gymId": "gym_euroterra_6",
+   "town": "eur_cathedrale_luminis",
+   "pos": {
+    "x": 0.1686,
+    "z": 0.538
+   },
+   "batiment": "Nef de vitraux",
+   "sallePuzzle": "Nef de vitraux scintillants",
+   "chef": "CÉLESTIA"
+  },
+  {
+   "gymId": "gym_euroterra_7",
+   "town": "eur_foret_noire",
+   "pos": {
+    "x": 0.26,
+    "z": 0.55
+   },
+   "batiment": "Sentier de brume et de contes",
+   "sallePuzzle": "Sentier de brume et de contes",
+   "chef": "GRIMM"
+  },
+  {
+   "gymId": "gym_euroterra_8",
+   "town": "eur_fjords_grand_nord",
+   "pos": {
+    "x": 0.2543,
+    "z": 0.2282
+   },
+   "batiment": "Drakkar gelé et runes",
+   "sallePuzzle": "Drakkar gelé et runes",
+   "chef": "BJORN"
+  }
+ ],
+ "centers": [
+  {
+   "townId": "eur_village_provencia",
+   "infirmier": "Élise",
+   "assistant": "licornea"
+  },
+  {
+   "townId": "eur_port_maritimo",
+   "infirmier": "Élise",
+   "assistant": "licornea"
+  },
+  {
+   "townId": "eur_colisee_eternel",
+   "infirmier": "Élise",
+   "assistant": "licornea"
+  },
+  {
+   "townId": "eur_cathedrale_luminis",
+   "infirmier": "Élise",
+   "assistant": "licornea"
+  },
+  {
+   "townId": "eur_fjords_grand_nord",
+   "infirmier": "Élise",
+   "assistant": "licornea"
+  },
+  {
+   "townId": "eur_fjords_debarcadere",
+   "infirmier": "Élise",
+   "assistant": "licornea"
+  },
+  {
+   "townId": "eur_chateau_excalibur",
+   "infirmier": "Élise",
+   "assistant": "licornea"
+  }
+ ],
+ "routes": [
+  {
+   "id": "eur_r_village_provencia__port_maritimo",
+   "nom": "Route 1",
+   "de": "eur_village_provencia",
+   "vers": "eur_port_maritimo",
+   "biome": "cote",
+   "niveau": [
+    79,
+    85
+   ],
+   "rencontres": [
+    [
+     "drakkarin",
+     5,
+     73
+    ],
+    [
+     "drakrun",
+     4,
+     75
+    ],
+    [
+     "krakelin",
+     3,
+     77
+    ],
+    [
+     "nordlys",
+     2,
+     79
+    ],
+    [
+     "phoquevaillant",
+     1,
+     81
+    ]
+   ],
+   "dresseurs": 1
+  },
+  {
+   "id": "eur_r_village_provencia__villa_toscana",
+   "nom": "Route 2",
+   "de": "eur_village_provencia",
+   "vers": "eur_villa_toscana",
+   "biome": "prairie",
+   "niveau": [
+    79,
+    85
+   ],
+   "rencontres": [
+    [
+     "garouverne",
+     5,
+     73
+    ],
+    [
+     "faeloup",
+     4,
+     75
+    ],
+    [
+     "licornea",
+     3,
+     77
+    ],
+    [
+     "pageclair",
+     2,
+     79
+    ],
+    [
+     "loupfae",
+     1,
+     81
+    ]
+   ],
+   "dresseurs": 2,
+   "grunt": true
+  },
+  {
+   "id": "eur_r_villa_toscana__colisee_eternel",
+   "nom": "Route 3",
+   "de": "eur_villa_toscana",
+   "vers": "eur_colisee_eternel",
+   "biome": "ruines",
+   "niveau": [
+    83,
+    89
+   ],
+   "rencontres": [
+    [
+     "stenhir",
+     5,
+     77
+    ],
+    [
+     "runeur",
+     4,
+     79
+    ],
+    [
+     "krakelin",
+     3,
+     81
+    ],
+    [
+     "pendulon",
+     2,
+     83
+    ]
+   ],
+   "dresseurs": 3
+  },
+  {
+   "id": "eur_r_village_provencia__cathedrale_luminis",
+   "nom": "Route 4",
+   "de": "eur_village_provencia",
+   "vers": "eur_cathedrale_luminis",
+   "biome": "prairie",
+   "niveau": [
+    87,
+    93
+   ],
+   "rencontres": [
+    [
+     "machinex",
+     5,
+     81
+    ],
+    [
+     "vesperon",
+     4,
+     83
+    ],
+    [
+     "garouverne",
+     3,
+     85
+    ],
+    [
+     "faeloup",
+     2,
+     87
+    ],
+    [
+     "licornea",
+     1,
+     89
+    ]
+   ],
+   "dresseurs": 1,
+   "admin": "baron"
+  },
+  {
+   "id": "eur_r_cathedrale_luminis__foret_noire",
+   "nom": "Route 5",
+   "de": "eur_cathedrale_luminis",
+   "vers": "eur_foret_noire",
+   "biome": "ville",
+   "niveau": [
+    89,
+    95
+   ],
+   "rencontres": [
+    [
+     "engrenix",
+     5,
+     83
+    ],
+    [
+     "horlogolem",
+     4,
+     85
+    ],
+    [
+     "licornea",
+     3,
+     87
+    ],
+    [
+     "pageclair",
+     2,
+     89
+    ],
+    [
+     "machinex",
+     1,
+     91
+    ]
+   ],
+   "dresseurs": 2,
+   "admin": "comtesse"
+  },
+  {
+   "id": "eur_r_foret_noire__cite_forgeron",
+   "nom": "Route 6",
+   "de": "eur_foret_noire",
+   "vers": "eur_cite_forgeron",
+   "biome": "ville",
+   "niveau": [
+    89,
+    95
+   ],
+   "rencontres": [
+    [
+     "machinex",
+     5,
+     83
+    ],
+    [
+     "engrenix",
+     4,
+     85
+    ],
+    [
+     "horlogolem",
+     3,
+     87
+    ],
+    [
+     "licornea",
+     2,
+     89
+    ],
+    [
+     "pageclair",
+     1,
+     91
+    ]
+   ],
+   "dresseurs": 3,
+   "admin": "inquisiteur"
+  },
+  {
+   "id": "eur_r_cite_forgeron__fjords_grand_nord",
+   "nom": "Route 7",
+   "de": "eur_cite_forgeron",
+   "vers": "eur_fjords_grand_nord",
+   "biome": "ville",
+   "niveau": [
+    90,
+    96
+   ],
+   "rencontres": [
+    [
+     "engrenix",
+     5,
+     84
+    ],
+    [
+     "horlogolem",
+     4,
+     86
+    ],
+    [
+     "licornea",
+     3,
+     88
+    ],
+    [
+     "pageclair",
+     2,
+     90
+    ],
+    [
+     "machinex",
+     1,
+     92
+    ]
+   ],
+   "dresseurs": 1
+  },
+  {
+   "id": "eur_r_fjords_grand_nord__fjords_debarcadere",
+   "nom": "Route 8",
+   "de": "eur_fjords_grand_nord",
+   "vers": "eur_fjords_debarcadere",
+   "biome": "fjord",
+   "niveau": [
+    90,
+    96
+   ],
+   "rencontres": [
+    [
+     "vikinguphoque",
+     5,
+     84
+    ],
+    [
+     "phoquevalier",
+     4,
+     86
+    ],
+    [
+     "runeur",
+     3,
+     88
+    ],
+    [
+     "drakkarin",
+     2,
+     90
+    ],
+    [
+     "drakrun",
+     1,
+     92
+    ]
+   ],
+   "dresseurs": 2
+  },
+  {
+   "id": "eur_r_cathedrale_luminis__chateau_excalibur",
+   "nom": "Route 9",
+   "de": "eur_cathedrale_luminis",
+   "vers": "eur_chateau_excalibur",
+   "biome": "prairie",
+   "niveau": [
+    97,
+    100
+   ],
+   "rencontres": [
+    [
+     "loupfae",
+     5,
+     91
+    ],
+    [
+     "machinex",
+     4,
+     93
+    ],
+    [
+     "vesperon",
+     3,
+     95
+    ],
+    [
+     "garouverne",
+     2,
+     97
+    ],
+    [
+     "faeloup",
+     1,
+     99
+    ]
+   ],
+   "dresseurs": 3
+  },
+  {
+   "id": "eur_r_fjords_debarcadere__foret_noire",
+   "nom": "Route 10",
+   "de": "eur_fjords_debarcadere",
+   "vers": "eur_foret_noire",
+   "biome": "fjord",
+   "niveau": [
+    89,
+    95
+   ],
+   "rencontres": [
+    [
+     "drakkarin",
+     5,
+     83
+    ],
+    [
+     "drakrun",
+     4,
+     85
+    ],
+    [
+     "krakelin",
+     3,
+     87
+    ],
+    [
+     "nordlys",
+     2,
+     89
+    ],
+    [
+     "phoquevaillant",
+     1,
+     91
+    ]
+   ],
+   "dresseurs": 1
+  }
+ ],
+ "hideouts": [
+  {
+   "team": "Team Couronne",
+   "loc": "eur_repaire",
+   "nom": "Citadelle de la Couronne",
+   "boss": "MALACHAR",
+   "attach": "eur_cite_forgeron",
+   "pos": {
+    "x": 0.2714,
+    "z": 0.4443
+   },
+   "admins": [
+    "BARON",
+    "COMTESSE",
+    "INQUISITEUR"
+   ]
+  }
+ ],
+ "sanctuary": {
+  "loc": "eur_sanctuaire",
+  "nom": "Sanctuaire des Légendes",
+  "attach": "eur_chateau_excalibur",
+  "pos": {
+   "x": 0.0857,
+   "z": 0.4443
+  }
+ }
+}

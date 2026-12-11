@@ -1,0 +1,11 @@
+{
+ "version": 1,
+ "regle": "Tout asset manquant est remplacé par une primitive de même enveloppe ; le jeu ne plante jamais pour un asset absent.",
+ "modeles": [
+  { "id": "creatures", "source": "procedural", "chemin": "src/components/three/CreatureModel.tsx", "licence": "original", "auteur": "Arena", "placeholder": "ellipsoïdes toon + contour" },
+  { "id": "dresseurs", "source": "procedural", "chemin": "src/components/three/TrainerModel.tsx", "licence": "original", "auteur": "Arena", "placeholder": "capsules toon" },
+  { "id": "decors_regions", "source": "procedural", "chemin": "src/components/three/Landmarks.tsx", "licence": "original", "auteur": "Arena", "placeholder": "primitives par thème (hutte, ranch, pagode, auberge)" },
+  { "id": "vegetation", "source": "procedural", "chemin": "src/components/three/Vegetation.tsx", "licence": "original", "auteur": "Arena", "placeholder": "arbres fusionnés + herbe shader" },
+  { "id": "glb_externes", "source": "cc0", "chemin": "public/models/", "licence": "CC0 (Kenney / Quaternius / KayKit) — à renseigner par fichier", "auteur": "", "placeholder": "primitive grise portant l'ID" }
+ ]
+}

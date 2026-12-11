@@ -1,0 +1,1365 @@
+{
+ "meta": {
+  "region": "ashikawa",
+  "continent": "Asie",
+  "depart": "ash_village_rizikawa",
+  "arrivee": "ash_ile_epices",
+  "trainer": "Pèlerin",
+  "bounds": {
+   "w": 1,
+   "h": 0.6303
+  },
+  "silhouette": [
+   [
+    0,
+    0.3017
+   ],
+   [
+    0.002,
+    0.3185
+   ],
+   [
+    0.0085,
+    0.3328
+   ],
+   [
+    0.028,
+    0.3378
+   ],
+   [
+    0.0476,
+    0.3378
+   ],
+   [
+    0.0639,
+    0.3344
+   ],
+   [
+    0.0626,
+    0.3562
+   ],
+   [
+    0.0574,
+    0.3688
+   ],
+   [
+    0.0568,
+    0.3939
+   ],
+   [
+    0.0672,
+    0.4233
+   ],
+   [
+    0.0802,
+    0.4442
+   ],
+   [
+    0.0848,
+    0.4635
+   ],
+   [
+    0.0965,
+    0.4903
+   ],
+   [
+    0.1076,
+    0.5155
+   ],
+   [
+    0.1129,
+    0.5348
+   ],
+   [
+    0.1226,
+    0.5339
+   ],
+   [
+    0.1455,
+    0.5239
+   ],
+   [
+    0.1683,
+    0.5071
+   ],
+   [
+    0.1911,
+    0.4945
+   ],
+   [
+    0.2055,
+    0.482
+   ],
+   [
+    0.2192,
+    0.4543
+   ],
+   [
+    0.2107,
+    0.4417
+   ],
+   [
+    0.1963,
+    0.4325
+   ],
+   [
+    0.197,
+    0.4199
+   ],
+   [
+    0.1879,
+    0.43
+   ],
+   [
+    0.1657,
+    0.4359
+   ],
+   [
+    0.1637,
+    0.4233
+   ],
+   [
+    0.1559,
+    0.4157
+   ],
+   [
+    0.152,
+    0.4065
+   ],
+   [
+    0.1422,
+    0.3914
+   ],
+   [
+    0.1487,
+    0.3881
+   ],
+   [
+    0.1572,
+    0.3981
+   ],
+   [
+    0.165,
+    0.4074
+   ],
+   [
+    0.1781,
+    0.4157
+   ],
+   [
+    0.1944,
+    0.4132
+   ],
+   [
+    0.2042,
+    0.4258
+   ],
+   [
+    0.2303,
+    0.43
+   ],
+   [
+    0.2629,
+    0.4283
+   ],
+   [
+    0.2688,
+    0.4333
+   ],
+   [
+    0.2792,
+    0.4518
+   ],
+   [
+    0.289,
+    0.4669
+   ],
+   [
+    0.304,
+    0.4635
+   ],
+   [
+    0.304,
+    0.482
+   ],
+   [
+    0.3079,
+    0.5029
+   ],
+   [
+    0.317,
+    0.5339
+   ],
+   [
+    0.3268,
+    0.5607
+   ],
+   [
+    0.3346,
+    0.5733
+   ],
+   [
+    0.3464,
+    0.5641
+   ],
+   [
+    0.3496,
+    0.5507
+   ],
+   [
+    0.3523,
+    0.5323
+   ],
+   [
+    0.3523,
+    0.5096
+   ],
+   [
+    0.3659,
+    0.5004
+   ],
+   [
+    0.3823,
+    0.4794
+   ],
+   [
+    0.396,
+    0.4635
+   ],
+   [
+    0.4077,
+    0.4593
+   ],
+   [
+    0.4194,
+    0.4535
+   ],
+   [
+    0.4279,
+    0.4543
+   ],
+   [
+    0.4344,
+    0.4694
+   ],
+   [
+    0.4442,
+    0.492
+   ],
+   [
+    0.4449,
+    0.5071
+   ],
+   [
+    0.4658,
+    0.5046
+   ],
+   [
+    0.4671,
+    0.5239
+   ],
+   [
+    0.4723,
+    0.5448
+   ],
+   [
+    0.4703,
+    0.5725
+   ],
+   [
+    0.4834,
+    0.5876
+   ],
+   [
+    0.4899,
+    0.6161
+   ],
+   [
+    0.5042,
+    0.6303
+   ],
+   [
+    0.5088,
+    0.6177
+   ],
+   [
+    0.5036,
+    0.5993
+   ],
+   [
+    0.4945,
+    0.5825
+   ],
+   [
+    0.4853,
+    0.5641
+   ],
+   [
+    0.4762,
+    0.554
+   ],
+   [
+    0.4814,
+    0.5356
+   ],
+   [
+    0.4958,
+    0.539
+   ],
+   [
+    0.5121,
+    0.554
+   ],
+   [
+    0.5153,
+    0.5683
+   ],
+   [
+    0.5245,
+    0.5582
+   ],
+   [
+    0.5382,
+    0.5473
+   ],
+   [
+    0.5421,
+    0.5255
+   ],
+   [
+    0.5395,
+    0.5088
+   ],
+   [
+    0.5284,
+    0.497
+   ],
+   [
+    0.5238,
+    0.4778
+   ],
+   [
+    0.5349,
+    0.461
+   ],
+   [
+    0.5499,
+    0.4702
+   ],
+   [
+    0.5532,
+    0.461
+   ],
+   [
+    0.5701,
+    0.4551
+   ],
+   [
+    0.591,
+    0.4484
+   ],
+   [
+    0.6086,
+    0.43
+   ],
+   [
+    0.6177,
+    0.4107
+   ],
+   [
+    0.6236,
+    0.3923
+   ],
+   [
+    0.6184,
+    0.3722
+   ],
+   [
+    0.6151,
+    0.3562
+   ],
+   [
+    0.6067,
+    0.347
+   ],
+   [
+    0.606,
+    0.3302
+   ],
+   [
+    0.6282,
+    0.3277
+   ],
+   [
+    0.6184,
+    0.3152
+   ],
+   [
+    0.6269,
+    0.3026
+   ],
+   [
+    0.6406,
+    0.3085
+   ],
+   [
+    0.6464,
+    0.3252
+   ],
+   [
+    0.6536,
+    0.3512
+   ],
+   [
+    0.6608,
+    0.3504
+   ],
+   [
+    0.6719,
+    0.3462
+   ],
+   [
+    0.6745,
+    0.3294
+   ],
+   [
+    0.6667,
+    0.316
+   ],
+   [
+    0.6608,
+    0.3076
+   ],
+   [
+    0.6758,
+    0.2976
+   ],
+   [
+    0.6817,
+    0.2867
+   ],
+   [
+    0.6967,
+    0.2825
+   ],
+   [
+    0.713,
+    0.2749
+   ],
+   [
+    0.726,
+    0.2598
+   ],
+   [
+    0.7423,
+    0.2389
+   ],
+   [
+    0.7456,
+    0.2179
+   ],
+   [
+    0.7502,
+    0.197
+   ],
+   [
+    0.7293,
+    0.1886
+   ],
+   [
+    0.7456,
+    0.1634
+   ],
+   [
+    0.788,
+    0.145
+   ],
+   [
+    0.8271,
+    0.145
+   ],
+   [
+    0.8467,
+    0.1593
+   ],
+   [
+    0.8454,
+    0.1928
+   ],
+   [
+    0.8519,
+    0.2112
+   ],
+   [
+    0.863,
+    0.2012
+   ],
+   [
+    0.8858,
+    0.1718
+   ],
+   [
+    0.8956,
+    0.1509
+   ],
+   [
+    0.9022,
+    0.1341
+   ],
+   [
+    0.938,
+    0.1383
+   ],
+   [
+    0.9641,
+    0.1232
+   ],
+   [
+    0.9967,
+    0.1173
+   ],
+   [
+    1,
+    0.0947
+   ],
+   [
+    0.9772,
+    0.088
+   ],
+   [
+    0.9935,
+    0.0629
+   ],
+   [
+    0.938,
+    0.0562
+   ],
+   [
+    0.8728,
+    0.0587
+   ],
+   [
+    0.8076,
+    0.0461
+   ],
+   [
+    0.7423,
+    0.0335
+   ],
+   [
+    0.6771,
+    0.0461
+   ],
+   [
+    0.6445,
+    0.0251
+   ],
+   [
+    0.5662,
+    0.0226
+   ],
+   [
+    0.5271,
+    0
+   ],
+   [
+    0.4814,
+    0
+   ],
+   [
+    0.4488,
+    0.0042
+   ],
+   [
+    0.3966,
+    0.0168
+   ],
+   [
+    0.3542,
+    0.0335
+   ],
+   [
+    0.3085,
+    0.0671
+   ],
+   [
+    0.2759,
+    0.0629
+   ],
+   [
+    0.2596,
+    0.0754
+   ],
+   [
+    0.2205,
+    0.0671
+   ],
+   [
+    0.2205,
+    0.1215
+   ],
+   [
+    0.214,
+    0.1718
+   ],
+   [
+    0.2074,
+    0.2054
+   ],
+   [
+    0.1748,
+    0.2221
+   ],
+   [
+    0.1618,
+    0.2473
+   ],
+   [
+    0.1422,
+    0.2724
+   ],
+   [
+    0.1389,
+    0.2892
+   ],
+   [
+    0.1194,
+    0.2909
+   ],
+   [
+    0.0998,
+    0.2934
+   ],
+   [
+    0.077,
+    0.2976
+   ],
+   [
+    0.0639,
+    0.2917
+   ],
+   [
+    0.0509,
+    0.2892
+   ],
+   [
+    0.0313,
+    0.2959
+   ],
+   [
+    0.0196,
+    0.2959
+   ]
+  ],
+  "islands": [
+   [
+    [
+     0.6758,
+     0.3629
+    ],
+    [
+     0.683,
+     0.3797
+    ],
+    [
+     0.6875,
+     0.378
+    ],
+    [
+     0.6895,
+     0.3629
+    ],
+    [
+     0.6967,
+     0.3621
+    ],
+    [
+     0.7078,
+     0.3579
+    ],
+    [
+     0.7149,
+     0.3613
+    ],
+    [
+     0.7228,
+     0.3512
+    ],
+    [
+     0.7345,
+     0.3512
+    ],
+    [
+     0.7476,
+     0.3453
+    ],
+    [
+     0.7489,
+     0.3202
+    ],
+    [
+     0.7547,
+     0.3093
+    ],
+    [
+     0.7515,
+     0.2942
+    ],
+    [
+     0.7443,
+     0.2959
+    ],
+    [
+     0.7417,
+     0.3059
+    ],
+    [
+     0.741,
+     0.3202
+    ],
+    [
+     0.7241,
+     0.3319
+    ],
+    [
+     0.7162,
+     0.3395
+    ],
+    [
+     0.7084,
+     0.3428
+    ],
+    [
+     0.6934,
+     0.3437
+    ],
+    [
+     0.6849,
+     0.352
+    ],
+    [
+     0.683,
+     0.3571
+    ]
+   ]
+  ]
+ },
+ "towns": [
+  {
+   "id": "ash_village_rizikawa",
+   "nom": "Village Rizikawa",
+   "kind": "depart",
+   "pos": {
+    "x": 0.5597,
+    "z": 0.4107
+   },
+   "biome": "riziere",
+   "nurse": true,
+   "shop": true,
+   "depart": true
+  },
+  {
+   "id": "ash_ile_epices",
+   "nom": "Île aux Épices",
+   "kind": "port",
+   "pos": {
+    "x": 0.5173,
+    "z": 0.5574
+   },
+   "biome": "cote",
+   "gymId": "gym_ashikawa_1",
+   "shop": true
+  },
+  {
+   "id": "ash_mer_interieure",
+   "nom": "Mer Intérieure",
+   "kind": "port",
+   "pos": {
+    "x": 0.698,
+    "z": 0.3546
+   },
+   "biome": "cote",
+   "gymId": "gym_ashikawa_2",
+   "nurse": true
+  },
+  {
+   "id": "ash_palais_ryugu",
+   "nom": "Palais Impérial Ryūgū",
+   "kind": "cite",
+   "pos": {
+    "x": 0.6184,
+    "z": 0.3831
+   },
+   "biome": "cote",
+   "gymId": "gym_ashikawa_3",
+   "shop": true
+  },
+  {
+   "id": "ash_volcan_kasai",
+   "nom": "Volcan Sacré Kasai",
+   "kind": "nature",
+   "pos": {
+    "x": 0.683,
+    "z": 0.3713
+   },
+   "biome": "volcan",
+   "gymId": "gym_ashikawa_4",
+   "nurse": true
+  },
+  {
+   "id": "ash_megapole_neotokya",
+   "nom": "Mégapole Néotokya",
+   "kind": "ville",
+   "pos": {
+    "x": 0.7404,
+    "z": 0.3411
+   },
+   "biome": "ville",
+   "gymId": "gym_ashikawa_5",
+   "nurse": true,
+   "shop": true
+  },
+  {
+   "id": "ash_foret_pandaia",
+   "nom": "Forêt de Bambou Pandaia",
+   "kind": "nature",
+   "pos": {
+    "x": 0.5075,
+    "z": 0.3856
+   },
+   "biome": "bambou",
+   "gymId": "gym_ashikawa_6",
+   "nurse": true
+  },
+  {
+   "id": "ash_pagode_sept_cieux",
+   "nom": "Pagode des Sept Cieux",
+   "kind": "cite",
+   "pos": {
+    "x": 0.4227,
+    "z": 0.3923
+   },
+   "biome": "montagne",
+   "gymId": "gym_ashikawa_7",
+   "shop": true
+  },
+  {
+   "id": "ash_steppe_vent",
+   "nom": "Steppe du Vent Éternel",
+   "kind": "nature",
+   "pos": {
+    "x": 0.501,
+    "z": 0.2515
+   },
+   "biome": "steppe",
+   "gymId": "gym_ashikawa_8",
+   "nurse": true
+  },
+  {
+   "id": "ash_mont_himalaya",
+   "nom": "Mont Himalaya",
+   "kind": "ligue",
+   "pos": {
+    "x": 0.396,
+    "z": 0.4048
+   },
+   "biome": "neige",
+   "nurse": true,
+   "ligue": true
+  }
+ ],
+ "arenas": [
+  {
+   "gymId": "gym_ashikawa_1",
+   "town": "ash_ile_epices",
+   "pos": {
+    "x": 0.5173,
+    "z": 0.5574
+   },
+   "batiment": "Marché de braises et d'épices",
+   "sallePuzzle": "Marché de braises et d'épices",
+   "chef": "RAJAN"
+  },
+  {
+   "gymId": "gym_ashikawa_2",
+   "town": "ash_mer_interieure",
+   "pos": {
+    "x": 0.698,
+    "z": 0.3546
+   },
+   "batiment": "Bassin de koï et plongeoirs",
+   "sallePuzzle": "Bassin de koï et plongeoirs",
+   "chef": "CORALIA"
+  },
+  {
+   "gymId": "gym_ashikawa_3",
+   "town": "ash_palais_ryugu",
+   "pos": {
+    "x": 0.6184,
+    "z": 0.3831
+   },
+   "batiment": "Dojo de forgerons",
+   "sallePuzzle": "Dojo de forgerons",
+   "chef": "TETSUO"
+  },
+  {
+   "gymId": "gym_ashikawa_4",
+   "town": "ash_volcan_kasai",
+   "pos": {
+    "x": 0.683,
+    "z": 0.3713
+   },
+   "batiment": "Temple de lave et d'horloges",
+   "sallePuzzle": "Temple de lave et d'horloges",
+   "chef": "HINATA"
+  },
+  {
+   "gymId": "gym_ashikawa_5",
+   "town": "ash_megapole_neotokya",
+   "pos": {
+    "x": 0.7404,
+    "z": 0.3411
+   },
+   "batiment": "Rues de néon et hologrammes",
+   "sallePuzzle": "Rues de néon et hologrammes",
+   "chef": "CYBER"
+  },
+  {
+   "gymId": "gym_ashikawa_6",
+   "town": "ash_foret_pandaia",
+   "pos": {
+    "x": 0.5075,
+    "z": 0.3856
+   },
+   "batiment": "Dojo de bambous mouvants",
+   "sallePuzzle": "Dojo de bambous mouvants",
+   "chef": "MEI LIN"
+  },
+  {
+   "gymId": "gym_ashikawa_7",
+   "town": "ash_pagode_sept_cieux",
+   "pos": {
+    "x": 0.4227,
+    "z": 0.3923
+   },
+   "batiment": "Jardin zen aux illusions",
+   "sallePuzzle": "Jardin zen aux illusions",
+   "chef": "BODHI"
+  },
+  {
+   "gymId": "gym_ashikawa_8",
+   "town": "ash_steppe_vent",
+   "pos": {
+    "x": 0.501,
+    "z": 0.2515
+   },
+   "batiment": "Plateau de cavalerie céleste",
+   "sallePuzzle": "Plateau de cavalerie céleste",
+   "chef": "KHAN"
+  }
+ ],
+ "centers": [
+  {
+   "townId": "ash_village_rizikawa",
+   "infirmier": "Sakura",
+   "assistant": "tsurukea"
+  },
+  {
+   "townId": "ash_mer_interieure",
+   "infirmier": "Sakura",
+   "assistant": "tsurukea"
+  },
+  {
+   "townId": "ash_volcan_kasai",
+   "infirmier": "Sakura",
+   "assistant": "tsurukea"
+  },
+  {
+   "townId": "ash_megapole_neotokya",
+   "infirmier": "Sakura",
+   "assistant": "tsurukea"
+  },
+  {
+   "townId": "ash_foret_pandaia",
+   "infirmier": "Sakura",
+   "assistant": "tsurukea"
+  },
+  {
+   "townId": "ash_steppe_vent",
+   "infirmier": "Sakura",
+   "assistant": "tsurukea"
+  },
+  {
+   "townId": "ash_mont_himalaya",
+   "infirmier": "Sakura",
+   "assistant": "tsurukea"
+  }
+ ],
+ "routes": [
+  {
+   "id": "ash_r_village_rizikawa__ile_epices",
+   "nom": "Route 1",
+   "de": "ash_village_rizikawa",
+   "vers": "ash_ile_epices",
+   "biome": "riziere",
+   "niveau": [
+    60,
+    66
+   ],
+   "rencontres": [
+    [
+     "koidragon",
+     5,
+     54
+    ],
+    [
+     "pandabambou",
+     4,
+     56
+    ],
+    [
+     "singbamboo",
+     3,
+     58
+    ],
+    [
+     "bamboulet",
+     2,
+     60
+    ],
+    [
+     "koiryu",
+     1,
+     62
+    ]
+   ],
+   "dresseurs": 1,
+   "grunt": true
+  },
+  {
+   "id": "ash_r_village_rizikawa__foret_pandaia",
+   "nom": "Route 2",
+   "de": "ash_village_rizikawa",
+   "vers": "ash_foret_pandaia",
+   "biome": "bambou",
+   "niveau": [
+    72,
+    78
+   ],
+   "rencontres": [
+    [
+     "bamboulet",
+     5,
+     66
+    ],
+    [
+     "pandaboo",
+     4,
+     68
+    ],
+    [
+     "bonzaen",
+     3,
+     70
+    ],
+    [
+     "kodamor",
+     2,
+     72
+    ],
+    [
+     "pandabambou",
+     1,
+     74
+    ]
+   ],
+   "dresseurs": 2
+  },
+  {
+   "id": "ash_r_village_rizikawa__palais_ryugu",
+   "nom": "Route 3",
+   "de": "ash_village_rizikawa",
+   "vers": "ash_palais_ryugu",
+   "biome": "cote",
+   "niveau": [
+    66,
+    72
+   ],
+   "rencontres": [
+    [
+     "kappazo",
+     5,
+     60
+    ],
+    [
+     "koidragon",
+     4,
+     62
+    ],
+    [
+     "koiryu",
+     3,
+     64
+    ],
+    [
+     "tsurukea",
+     2,
+     66
+    ],
+    [
+     "ventalon",
+     1,
+     68
+    ]
+   ],
+   "dresseurs": 3
+  },
+  {
+   "id": "ash_r_palais_ryugu__mer_interieure",
+   "nom": "Route 4",
+   "de": "ash_palais_ryugu",
+   "vers": "ash_mer_interieure",
+   "biome": "cote",
+   "niveau": [
+    66,
+    72
+   ],
+   "rencontres": [
+    [
+     "tsurukea",
+     5,
+     60
+    ],
+    [
+     "ventalon",
+     4,
+     62
+    ],
+    [
+     "kappazo",
+     3,
+     64
+    ],
+    [
+     "koidragon",
+     2,
+     66
+    ],
+    [
+     "koiryu",
+     1,
+     68
+    ]
+   ],
+   "dresseurs": 1,
+   "admin": "kunoichi"
+  },
+  {
+   "id": "ash_r_mer_interieure__volcan_kasai",
+   "nom": "Route 5",
+   "de": "ash_mer_interieure",
+   "vers": "ash_volcan_kasai",
+   "biome": "volcan",
+   "niveau": [
+    68,
+    74
+   ],
+   "rencontres": [
+    [
+     "yokaiblaze",
+     5,
+     62
+    ],
+    [
+     "tanukiflam",
+     4,
+     64
+    ],
+    [
+     "gongshin",
+     3,
+     66
+    ],
+    [
+     "tanukiyokai",
+     2,
+     68
+    ]
+   ],
+   "dresseurs": 2
+  },
+  {
+   "id": "ash_r_mer_interieure__megapole_neotokya",
+   "nom": "Route 6",
+   "de": "ash_mer_interieure",
+   "vers": "ash_megapole_neotokya",
+   "biome": "ville",
+   "niveau": [
+    70,
+    76
+   ],
+   "rencontres": [
+    [
+     "voltneon",
+     5,
+     64
+    ],
+    [
+     "zashiki",
+     4,
+     66
+    ],
+    [
+     "mechadra",
+     3,
+     68
+    ],
+    [
+     "pixelot",
+     2,
+     70
+    ],
+    [
+     "typholet",
+     1,
+     72
+    ]
+   ],
+   "dresseurs": 3
+  },
+  {
+   "id": "ash_r_foret_pandaia__pagode_sept_cieux",
+   "nom": "Route 7",
+   "de": "ash_foret_pandaia",
+   "vers": "ash_pagode_sept_cieux",
+   "biome": "bambou",
+   "niveau": [
+    74,
+    80
+   ],
+   "rencontres": [
+    [
+     "singbamboo",
+     5,
+     68
+    ],
+    [
+     "shogunbamboo",
+     4,
+     70
+    ],
+    [
+     "bamboulet",
+     3,
+     72
+    ],
+    [
+     "pandaboo",
+     2,
+     74
+    ],
+    [
+     "bonzaen",
+     1,
+     76
+    ]
+   ],
+   "dresseurs": 1,
+   "admin": "daimyo"
+  },
+  {
+   "id": "ash_r_pagode_sept_cieux__mont_himalaya",
+   "nom": "Route 8",
+   "de": "ash_pagode_sept_cieux",
+   "vers": "ash_mont_himalaya",
+   "biome": "montagne",
+   "niveau": [
+    84,
+    88
+   ],
+   "rencontres": [
+    [
+     "gongshin",
+     5,
+     78
+    ],
+    [
+     "singbamboo",
+     4,
+     80
+    ],
+    [
+     "tsurukea",
+     3,
+     82
+    ],
+    [
+     "ventalon",
+     2,
+     84
+    ]
+   ],
+   "dresseurs": 2
+  },
+  {
+   "id": "ash_r_pagode_sept_cieux__steppe_vent",
+   "nom": "Route 9",
+   "de": "ash_pagode_sept_cieux",
+   "vers": "ash_steppe_vent",
+   "biome": "montagne",
+   "niveau": [
+    76,
+    82
+   ],
+   "rencontres": [
+    [
+     "tsurukea",
+     5,
+     70
+    ],
+    [
+     "ventalon",
+     4,
+     72
+    ],
+    [
+     "gongshin",
+     3,
+     74
+    ],
+    [
+     "singbamboo",
+     2,
+     76
+    ]
+   ],
+   "dresseurs": 3
+  }
+ ],
+ "hideouts": [
+  {
+   "team": "Shogunate",
+   "loc": "ash_repaire",
+   "nom": "Forteresse du Shōgun",
+   "boss": "RAIDEN",
+   "attach": "ash_steppe_vent",
+   "pos": {
+    "x": 0.5336,
+    "z": 0.2389
+   },
+   "admins": [
+    "KUNOICHI",
+    "DAIMYO"
+   ]
+  }
+ ],
+ "sanctuary": {
+  "loc": "ash_sanctuaire",
+  "nom": "Sanctuaire du Dragon Céleste",
+  "attach": "ash_mont_himalaya",
+  "pos": {
+   "x": 0.377,
+   "z": 0.3814
+  }
+ }
+}

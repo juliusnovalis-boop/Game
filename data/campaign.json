@@ -1,0 +1,158 @@
+{
+  "_doc": "Scénario complet des 4 régions (rivaux, sbires, admins, chefs de team, Ligues, légendaires). Données uniquement : le moteur (src/game/story.ts) est générique. Équipes = 'auto:<type>' résolues selon la région ; niveaux dérivés des arènes (data/gyms.json).",
+  "niveauxRival": { "1": 1, "2": 4, "3": 8 },
+  "regions": {
+    "afikala": {
+      "rivalLignes": {
+        "2": { "avant": ["Te revoilà ! J'ai affronté Nala et Mariame, et mon équipe a grandi.", "Voyons si tu as toujours une longueur d'avance !"], "apres": ["Ha ! Tu as encore progressé. Je m'entraîne dur pour te rattraper.", "Garde l'œil sur la Team Poussière : leurs admins sont plus coriaces que leurs sbires."] },
+        "3": { "avant": ["Les sept premiers badges, je les ai. Le huitième, je compte te le disputer !", "Dernier duel avant la Ligue du Kilimanjaro : donne tout !"], "apres": ["Alors c'est toi qui iras au sommet. Je te regarderai monter avec fierté.", "Va, et fais vibrer le Kilimanjaro !"] }
+      },
+      "grunt": null,
+      "admins": [
+        { "id": "aridus", "nom": "ARIDUS", "apresBadges": 3, "types": ["sol", "roche", "sable"], "recompense": 700, "avant": ["Halte, gamin ! Je suis Aridus, le poing de la Team Poussière.", "Sekhmet veut un monde de sable. Moi, je veux simplement te voir plier !"], "apres": ["Tu as du cran… Mais la poussière finit toujours par recouvrir les braves.", "Sekhmet saura qui lui a barré la route."] },
+        { "id": "sirocca", "nom": "SIROCCA", "apresBadges": 6, "types": ["vol", "feu", "sable"], "recompense": 1100, "avant": ["Tiens, le dresseur qui bat nos sbires… Je suis Sirocca, maîtresse des tempêtes de sable.", "Respire un grand coup : tu vas bientôt manquer de souffle !"], "apres": ["Cette tempête n'était qu'un murmure… Notre cheffe, elle, ne pardonne pas.", "Elle t'attend au Stade, masque d'or et scorpion-roi à ses côtés."] }
+      ],
+      "chef": {
+        "types": ["poison", "sable", "tenebres"],
+        "avant": ["La vie est faible. Le désert est la vérité. Seule la poussière est éternelle.", "Soleonix sera à moi, et Afikala deviendra un océan de sable doré !", "Tu veux m'arrêter ? Alors affronte la Team Poussière tout entière !"],
+        "apres": ["Mon masque… fissuré… L'artefact ne me parle plus.", "Soleonix s'est éveillé. Va au sanctuaire, près du village : il t'attend, et il ne m'aura jamais."]
+      },
+      "ligue": {
+        "nom": "Ligue du Mont Kilimanjaro",
+        "intro": ["Le Kilimanjaro dresse sa neige sacrée au-dessus de la savane.", "Cinq maîtres t'attendent : le Conseil des Sages, puis le Gardien du Sommet."],
+        "membres": [
+          { "id": "tumaini", "nom": "TUMAINI", "titre": "Maîtresse du Tambour", "types": ["sonore", "normal", "psy", "insecte"], "avant": ["Le tambour du Kilimanjaro annonce les braves. Écoute ma cadence !"], "apres": ["Tu as marqué le tempo ! Avance vers le prochain sage."] },
+          { "id": "jabari", "nom": "JABARI", "titre": "Gardien des Baobabs", "types": ["savane", "plante", "sol", "eau"], "avant": ["Mes baobabs ont mille ans. Leur patience te brisera !"], "apres": ["Les racines cèdent… Ton lien est solide. Passe."] },
+          { "id": "zawadi", "nom": "ZAWADI", "titre": "Voix des Masques", "types": ["ancetre", "spectre", "fee", "psy"], "avant": ["Les ancêtres murmurent ton nom. Sauras-tu les entendre ?"], "apres": ["Ils approuvent. Va, le dernier sage t'attend."] },
+          { "id": "imani", "nom": "IMANI", "titre": "Veilleuse des Dunes", "types": ["sable", "sol", "feu", "roche"], "avant": ["Le sable efface toute trace. Montre-moi la tienne !"], "apres": ["Ta trace est profonde. Le sommet t'appelle."] }
+        ],
+        "champion": { "nom": "JENGO", "titre": "Gardien du Sommet", "types": ["solaire", "combat", "dragon", "ancetre", "sonore"], "boost": "masqueveil", "avant": ["Je suis Jengo, gardien du sommet, là où le soleil se lève en premier.", "Quatre sages t'ont éprouvé. À moi de mesurer ton courage !"], "apres": ["Le soleil se lève sur un nouveau champion d'Afikala.", "Ton nom sera chanté autour des feux, de Soleilna au Cap Espérance !"] }
+      },
+      "legendaires": [
+        { "id": "soleonix", "condition": "chef", "bonus": 6, "texte": ["Une chaleur douce emplit le sanctuaire… Soleonix, le Lion Solaire, se dresse devant toi.", "Sa crinière flamboie comme un astre : il veut mesurer ton cœur."], "apres": ["Soleonix te suit : le soleil d'Afikala brillera encore."] },
+        { "id": "lunafrika", "condition": "ligue", "bonus": 8, "texte": ["La nuit tombe d'un coup sur le sanctuaire. Deux yeux améthyste s'allument : Lunafrika, la Panthère Lunaire."], "apres": ["Lunafrika se fond dans ton ombre. Les nuits d'Afikala seront paisibles."] },
+        { "id": "gaiatitan", "condition": "trio", "bonus": 10, "texte": ["Le sol gronde. Gaïatitan, le Gardien de la Terre, s'extrait de la roche.", "Le trio du continent est réuni : seul un lien sincère calmera ce géant."], "apres": ["Gaïatitan s'incline. Le continent entier retient son souffle."] }
+      ],
+      "prof": { "cadeau": [] }
+    },
+
+    "ameritopia": {
+      "rivaux": [
+        { "id": "diego", "nom": "Diego", "style": { "veste": "#b4553a", "pantalon": "#4a3a2a", "casquette": "#2e7d4f", "peau": "#a8714a", "cheveux": "#1a120c", "sac": "#c47a4A" } },
+        { "id": "maple", "nom": "Maple", "style": { "veste": "#c8402e", "pantalon": "#2e4a6a", "casquette": "#e8d8a8", "peau": "#d9a678", "cheveux": "#7a3a1a", "sac": "#2e7d4f" } }
+      ],
+      "rivalLignes": {
+        "1": { "avant": ["Alors c'est toi, le dresseur d'Afikala dont on parle jusqu'à Maïzena ?", "Ici, les plaines ne pardonnent pas. Montre-moi ce que tu vaux !"], "apres": ["Pas mal pour un voyageur ! Je te suivrai de près sur les routes d'Ameritopia."] },
+        "2": { "avant": ["Les canyons m'ont endurci ! Prêt pour la revanche ?"], "apres": ["Tu m'as encore dépassé… Mais je ne lâche rien, jamais."] },
+        "3": { "avant": ["Huit badges, c'est mon objectif aussi. Cette fois, je ne retiens pas mes coups !"], "apres": ["Les Glaciers du Grand Nord sont à toi. Je suis fier d'avoir été ton rival."] }
+      },
+      "grunt": { "nom": "Soldat de la Team Conquête", "types": ["industrie", "acier"], "avant": ["Halte ! La nature est un obstacle, et tu en es un !", "Team Conquête : le progrès avance, les rebelles s'écartent !"], "apres": ["Le progrès… n'a pas dit son dernier mot.", "Cortez veut les orages de Thundereagal. Tu ne l'arrêteras pas !"] },
+      "admins": [
+        { "id": "golden", "nom": "GOLDEN", "apresBadges": 3, "types": ["acier", "industrie", "roche"], "recompense": 1500, "avant": ["Tout a un prix, et ta défaite vaudra de l'or. Golden, à ton service !", "Mes machines valent mieux que tes sentiments !"], "apres": ["Impossible… mon coffre-fort d'équipe est vide !", "Cortez saura compter les points, lui."] },
+        { "id": "victoria", "nom": "VICTORIA", "apresBadges": 6, "types": ["tenebres", "vol", "orage"], "recompense": 2000, "avant": ["Une bataille se gagne avant d'être livrée. Je suis Victoria, stratège de la Team Conquête.", "Tu es déjà encerclé."], "apres": ["Mon plan avait une faille : toi.", "Cortez t'attend au Stade. Il aime les adversaires qui ont de l'allure."] }
+      ],
+      "chef": {
+        "types": ["acier", "tenebres", "industrie"],
+        "avant": ["Le progrès n'attend pas. La nature est un obstacle à dépasser. Le futur m'appartient.", "Thundereagal alimentera ma mégacité d'une énergie sans fin !", "Toi, tu n'es qu'une variable. Éliminons-la."],
+        "apres": ["Mon empire de métal… s'effondre.", "Le ciel n'obéit à personne. Va voir Thundereagal au sanctuaire : il ne m'a jamais appartenu."]
+      },
+      "ligue": {
+        "nom": "Ligue des Glaciers du Grand Nord",
+        "intro": ["Les glaciers du Grand Nord scintillent sous l'aurore.", "Le Conseil des Quatre Vents du Nord, puis la Gardienne des Glaces, t'attendent."],
+        "membres": [
+          { "id": "tala", "nom": "TALA", "titre": "Porteuse de Totem", "types": ["totem", "combat", "sol", "electrik"], "avant": ["Mon totem a vu passer mille tempêtes. Que dit le tien ?"], "apres": ["L'esprit du totem te reconnaît. Avance."] },
+          { "id": "koa", "nom": "KOA", "titre": "Chasseur de l'Amazonie", "types": ["jungle", "plante", "poison", "insecte"], "avant": ["La jungle ne se traverse pas : elle se mérite !"], "apres": ["Même les lianes s'écartent devant toi. Passe."] },
+          { "id": "nayeli", "nom": "NAYELI", "titre": "Danseuse de l'Orage", "types": ["orage", "electrik", "vol", "eau"], "avant": ["Écoute le tonnerre : c'est ma musique !"], "apres": ["Quel éclair ! Va, le dernier du Conseil t'attend."] },
+          { "id": "chayton", "nom": "CHAYTON", "titre": "Ingénieur des Mégacités", "types": ["industrie", "acier", "glace", "roche"], "avant": ["Mes machines tournent à plein régime. Tiendras-tu la cadence ?"], "apres": ["Circuit grillé ! Tu mérites la dernière épreuve."] }
+        ],
+        "champion": { "nom": "ATAGA", "titre": "Gardienne des Glaces", "types": ["boreal", "glace", "spectre", "totem", "orage"], "boost": "totem_spirit", "avant": ["Je suis Ataga. Sous l'aurore, seuls les cœurs chauds avancent.", "Quatre vents t'ont portée jusqu'ici. Voyons si tu tiens debout dans le blizzard !"], "apres": ["Le blizzard s'apaise. L'aurore te couronne championne d'Ameritopia.", "Que les esprits du Nord veillent sur ta route vers l'Orient !"] }
+      },
+      "legendaires": [
+        { "id": "thundereagal", "condition": "chef", "bonus": 6, "texte": ["Le ciel se couvre. Un battement d'ailes fait rouler le tonnerre : Thundereagal, l'Aigle Tonnerre, descend sur le sanctuaire."], "apres": ["Thundereagal t'accompagne : les orages d'Ameritopia seront libres."] },
+        { "id": "quetzacoatl", "condition": "ligue", "bonus": 8, "texte": ["Un serpent à plumes ondule dans l'air immobile. Quetzacoatl, gardien des anciens, te regarde."], "apres": ["Quetzacoatl te rejoint. Les vieux totems s'inclinent."] },
+        { "id": "wendimoth", "condition": "trio", "bonus": 10, "texte": ["Le givre craquelle les pierres. Wendimoth, l'esprit des grands froids, surgit des brumes polaires."], "apres": ["Wendimoth te suit. Le Grand Nord garde son équilibre."] }
+      ],
+      "prof": { "cadeau": ["Bienvenue à Maïzena ! Ici, tout être vivant s'adapte… ou s'efface.", "Les dresseurs des plaines reçoivent un compagnon du pays. Choisis le tien : il t'accompagnera sur tout le continent !"] }
+    },
+
+    "ashikawa": {
+      "rivaux": [
+        { "id": "ren", "nom": "Ren", "style": { "veste": "#2f3a4a", "pantalon": "#4a3a6e", "casquette": "#c8402e", "peau": "#f2c9a0", "cheveux": "#0e0e12", "sac": "#5e9e5a" } },
+        { "id": "hana", "nom": "Hana", "style": { "veste": "#c8402e", "pantalon": "#2f3a4a", "casquette": "#f2c9d0", "peau": "#f2c9a0", "cheveux": "#1a1018", "sac": "#4a3a6e" } }
+      ],
+      "rivalLignes": {
+        "1": { "avant": ["Tu viens de loin, voyageur. À Rizikawa, un duel vaut mieux qu'un salut.", "Que ton esprit soit clair !"], "apres": ["Beau combat. Nos chemins se recroiseront, j'en suis sûr."] },
+        "2": { "avant": ["Les néons de Néotokya ont aiguisé mes réflexes. Fais face !"], "apres": ["Ton lien avec tes créatures est remarquable… Je veux comprendre ton secret."] },
+        "3": { "avant": ["Le Shogunate prétend que l'amitié rend faible. Prouvons-leur le contraire, toi et moi !"], "apres": ["Le chemin de l'Himalaya est à toi. Va, et prouve-leur que le lien est une force."] }
+      },
+      "grunt": { "nom": "Samouraï du Shogunate", "types": ["tenebres", "acier"], "avant": ["Halte ! L'Ordre Ancien se rétablit, et tu n'y as pas ta place !", "Soumets-toi ou affronte le Shogunate !"], "apres": ["L'Ordre… vacille.", "Le Shōgun veut le Dragon Céleste pour un hiver éternel… Tu ne le fléchiras pas !"] },
+      "admins": [
+        { "id": "kunoichi", "nom": "KUNOICHI", "apresBadges": 3, "types": ["poison", "tenebres", "yokai"], "recompense": 2200, "avant": ["Tu ne m'as pas entendue approcher… Je suis Kunoichi, l'ombre du Shogunate.", "Une seconde d'inattention, et c'est fini."], "apres": ["Tu m'as repérée… personne n'y arrivait.", "Daimyo est moins patient que moi."] },
+        { "id": "daimyo", "nom": "DAIMYO", "apresBadges": 6, "types": ["dragon", "acier", "vent"], "recompense": 2800, "avant": ["Je suis Daimyo, seigneur de guerre. À genoux devant mes dragons !", "Un roturier ne défie pas un seigneur."], "apres": ["Impossible ! Un lien d'amitié aurait résisté à mes dragons ?", "Le Shōgun Raiden t'attend. Il sera moins courtois."] }
+      ],
+      "chef": {
+        "types": ["tenebres", "acier", "electrik"],
+        "avant": ["L'amitié rend faible. Seule la domination absolue mène à la vraie puissance.", "Le Dragon Céleste m'obéira, et l'hiver éternel soumettra le monde. L'Ordre sera rétabli.", "Montre-moi ce que vaut ton lien, humain !"],
+        "apres": ["Mon masque d'Oni… se fend. Tu m'as battu avec ce que je méprisais.", "J'ai perdu le lien autrefois… Va voir Shinryūjin au sanctuaire. Il mérite mieux que moi."]
+      },
+      "ligue": {
+        "nom": "Ligue de l'Himalaya",
+        "intro": ["Au sommet du monde, l'air est rare et la vérité nue.", "Quatre maîtres du Conseil, puis le Maître du Toit du Monde, t'attendent."],
+        "membres": [
+          { "id": "sora", "nom": "SORA", "titre": "Conteuse d'Esprits", "types": ["yokai", "spectre", "tenebres", "fee"], "avant": ["Les esprits dansent autour de toi… les vois-tu ?"], "apres": ["Les esprits sourient. Continue."] },
+          { "id": "daichi", "nom": "DAICHI", "titre": "Maître des Bambous", "types": ["bois", "plante", "combat", "eau"], "avant": ["Le bambou plie mais ne rompt pas. Et toi ?"], "apres": ["Souple et ferme à la fois. Bien."] },
+          { "id": "kaze", "nom": "KAZE", "titre": "Cavalier du Ciel", "types": ["vent", "vol", "dragon", "glace"], "avant": ["Le vent de la steppe ne s'arrête jamais. Suis-moi si tu le peux !"], "apres": ["Tu as tenu la cadence du vent. Va !"] },
+          { "id": "mizuki", "nom": "MIZUKI", "titre": "Reine de Néotokya", "types": ["neon", "electrik", "poison", "acier"], "avant": ["Dans la ville qui ne dort jamais, je suis la lumière. Éblouis-moi !"], "apres": ["Mes néons s'éteignent… pour te laisser passer."] }
+        ],
+        "champion": { "nom": "TENZIN", "titre": "Maître du Toit du Monde", "types": ["karma", "psy", "dragon", "lumiere", "vent"], "boost": "satori_yokai", "avant": ["Je suis Tenzin. Ici, il n'y a ni début ni fin, seulement le chemin.", "Quatre maîtres t'ont éprouvé. Montre-moi l'éveil de ton esprit !"], "apres": ["Le chemin t'a mené au sommet, et il continue.", "Champion d'Ashikawa, tu portes désormais la sagesse de l'Orient. Que le Nord t'accueille !"] }
+      },
+      "legendaires": [
+        { "id": "shinryujin", "condition": "chef", "bonus": 6, "texte": ["Un souffle céleste fend les nuages : Shinryūjin, le Dragon Céleste, plane au-dessus du sanctuaire."], "apres": ["Shinryūjin t'accompagne. Les saisons reprendront leur cours."] },
+        { "id": "byakkomara", "condition": "ligue", "bonus": 8, "texte": ["Un éclair blanc strie la nuit. Byakkomara, le Tigre Blanc des néons, te toise."], "apres": ["Byakkomara te rejoint. Néotokya s'illumine."] },
+        { "id": "genbushin", "condition": "trio", "bonus": 10, "texte": ["La montagne respire. Genbūshin, la Tortue-Serpent des profondeurs, ouvre un œil immense."], "apres": ["Genbūshin te suit. Le monde a retrouvé sa stabilité."] }
+      ],
+      "prof": { "cadeau": ["Bienvenue à Rizikawa. Ici, l'évolution est avant tout un voyage de l'esprit.", "Accepte un compagnon de ces terres : il grandira avec toi, pas à ta place."] }
+    },
+
+    "euroterra": {
+      "rivaux": [
+        { "id": "arthur", "nom": "Arthur", "style": { "veste": "#3e4a66", "pantalon": "#8a8f88", "casquette": "#c9a24a", "peau": "#f0cfae", "cheveux": "#c9a24a", "sac": "#7e9688" } },
+        { "id": "elara", "nom": "Elara", "style": { "veste": "#7e9688", "pantalon": "#3e4a66", "casquette": "#c9a24a", "peau": "#f6d9c0", "cheveux": "#8a4a2a", "sac": "#4a3a6e" } }
+      ],
+      "rivalLignes": {
+        "1": { "avant": ["Bienvenue en Euroterra, voyageur ! Ici, on salue un étranger par un duel d'honneur.", "Que le meilleur serment l'emporte !"], "apres": ["Bien joué ! Je jure de te retrouver à chaque étape."] },
+        "2": { "avant": ["Mon épée de lumière est prête : mes créatures aussi. En garde !"], "apres": ["Tu m'honores. La Couronne ne passera pas tant que nous serons debout."] },
+        "3": { "avant": ["Dernier duel avant le Château Excalibur. Aucun de nous ne doit reculer !"], "apres": ["Le château t'attend, champion. Je serai dans la salle, à t'applaudir !"] }
+      },
+      "grunt": { "nom": "Chevalier de la Team Couronne", "types": ["acier", "tenebres"], "avant": ["Halte ! Le chaos règne quand chacun se croit dresseur.", "La Couronne brisée t'apprendra l'obéissance !"], "apres": ["La Couronne… a des fissures.", "Le Roi Malachar libérera Fenrixion. Le chaos viendra !"] },
+      "admins": [
+        { "id": "baron", "nom": "BARON", "apresBadges": 2, "types": ["acier", "tenebres", "chevalerie"], "recompense": 3200, "avant": ["Un roturier ose me barrer la route ? Je suis le Baron, noble de la Couronne !"], "apres": ["Un roturier… m'a vaincu. Que mes ancêtres me pardonnent."] },
+        { "id": "comtesse", "nom": "COMTESSE", "apresBadges": 4, "types": ["poison", "fee", "brume"], "recompense": 3600, "avant": ["Quelle charmante petite visite… Je suis la Comtesse. Un thé empoisonné, peut-être ?"], "apres": ["Voilà un antidote que je n'avais pas prévu. Beau jeu."] },
+        { "id": "inquisiteur", "nom": "INQUISITEUR", "apresBadges": 6, "types": ["feu", "spectre", "rune"], "recompense": 4000, "avant": ["Je suis l'Inquisiteur. Je purifierai tes faibles créatures par la flamme !"], "apres": ["Les flammes s'éteignent… Mon dogme aussi. Malachar est seul, désormais."] }
+      ],
+      "chef": {
+        "types": ["tenebres", "fee", "temps"],
+        "avant": ["Le chaos règne quand tout le monde se croit dresseur. Il faut un Roi. Il faut MOI.", "Fenrixion tombera sur cette terre, puis j'apparaîtrai en sauveur avec Arthurion à mes côtés !", "Agenouillez-vous devant votre souverain !"],
+        "apres": ["Ma couronne de fer… tombe en poussière.", "Un roi n'est rien sans liens… Va au sanctuaire : Fenrixion t'attend, et il n'obéira jamais à un tyran."]
+      },
+      "ligue": {
+        "nom": "Ligue du Château Excalibur",
+        "intro": ["Le Château Royal Excalibur se dresse, ses vitraux flamboyant dans la brume.", "Quatre chevaliers du Conseil, puis le Régent du Château, t'attendent."],
+        "membres": [
+          { "id": "gareth", "nom": "SIR GARETH", "titre": "Chevalier du Serment", "types": ["chevalerie", "combat", "acier", "dragon"], "avant": ["J'ai juré de ne jamais reculer. Prouve que ton serment est aussi solide !"], "apres": ["Tu as de l'honneur. Passe, chevalier."] },
+          { "id": "isolde", "nom": "DAME ISOLDE", "titre": "Voix de la Brume", "types": ["brume", "spectre", "tenebres", "fee"], "avant": ["La brume cache les peurs… et les promesses. Qu'y vois-tu ?"], "apres": ["Tu as traversé la brume sans trembler. Va."] },
+          { "id": "elias", "nom": "MAÎTRE ELIAS", "titre": "Horloger du Château", "types": ["temps", "acier", "psy", "feu"], "avant": ["Chaque seconde compte. Montre-moi que tu n'as pas perdu la tienne !"], "apres": ["Parfaitement à l'heure. Le Régent t'attend bientôt."] },
+          { "id": "ragnar", "nom": "RAGNAR", "titre": "Jarl des Mers du Nord", "types": ["marin", "eau", "glace", "roche"], "avant": ["La mer ne pardonne pas ! Embarque, ou coule !"], "apres": ["Bon marin ! Le dernier combat t'appartient."] }
+        ],
+        "champion": { "nom": "RÉGENT LOTHAIRE", "titre": "Régent du Château Excalibur", "types": ["rune", "chevalerie", "lumiere", "temps", "brume"], "boost": "benediction_runique", "avant": ["Je suis Lothaire, Régent du Château Excalibur, gardien des serments de ce royaume.", "Tu as parcouru quatre continents. Voyons si ton serment tient face aux runes !"], "apres": ["Les runes se taisent, et le château s'incline.", "Tu es le champion des Quatre Continents. Que ton nom reste gravé dans la pierre d'Excalibur !"] }
+      },
+      "legendaires": [
+        { "id": "fenrixion", "condition": "chef", "bonus": 6, "texte": ["La brume se déchire. Fenrixion, le Loup de la Fin, hurle au sanctuaire : ses chaînes de runes se sont brisées."], "apres": ["Fenrixion s'apaise à tes côtés. Le chaos s'éloigne."] },
+        { "id": "arthurion", "condition": "ligue", "bonus": 8, "texte": ["Une lumière d'argent éclaire le sanctuaire. Arthurion, le Chevalier Immortel, s'avance, armure étincelante."], "apres": ["Arthurion te jure fidélité. Le royaume est sauf."] },
+        { "id": "cervanctus", "condition": "trio", "bonus": 10, "texte": ["Les vitraux brillent d'un éclat divin. Cervanctus, le Cerf Sacré, apparaît dans un halo d'aurore."], "apres": ["Cervanctus se laisse approcher. Quatre continents sont en paix."] }
+      ],
+      "prof": { "cadeau": ["Bienvenue à Provencia ! On dit que seuls les mieux adaptés survivent…", "Mais je crois que les mieux liés triomphent. Prends un compagnon d'Europe : la sélection naturelle t'a déjà choisi !"] },
+      "fin": ["Quatre continents, trente-deux badges, douze légendaires à tes côtés…", "Ton nom résonne désormais d'Afikala au Château Excalibur.", "Le voyage s'achève ici — mais le monde, lui, continue d'appeler. Merci d'avoir joué !"]
+    }
+  }
+}

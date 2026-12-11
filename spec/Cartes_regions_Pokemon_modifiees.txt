@@ -1,0 +1,1135 @@
+# 🌍 LES QUATRE RÉGIONS POKÉMON DU MONDE
+
+> **Note cartographique :** les cartes sont des schémas d'exploration stylisés. Leurs contours suivent les silhouettes des vrais continents (Afrique, Amériques, Asie et Europe) ; les distances et les positions des villes ne sont pas à l'échelle.
+
+---
+
+# 🌍 RÉGION AFIKALA (AFRIQUE)
+
+## 🗺️ CARTE DE LA RÉGION
+
+```
+                                      MER MÉDITERRANÉE
+                              _________ A7 OASIS MIRAJIN ___
+                       _____/          SAHARA               \__
+                      /  A1 CITÉ DJEMBÉ                       \__
+ OCÉAN ATLANTIQUE    /       A2 BOURGADE TERMITIA                \_  MER ROUGE
+                    /              SAHEL                            \__
+                   |                                                     \
+                   |  A4 FORÊT DE BAOBABIA       A6 VILLAGE ESPRITVA     /
+                   |       BASSIN DU CONGO          A3 VILLE FLUVIANA   /
+                    \                                GRAND LAC TANGALA /
+                     \       SAVANE DORÉE       🌋 MONT KILIMANJARO
+                      \                         (LIGUE POKÉMON)
+                       \       A5 PLATEAU MASAKARA                 /
+                        \                                        /
+                         \                                      /
+                          \________ A8 CAP ESPÉRANCE __________/
+                                         |
+                                    MADAGASCAR
+                                  OCÉAN INDIEN
+```
+
+**Lieux notables :**
+- **Village Soleilna** (ville de départ) – Village chaleureux au bord de la savane
+- **Cité Djembé** – Grande ville musicale et culturelle
+- **Oasis Mirajin** – Ville cachée dans le désert
+- **Forêt de Baobabia** – Forêt ancienne aux arbres gigantesques
+- **Grand Lac Tangala** – Lac central regorgeant de Pokémon aquatiques
+- **Plateau Masakara** – Hautes terres mystiques
+- **Désert du Saheln** – Zone aride avec temples enfouis
+- **Cap Espérance** – Pointe sud balayée par les vents
+- **Mont Kilimanjaro** – Sommet sacré, siège de la Ligue
+
+---
+
+## 🔥🌿💧 LES 3 STARTERS
+
+### 🔥 FLAMBAOBAB (Feu)
+```
+Stade 1 : FLAMBAOBAB
+     🔥
+    /|🔥|\
+   / | | | \
+     |___|
+      |||
+```
+- **Type :** Feu
+- **Inspiré de :** Petit baobab en germination avec des flammes
+- **Description :** *« Ce petit Pokémon porte une graine de baobab brûlante sur la tête. Il réchauffe ses amis lors des nuits fraîches de la savane. »*
+
+**Évolution 1 → BRÛLACACIA** (Feu/Plante) Niv. 16
+- Un arbre-acacia adolescent dont les branches s'enflamment
+
+**Évolution 2 → INFERNOBAOBAB** (Feu/Plante) Niv. 36
+- **Description :** *« Un colosse végétal en flammes éternelles. Son tronc incandescent abrite un cœur de lave. Les tribus anciennes le vénéraient comme gardien du feu sacré. »*
+- Talent : Sécheresse / **Racines Ardentes** (nouveau : les attaques Plante infligent aussi des brûlures)
+
+---
+
+### 🌿 CAMÉLÉOLIA (Plante)
+```
+Stade 1 : CAMÉLÉOLIA
+    🌿🌿
+   👁️    👁️
+  ~~~🌿body~~~
+     🌿 tail
+```
+- **Type :** Plante
+- **Inspiré de :** Caméléon + feuillage tropical
+- **Description :** *« Il se camoufle dans la végétation de la forêt équatoriale. Sa peau change de couleur selon son humeur et l'environnement. »*
+
+**Évolution 1 → FRONDÉLÉON** (Plante/Normal) Niv. 16
+- Caméléon plus grand recouvert de lianes
+
+**Évolution 2 → JUNGLÉMORPHE** (Plante/Spectre) Niv. 36
+- **Description :** *« Maître du camouflage absolu. Il devient invisible même aux capteurs Pokémon. On dit qu'il protège les esprits de la forêt. »*
+- Talent : Déguisement / **Mimétisme Sylvestre** (nouveau : copie le type du dernier Pokémon adverse)
+
+---
+
+### 💧 HIPPOTIDE (Eau)
+```
+Stade 1 : HIPPOTIDE
+    💧
+   (°  °)
+   | ~~ |
+   |____|
+    |  |
+```
+- **Type :** Eau
+- **Inspiré de :** Bébé hippopotame + vagues
+- **Description :** *« Ce petit hippopotame aquatique adore jouer dans les rivières. Il crache des jets d'eau en riant. »*
+
+**Évolution 1 → MARÉHIPPO** (Eau/Sol) Niv. 16
+- Hippopotame adolescent avec des motifs de vagues
+
+**Évolution 2 → TSUNAMPHIBE** (Eau/Sol) Niv. 36
+- **Description :** *« D'une puissance colossale, il peut provoquer des raz-de-marée en chargeant. Les anciens disent qu'il a creusé les Grands Lacs. »*
+- Talent : Torrent / **Crue Dévastatrice** (nouveau : les attaques Eau augmentent en puissance quand il pleut ×2)
+
+---
+
+## ⚔️ LES LÉGENDAIRES
+
+### 🌞 SOLEONIX – Le Lion Solaire
+- **Type :** Feu/Fée
+- **Inspiré de :** Lion + soleil + savane
+- **Description :** *« Incarnation du soleil africain. Sa crinière est un véritable astre en fusion. Il parcourt le ciel de jour, réchauffant la terre et donnant vie à la savane. »*
+- **Talent :** Aura Solaire – Tous les Pokémon alliés regagnent des PV sous le soleil
+- **Attaque signature :** **Rugissement d'Aurore** (Feu/Fée, 150 puissance, met le soleil intense)
+```
+              .  *  .  *  .
+           * .  🌞  . *
+          . * /|||\ * .
+           🦁 SOLEONIX 🦁
+          /  Crinière    \
+         / Solaire Dorée  \
+        (  Yeux d'Or Pur   )
+         \   Corps Lion   /
+          \  Majestueux  /
+           ====|  |====
+```
+
+### 🌙 LUNAFRIKA – La Panthère Lunaire
+- **Type :** Ténèbres/Fée
+- **Inspiré de :** Panthère noire + lune + nuit africaine
+- **Description :** *« Gardienne des nuits d'Afrique. Son pelage absorbe la lumière et reflète les étoiles. Elle veille sur tous les Pokémon nocturnes. »*
+- **Talent :** Aura Lunaire – Les attaques Ténèbres et Fée sont boostées la nuit
+- **Attaque signature :** **Éclipse Nocturne** (Ténèbres/Fée, 150 puissance, plonge le terrain dans la nuit)
+```
+            🌙
+          ✨  ✨  ✨
+         🐾 LUNAFRIKA 🐾
+        / Pelage d'Étoiles \
+       (  Yeux Améthyste    )
+        \ Silhouette Agile /
+         \  comme l'Ombre /
+          ═══🐾══🐾═══
+```
+
+### 🌍 GAÏATITAN – Le Gardien de la Terre (Trio Master)
+- **Type :** Sol/Dragon
+- **Inspiré de :** Éléphant ancien + terre + Pangée
+- **Description :** *« Pokémon primordial qui aurait façonné le continent. Il dort sous la terre depuis des millénaires. Son réveil ferait trembler le monde entier. »*
+- **Talent :** Terre Primordiale – Annule toutes les attaques Eau et active la sécheresse
+- **Attaque signature :** **Séisme Originel** (Sol/Dragon, 180 puissance, touche tous les adversaires)
+
+---
+
+## 🔴 LES POKÉBALLS RÉGIONALES
+
+| Pokéball | Apparence | Effet |
+|---|---|---|
+| **Savane Ball** 🟤 | Motif herbes de savane dorées | ×3 capture dans les zones de savane/herbes hautes |
+| **Djembé Ball** 🟠 | Forme de tambour, motifs tribaux | ×2 si le Pokémon a un type Son/Normal |
+| **Baobab Ball** 🟢 | Écorce de baobab, feuilles | ×3 sur les Pokémon Plante, soigne 1PV/tour |
+| **Oasis Ball** 🔵 | Bleu avec palmier doré | ×4 dans les zones désertiques |
+| **Masque Ball** 🎭 | Motif masque traditionnel | ×3 sur les Pokémon Spectre et Psy |
+| **Safari Ball Afik** 🦓 | Motif zébré noir et or | ×2 mais le Pokémon capturé gagne +1 en vitesse |
+
+---
+
+## 🏥 LES CENTRES POKÉMON
+
+**Design :** Bâtiments en forme de **huttes rondes modernisées** (inspirées des cases africaines), avec un **toit de chaume doré** et un **totem lumineux** au sommet qui pulse de lumière quand les soins sont en cours. L'intérieur est chaleureux avec des **tissus wax colorés**, des bancs en bois sculpté, et un **arbre central** qui pousse au milieu du bâtiment.
+
+```
+         🌟 (Totem lumineux)
+        /  🏠  \
+       / Chaume  \
+      /  doré     \
+     |  ╔══════╗  |
+     |  ║ 🌿🩺 ║  |  ← Arbre central + soins
+     |  ║Infirm║  |
+     |  ╚══════╝  |
+     | Tissus Wax  |
+     |_____________|
+```
+
+**Infirmière :** **Infirmière Amara** – Porte une coiffe colorée en wax et un boubou blanc. Son Pokémon assistant est **GUÉRILION** (Pokémon lion médecin, type Normal/Fée).
+
+---
+
+## 👫 LES DEUX PERSONNAGES DE DÉPART
+
+### 🧑 KOFI (Garçon)
+- **Apparence :** Peau noire, cheveux courts sculptés avec des motifs, porte un t-shirt aux couleurs de la terre (ocre/rouge), un short et des sandales. Il a un collier avec une dent de Pokémon en pendentif.
+- **Personnalité :** Courageux, aventurier, rêve de parcourir toute la région. Fils d'un ancien Ranger Pokémon.
+- **Phrase d'intro :** *« La savane m'appelle ! Aujourd'hui, je commence mon voyage ! »*
+
+### 👩 AMINA (Fille)
+- **Apparence :** Peau noire, cheveux tressés avec des perles colorées, porte une robe tunique aux motifs wax avec un sac en bandoulière. Elle a un bracelet doré au poignet.
+- **Personnalité :** Intelligente, passionnée par les légendes Pokémon, veut devenir Professeure.
+- **Phrase d'intro :** *« Les mystères de cette région n'attendent que nous ! En route ! »*
+
+**Rival(e) :** Celui/celle que tu ne choisis pas devient ton rival(e) amical(e).
+
+---
+
+## 🏛️ LES 8 ARÈNES
+
+### Arène 1 – CITÉ DJEMBÉ
+- **Champion :** **BAYO** 🥁
+- **Type :** Normal
+- **Spécialité :** Pokémon des plaines
+- **Équipe :** Rattatac régional (Normal/Son), Girafarig forme Afik
+- **Salle :** Arène musicale – il faut résoudre des puzzles rythmiques pour avancer
+- **Phrase :** *« Le rythme de la savane coule dans mes veines ! Montre-moi ta cadence ! »*
+- **Badge :** **Badge Rythme** 🥁
+
+### Arène 2 – BOURGADE TERMITIA
+- **Champion :** **NALA** 🐜
+- **Type :** Insecte
+- **Spécialité :** Pokémon insectes de la savane
+- **Équipe :** Pokémon termite géant (Insecte/Sol), Pokémon scarabée doré (Insecte/Acier)
+- **Salle :** Termitière géante – labyrinthe de tunnels
+- **Phrase :** *« Les insectes bâtissent des empires ! Peux-tu les renverser ? »*
+- **Badge :** **Badge Colonie** 🐜
+
+### Arène 3 – VILLE FLUVIANA
+- **Championne :** **MARIAME** 🌊
+- **Type :** Eau
+- **Spécialité :** Pokémon des rivières et lacs
+- **Équipe :** Pokémon crocodile (Eau/Ténèbres), Hippotide évolué sauvage, Pokémon poisson-tigre (Eau/Acier)
+- **Salle :** Arène flottante sur un lac – combats sur des radeaux
+- **Phrase :** *« Les rivières sont les veines de notre terre. Sens leur puissance ! »*
+- **Badge :** **Badge Courant** 🌊
+
+### Arène 4 – FORÊT DE BAOBABIA
+- **Champion :** **KWAME** 🌳
+- **Type :** Plante
+- **Spécialité :** Pokémon de la forêt équatoriale
+- **Équipe :** Pokémon gorille-liane (Plante/Combat), Pokémon baobab (Plante/Roche), Pokémon orchidée toxique (Plante/Poison)
+- **Salle :** Arène dans les canopées – il faut grimper d'arbre en arbre
+- **Phrase :** *« La forêt est ma famille. Ses racines sont plus fortes que tout ! »*
+- **Badge :** **Badge Canopée** 🌳
+
+### Arène 5 – PLATEAU MASAKARA
+- **Champion :** **ZUBERI** 🔥
+- **Type :** Feu
+- **Spécialité :** Pokémon volcaniques
+- **Équipe :** Pokémon hyène de lave (Feu/Ténèbres), Pokémon flamant-rose de feu (Feu/Vol), Pokémon rhinocéros volcanique (Feu/Roche)
+- **Salle :** Cratère volcanique – plateformes au-dessus de la lave
+- **Phrase :** *« Le feu de la terre brûle en moi ! Ose m'affronter ! »*
+- **Badge :** **Badge Cratère** 🌋
+
+### Arène 6 – VILLAGE ESPRITVA
+- **Championne :** **SANAA** 👻
+- **Type :** Spectre
+- **Spécialité :** Pokémon esprits ancestraux
+- **Équipe :** Pokémon masque-fantôme (Spectre/Fée), Pokémon ombre-guépard (Spectre/Ténèbres), Pokémon ancêtre (Spectre/Normal)
+- **Salle :** Village de nuit – illusions et masques qui bougent
+- **Phrase :** *« Les esprits des ancêtres me guident. Entends-tu leur voix ? »*
+- **Badge :** **Badge Ancêtre** 👻
+
+### Arène 7 – OASIS MIRAJIN
+- **Champion :** **TARIQ** 🏜️
+- **Type :** Sol
+- **Spécialité :** Pokémon du désert
+- **Équipe :** Pokémon scorpion géant (Sol/Poison), Pokémon fennec des sables (Sol/Psy), Pokémon serpent-dune (Sol/Dragon), Pokémon scarabée-sable (Sol/Insecte)
+- **Salle :** Arène dans un temple de sable – tempêtes de sable et illusions
+- **Phrase :** *« Le désert cache ses secrets sous le sable. Creuse pour les trouver ! »*
+- **Badge :** **Badge Mirage** 🏜️
+
+### Arène 8 – CAP ESPÉRANCE
+- **Champion :** **MANDÉLA** ⚔️
+- **Type :** Combat
+- **Spécialité :** Pokémon guerriers
+- **Équipe :** Pokémon guerrier-zoulou (Combat/Acier), Pokémon buffle de guerre (Combat/Normal), Pokémon aigle-martial (Combat/Vol), Pokémon lion-combattant (Combat/Feu)
+- **Salle :** Colisée antique au bord de la mer – épreuves de courage avant le combat
+- **Phrase :** *« La vraie force vient du cœur. Prouve que le tien est indomptable ! »*
+- **Badge :** **Badge Courage** ⚔️
+
+---
+
+## 📛 TABLEAU DES BADGES
+
+```
+╔════════════════════════════════════════╗
+║          BADGES D'AFIKALA              ║
+║                                        ║
+║  🥁 Rythme    🐜 Colonie              ║
+║  🌊 Courant   🌳 Canopée              ║
+║  🌋 Cratère   👻 Ancêtre              ║
+║  🏜️ Mirage    ⚔️ Courage              ║
+║                                        ║
+╚════════════════════════════════════════╝
+```
+
+---
+
+## 🔬 LE PROFESSEUR
+
+### PROFESSEUR BAOBARA
+- **Apparence :** Femme d'une cinquantaine d'années, cheveux blancs naturels en afro majestueux, lunettes rondes dorées, porte une blouse de labo par-dessus un boubou vert émeraude.
+- **Spécialité :** L'**écosystème et les relations symbiotiques** entre Pokémon
+- **Labo :** Dans un immense baobab creux aménagé en laboratoire
+- **Pokémon partenaire :** Un vieux **Junglémorphe** (évo finale de Caméléolia)
+- **Phrase célèbre :** *« Chaque Pokémon est une branche du grand arbre de la vie. Comprends les liens, et tu comprendras le monde. »*
+
+---
+
+## 💀 LA TEAM ENNEMIE
+
+### ⚫ TEAM POUSSIÈRE (Team Dust)
+
+**Objectif :** Drainer l'énergie vitale de la terre pour créer un **désert mondial**, croyant que seuls les plus forts survivront dans un monde aride. Ils veulent réveiller un Pokémon ancien qui assèchera tous les continents.
+
+**Chef :** **SEKHMET** 🦂
+- Femme impitoyable portant un masque de métal doré en forme de lionne
+- Ex-archéologue qui a été « corrompue » par un artefact ancien
+- Pokémon signature : **Pokémon scorpion-roi** (Poison/Ténèbres)
+- **Phrase :** *« La vie est faible. Le désert est la vérité. Seule la poussière est éternelle. »*
+
+**Admins :**
+- **ARIDUS** (homme, type Sol/Roche) – Brutal et direct
+- **SIROCCA** (femme, type Vol/Feu) – Manipulatrice, contrôle les tempêtes de sable
+
+**Sbires :** Portent des tenues beiges/sable avec un masque de poussière et un symbole de crâne de buffle.
+
+**Plan :** Capturer **SOLEONIX** pour amplifier le soleil à l'extrême et transformer toute la région en désert.
+
+---
+---
+
+# 🌎 RÉGION AMERITOPIA (AMÉRIQUE)
+
+## 🗺️ CARTE DE LA RÉGION
+
+```
+                              OCÉAN ARCTIQUE
+                    ________ A8 GLACIERS DU NORD ______
+              _____/                                      \___
+       ALASKA /       A6 FORÊT D'ÉRABLE                       \
+             /             (CANADA)        A5 MÉGAPOLE LIBERTA \
+ OCÉAN      /   A7 MONTAGNES ROCHEUSES       (GRANDS LACS)      \ OCÉAN
+ PACIFIQUE |             /\                         ___________ / ATLANTIQUE
+           |            /  \      A3 CANYON ROUGE   /
+           |           /    \                       /
+            \          \     \   A2 CITÉ AZTÉKIA  /
+             \          \     \       _________/
+              \          \  A1 VILLAGE MAÏZENA
+               \          \____ (MEXIQUE)
+                \              \__
+                 \               _\_  AMÉRIQUE CENTRALE
+                  \_____________/   \____
+                         MER DES CARAÏBES  \__
+                                             \
+                                              \  A4 JUNGLE AMAZONIA
+                                               \       (BASSIN AMAZONIEN)
+                                                \
+                                                 \
+                                                  \
+                                                   \__
+                                                      \_
+                                                  CAP SUD
+                                           OCÉAN PACIFIQUE / ATLANTIQUE
+```
+
+**Lieux notables :**
+- **Village Maïzena** (ville de départ) – Petit village agricole aux couleurs vives
+- **Cité Aztékia** – Ruines et pyramides anciennes
+- **Canyon Rouge** – Gorges immenses aux roches rouges
+- **Mégapole Liberta** – Immense ville moderne avec gratte-ciels
+- **Forêt d'Érable** – Forêt nordique aux feuilles rouges et oranges
+- **Jungle Amazonia** – Jungle dense et mystérieuse
+- **Montagnes Rocheuses** – Sommets enneigés
+- **Glaciers du Grand Nord** – Zone polaire, siège de la Ligue
+
+---
+
+## 🔥🌿💧 LES 3 STARTERS
+
+### 🔥 COYOTflamme (Feu)
+- **Type :** Feu
+- **Inspiré de :** Coyote + flammes du désert
+- **Description :** *« Ce petit coyote espiègle crache des étincelles quand il aboie. Il court à travers les plaines arides à la recherche d'aventure. »*
+
+**→ PYROCOYOTE** (Feu/Ténèbres) Niv. 16
+**→ INFERNOYOTL** (Feu/Ténèbres) Niv. 36
+- *« Prédateur de la nuit. Ses hurlements enflamment l'air et ses yeux brillent comme des braises. Les légendes disent qu'il guide les âmes perdues dans le désert. »*
+- Talent : Brasier / **Chasse Nocturne** (ses attaques Ténèbres sont ×1.5 la nuit)
+
+---
+
+### 🌿 RACOVERT (Plante)
+- **Type :** Plante
+- **Inspiré de :** Raton laveur + feuillage d'érable
+- **Description :** *« Ce raton laveur porte un masque de feuilles d'érable. Il cache des graines dans ses joues comme un trésor. »*
+
+**→ MAPPLATON** (Plante/Normal) Niv. 16
+**→ SÉQUOIATON** (Plante/Roche) Niv. 36
+- *« Il a la taille d'un séquoia et la ruse d'un raton. Son dos est recouvert d'écorce impénétrable et des forêts miniatures poussent sur ses épaules. »*
+- Talent : Engrais / **Forteresse Boisée** (réduit les dégâts physiques de 25%)
+
+---
+
+### 💧 CASTOREAU (Eau)
+- **Type :** Eau
+- **Inspiré de :** Castor + rivières américaines
+- **Description :** *« Ce petit castor adore construire des mini-barrages. Sa queue plate crée des vagues surprenantes. »*
+
+**→ BARRAGUEAU** (Eau/Acier) Niv. 16
+**→ TITANCASTOR** (Eau/Acier) Niv. 36
+- *« Architecte aquatique légendaire. Ses barrages sont indestructibles. Sa queue d'acier peut fendre la roche en deux. »*
+- Talent : Torrent / **Digue Blindée** (invoque un Mur de Fer automatique quand ses PV descendent sous 50%)
+
+---
+
+## ⚔️ LES LÉGENDAIRES
+
+### 🦅 THUNDEREAGAL – L'Aigle Tonnerre
+- **Type :** Électrik/Vol
+- **Inspiré de :** Aigle + Thunderbird des légendes amérindiennes
+- **Description :** *« Aigle légendaire dont le battement d'ailes crée des orages. Il incarne la liberté et la puissance du ciel américain. »*
+- **Attaque signature :** **Tempête Souveraine** (Électrik/Vol, 160 puissance, crée un orage pendant 5 tours)
+
+### 🐍 QUETZACOATL – Le Serpent à Plumes
+- **Type :** Dragon/Fée
+- **Inspiré de :** Quetzalcoatl + mythologie aztèque
+- **Description :** *« Serpent divin aux plumes arc-en-ciel. Il a donné la civilisation aux humains et aux Pokémon dans les temps anciens. »*
+- **Attaque signature :** **Souffle Ancestral** (Dragon/Fée, 160 puissance, annule tous les changements de stats)
+
+### 🏔️ WENDIMOTH – Le Colosse du Grand Nord (Trio Master)
+- **Type :** Glace/Spectre
+- **Inspiré de :** Wendigo + Mammouth
+- **Description :** *« Créature titanesque emprisonnée dans les glaciers éternels. Son hurlement gèle le temps lui-même. »*
+- **Attaque signature :** **Ère Glaciaire** (Glace/Spectre, 200 puissance, gèle tout le terrain)
+
+---
+
+## 🔴 LES POKÉBALLS RÉGIONALES
+
+| Pokéball | Apparence | Effet |
+|---|---|---|
+| **Canyon Ball** 🟤 | Rouge roche avec strates | ×3 sur Pokémon Roche et Sol |
+| **Liberty Ball** 🗽 | Vert cuivre avec couronne | ×2, le Pokémon capturé gagne +1 Amitié |
+| **Totem Ball** 🪶 | Bois sculpté avec plumes | ×4 sur les Pokémon rares/légendaires (taux faible) |
+| **Jungle Ball** 🌴 | Vert tropical avec lianes | ×3 dans les zones de jungle |
+| **Glacier Ball** ❄️ | Bleu glacé transparent | ×3 sur Pokémon Glace, préserve les stats |
+| **Rodéo Ball** 🤠 | Cuir marron avec lasso | ×3 si le Pokémon est plus rapide que le lanceur |
+
+---
+
+## 🏥 LES CENTRES POKÉMON
+
+**Design :** Bâtiments de style **ranch moderne** mélangé avec des éléments des **civilisations précolombiennes**. Toits en bois avec des motifs en escalier inspirés des pyramides aztèques. L'intérieur ressemble à un diner américain chaleureux avec des banquettes, mais les murs sont ornés de **fresques Pokémon** de style aztèque/maya.
+
+```
+      ⛑️ (Croix de soin néon)
+    ___/  🏛️  \___
+   | Pyramide-toit |
+   |  ╔════════╗   |
+   |  ║ DINER  ║   |
+   |  ║  🩺☕  ║   |
+   |  ╚════════╝   |
+   |___ Ranch _____|
+```
+
+**Infirmière :** **Infirmière Sierra** – Porte un chapeau de cowgirl rose et une blouse blanche avec des motifs amérindiens. Son Pokémon assistant est **BISONPANSE** (Pokémon bison guérisseur, type Normal/Fée).
+
+---
+
+## 👫 LES DEUX PERSONNAGES DE DÉPART
+
+### 🧑 DIEGO (Garçon)
+- **Apparence :** Peau métissée, cheveux noirs en queue de cheval, veste en jean avec des patchs, jean usé et bottes. Porte un sac à dos de randonnée.
+- **Personnalité :** Débrouillard, passionné d'histoire et de ruines anciennes. Fils d'un fermier.
+- **Phrase d'intro :** *« Les routes sont faites pour être parcourues ! Vamos ! »*
+
+### 👩 MAPLE (Fille)
+- **Apparence :** Peau claire, cheveux auburn coiffés en tresse, bonnet en laine, hoodie rouge, sneakers. Porte un carnet de croquis.
+- **Personnalité :** Artiste, dessine chaque Pokémon qu'elle rencontre, rêve de compléter un Pokédex illustré.
+- **Phrase d'intro :** *« Chaque Pokémon est une œuvre d'art qui attend d'être découverte ! »*
+
+---
+
+## 🏛️ LES 8 ARÈNES
+
+### Arène 1 – VILLAGE MAÏZENA
+- **Champion :** **PEPE** 🌾
+- **Type :** Plante
+- **Équipe :** Pokémon maïs (Plante), Pokémon tournesol (Plante/Feu)
+- **Badge :** **Badge Récolte** 🌾
+
+### Arène 2 – CITÉ AZTÉKIA
+- **Champion :** **IXCHEL** 🏛️
+- **Type :** Psy
+- **Équipe :** Pokémon jaguar-mystique (Psy/Ténèbres), Pokémon totem-psy (Psy/Roche)
+- **Salle :** Pyramide avec énigmes symboliques
+- **Badge :** **Badge Prophétie** 🔮
+
+### Arène 3 – CANYON ROUGE
+- **Champion :** **CLAY** 🪨
+- **Type :** Roche
+- **Équipe :** Pokémon crotale-pierre (Roche/Poison), Pokémon mesa-golem (Roche/Sol), Pokémon cactus-roc (Roche/Plante)
+- **Badge :** **Badge Strate** 🪨
+
+### Arène 4 – JUNGLE AMAZONIA
+- **Championne :** **FLORA** 🌺
+- **Type :** Poison
+- **Équipe :** Pokémon dendrobate (Poison), Pokémon anaconda (Poison/Eau), Pokémon orchidée-toxique (Poison/Plante)
+- **Badge :** **Badge Venin** ☠️
+
+### Arène 5 – MÉGAPOLE LIBERTA
+- **Champion :** **STONE** ⚡
+- **Type :** Électrik
+- **Équipe :** Pokémon anguille-néon (Électrik/Eau), Pokémon pigeon-circuit (Électrik/Vol), Pokémon gratte-ciel vivant (Électrik/Acier)
+- **Badge :** **Badge Néon** ⚡
+
+### Arène 6 – FORÊT D'ÉRABLE
+- **Championne :** **AUTUMN** 🍂
+- **Type :** Fée
+- **Équipe :** Pokémon luciole-fée (Fée/Insecte), Pokémon cerf-enchanté (Fée/Plante), Pokémon ours-lunaire (Fée/Normal)
+- **Badge :** **Badge Enchantement** 🍂
+
+### Arène 7 – MONTAGNES ROCHEUSES
+- **Champion :** **GRIZZWALD** 🐻
+- **Type :** Acier
+- **Équipe :** Pokémon aigle-blindé (Acier/Vol), Pokémon grizzly-fer (Acier/Normal), Pokémon bison-cuirassé (Acier/Sol), Pokémon loup-chrome (Acier/Ténèbres)
+- **Badge :** **Badge Forge** ⚒️
+
+### Arène 8 – GLACIERS DU NORD
+- **Championne :** **AURORA** ❄️
+- **Type :** Glace
+- **Équipe :** Pokémon ours-polaire (Glace), Pokémon narval (Glace/Eau), Pokémon caribou-blizzard (Glace/Normal), Pokémon aurore-boréale (Glace/Fée), Pokémon morse-titan (Glace/Roche)
+- **Badge :** **Badge Polaire** ❄️
+
+---
+
+## 📛 TABLEAU DES BADGES
+
+```
+╔════════════════════════════════════════╗
+║         BADGES D'AMERITOPIA            ║
+║                                        ║
+║  🌾 Récolte    🔮 Prophétie           ║
+║  🪨 Strate     ☠️ Venin               ║
+║  ⚡ Néon       🍂 Enchantement        ║
+║  ⚒️ Forge      ❄️ Polaire             ║
+║                                        ║
+╚════════════════════════════════════════╝
+```
+
+---
+
+## 🔬 LE PROFESSEUR
+
+### PROFESSEUR SEQUOIA
+- **Apparence :** Homme barbu d'une soixantaine d'années, cheveux gris en catogan, lunettes carrées, chemise à carreaux sous sa blouse de labo, bottes de randonnée.
+- **Spécialité :** **L'adaptation et la migration** des Pokémon à travers les différents biomes
+- **Labo :** Dans un grand ranch-laboratoire avec un corral pour les Pokémon
+- **Pokémon partenaire :** Un vieux **Séquoiaton**
+- **Phrase célèbre :** *« De la jungle brûlante aux glaciers éternels, les Pokémon s'adaptent et évoluent. C'est le miracle de la diversité ! »*
+
+---
+
+## 💀 LA TEAM ENNEMIE
+
+### 🏴 TEAM CONQUÊTE (Team Conquest)
+
+**Objectif :** « Civiliser » la nature sauvage en capturant tous les Pokémon puissants et en urbanisant la région entière. Ils veulent construire une méga-cité mondiale et asservir les Pokémon comme source d'énergie.
+
+**Chef :** **CORTEZ** 👑
+- Homme d'affaires en costume doré avec une cravate noire. Sourire froid et calculateur.
+- Ex-PDG d'une entreprise d'énergie Pokémon
+- Pokémon signature : **Pokémon conquistador** (Acier/Ténèbres)
+- **Phrase :** *« Le progrès n'attend pas. La nature est un obstacle à dépasser. Le futur m'appartient. »*
+
+**Admins :**
+- **GOLDEN** (homme, type Acier) – Obsédé par la richesse
+- **VICTORIA** (femme, type Ténèbres/Vol) – Stratège militaire impitoyable
+
+**Sbires :** Portent des uniformes gris métalliques avec un casque de conquistador stylisé et un « C » doré sur la poitrine.
+
+**Plan :** Capturer **THUNDEREAGAL** pour contrôler les orages et alimenter leur méga-cité en énergie illimitée.
+
+---
+---
+
+# 🌏 RÉGION ASHIKAWA (ASIE)
+
+## 🗺️ CARTE DE LA RÉGION
+
+```
+                                  OCÉAN ARCTIQUE
+              ____________ STEPPE DU VENT ÉTERNEL __________
+         ____/                    A8                          \________
+        /        ASIE CENTRALE                                      ___ \__
+       /     A7 PAGODE DES SEPT CIEUX       CHINE                  /       \
+      /       🏔️ HIMALAYA (LIGUE)       A6 FORÊT DE BAMBOU       / JAPON   |
+     |                                      PANDAIA        A5 NÉOTOKYA     |
+     |          INDE                         _______       A4 VOLCAN      |
+     |          /\                          /       \      SACRÉ KASAI   |
+      \        /  \____                    / A3 PALAIS \       🏝️         |
+       \______/       \___ A2 MER ________/ IMPÉRIAL   \_________________/
+              \          INTÉRIEURE          RYŪGŪ
+               \                 PÉNINSULES D'ASIE DU SUD-EST
+                \___________      _________________________________
+                            \____/
+                      A1 ÎLE AUX ÉPICES
+                       (ARCHIPEL TROPICAL)
+                     OCÉAN INDIEN       OCÉAN PACIFIQUE
+```
+
+**Lieux notables :**
+- **Village Rizikawa** (ville de départ) – Village paisible au milieu des rizières
+- **Île aux Épices** – Île tropicale parfumée
+- **Mer Intérieure de Koraline** – Mer de coraux lumineux
+- **Palais Impérial Ryūgū** – Ancienne capitale majestueuse
+- **Volcan Sacré Kasai** – Volcan actif vénéré
+- **Mégapole Néotokya** – Ville ultra-futuriste
+- **Forêt de Bambou Pandaia** – Forêt de bambous géants mystiques
+- **Pagode des Sept Cieux** – Temple en altitude
+- **Steppe du Vent Éternel** – Plaines balayées par le vent
+- **Mont Himalaya** – Sommet du monde, siège de la Ligue
+
+---
+
+## 🔥🌿💧 LES 3 STARTERS
+
+### 🔥 TANUKIFLAM (Feu)
+- **Type :** Feu
+- **Inspiré de :** Tanuki (chien viverrin japonais) + feu follet
+- **Description :** *« Ce petit Tanuki espiègle porte une feuille enflammée sur la tête. Il adore faire des farces en crachant de petits feux follets. »*
+
+**→ FLAMÉTANUKI** (Feu/Spectre) Niv. 16
+**→ YOKAIBLAZE** (Feu/Spectre) Niv. 36
+- *« Maître des illusions de feu. Il peut créer des mirages enflammés pour tromper ses adversaires. On dit qu'il est l'incarnation des Yōkai du feu. »*
+- Talent : Brasier / **Illusion Ardente** (crée un clone de feu au début du combat)
+
+---
+
+### 🌿 PANDABOO (Plante)
+- **Type :** Plante
+- **Inspiré de :** Panda + bambou
+- **Description :** *« Ce bébé panda mâche sans cesse des pousses de bambou magiques qui le rendent plus fort. Il est doux mais étonnamment résistant. »*
+
+**→ BAMBOUPANDA** (Plante/Combat) Niv. 16
+**→ SHOGUNBAMBOO** (Plante/Combat) Niv. 36
+- *« Guerrier panda maniant un bâton de bambou indestructible. Il maîtrise les arts martiaux et protège les forêts sacrées. »*
+- Talent : Engrais / **Zen du Bambou** (ne peut pas être touché par la confusion ou l'attraction)
+
+---
+
+### 💧 KOÏRYU (Eau)
+- **Type :** Eau
+- **Inspiré de :** Carpe koï + mini-dragon
+- **Description :** *« Cette petite carpe koï brillante rêve de remonter la cascade légendaire. Ses écailles scintillent comme des joyaux. »*
+
+**→ RYŪKOÏ** (Eau/Dragon) Niv. 16
+**→ EMPEREUR-RYŪ** (Eau/Dragon) Niv. 36
+- *« Dragon aquatique impérial. Selon la légende, toute koï qui remonte la cascade divine se transforme en ce dragon majestueux. Sa barbe d'eau est un signe de sagesse. »*
+- Talent : Torrent / **Cascade Divine** (les attaques Eau ont 20% de chance d'augmenter toutes les stats)
+
+---
+
+## ⚔️ LES LÉGENDAIRES
+
+### 🐉 SHINRYŪJIN – Le Dragon Céleste
+- **Type :** Dragon/Lumière (nouveau type)
+- **Inspiré de :** Dragon chinois/japonais + ciel
+- **Description :** *« Dragon divin qui serpente dans les nuages. Il contrôle les saisons et le cycle de la vie. Son corps mesure des kilomètres de long. »*
+- **Attaque signature :** **Souffle Céleste** (Dragon/Lumière, 170 puissance, change la météo aléatoirement)
+
+### 🐯 BYAKKOMARA – Le Tigre Sacré
+- **Type :** Électrik/Combat
+- **Inspiré de :** Byakko (tigre blanc) + arts martiaux
+- **Description :** *« Tigre blanc légendaire dont les griffes génèrent de la foudre. Gardien de l'Ouest, il représente la justice et la force. »*
+- **Attaque signature :** **Griffe Tonnerre Divine** (Électrik/Combat, 170 puissance, priorité +1)
+
+### 🐢 GENBŪSHIN – La Tortue Éternelle (Trio Master)
+- **Type :** Eau/Roche
+- **Inspiré de :** Genbu (tortue-serpent) + montagne
+- **Description :** *« Tortue cosmique dont la carapace porte une montagne entière. Elle existe depuis la création du monde. Le temps n'a aucune prise sur elle. »*
+- **Attaque signature :** **Bastion Éternel** (Eau/Roche, 200 puissance, bouclier indestructible pendant 1 tour)
+
+---
+
+## 🔴 LES POKÉBALLS RÉGIONALES
+
+| Pokéball | Apparence | Effet |
+|---|---|---|
+| **Zen Ball** ☯️ | Noir et blanc, symbole Yin-Yang | ×2, calme le Pokémon capturé (amitié +3) |
+| **Origami Ball** 🎋 | Forme de grue en papier plié | ×3 sur Pokémon Vol et Fée |
+| **Samouraï Ball** ⚔️ | Métal noir avec lame dorée | ×3 sur Pokémon Combat et Acier |
+| **Lotus Ball** 🪷 | Rose avec pétales de lotus | ×3 sur Pokémon Eau et Plante, soigne statut |
+| **Encens Ball** 🏯 | Fumée violette, motifs de temple | ×4 sur Pokémon Spectre et Psy |
+| **Dragon Ball** 🐉 | Rouge et or avec écailles | ×4 sur Pokémon Dragon (mais taux de base faible) |
+
+---
+
+## 🏥 LES CENTRES POKÉMON
+
+**Design :** **Temples-hôpitaux** de style asiatique mélangé – toits en pagode avec des tuiles rouges et dorées, lanternes de papier flottantes, jardin zen avec un petit bassin de koï à l'entrée. L'intérieur est minimaliste et apaisant avec des tatamis, des paravents peints et une fontaine à bambou qui fait « toc-toc ».
+
+```
+       🏮 (Lanterne)     🏮
+      ___/  🏯  \___
+     /   Pagode     \
+    / Toits Rouges   \
+   |   ╔════════╗    |
+   |   ║ Jardin ║    |
+   |   ║ Zen 🩺 ║    |
+   |   ╚════════╝    |
+   |__ 🐟 Bassin __|
+```
+
+**Infirmière :** **Infirmière Sakura** – Porte un kimono simplifié blanc et rose avec une ceinture obi marquée du symbole de soin. Ses cheveux sont en chignon avec des baguettes. Son Pokémon assistant est **TSURUKEA** (Pokémon grue guérisseuse, type Vol/Fée).
+
+---
+
+## 👫 LES DEUX PERSONNAGES DE DÉPART
+
+### 🧑 REN (Garçon)
+- **Apparence :** Cheveux noirs en désordre avec une mèche blanche, veste de style kimono moderne (haori) bleue sur un t-shirt blanc, pantalon cargo, geta modernes. Porte un katana en bois au dos (pour l'entraînement).
+- **Personnalité :** Impulsif, passionné d'arts martiaux, veut devenir le plus fort dresseur de la région. Fils d'un maître d'arène à la retraite.
+- **Phrase d'intro :** *« Mon chemin de dresseur commence ici ! Je serai le champion ultime ! »*
+
+### 👩 HANA (Fille)
+- **Apparence :** Cheveux noirs lisses avec des rubans rouges, yukata modernisé avec des motifs de fleurs de cerisier, bottes, sac en forme de Daruma. Porte des lunettes rondes.
+- **Personnalité :** Calme, studieuse, passionnée de mythologie et d'histoire des Pokémon légendaires. Petite-fille d'un gardien de temple.
+- **Phrase d'intro :** *« Les légendes de cette région sont la clé de tout. Découvrons-les ensemble ! »*
+
+---
+
+## 🏛️ LES 8 ARÈNES
+
+### Arène 1 – ÎLE AUX ÉPICES
+- **Champion :** **RAJAN** 🌶️
+- **Type :** Feu
+- **Équipe :** Pokémon dragon-épice (Feu), Pokémon singe-braise (Feu/Combat)
+- **Salle :** Marché aux épices transformé en arène – fumées et chaleur
+- **Badge :** **Badge Épice** 🌶️
+
+### Arène 2 – MER INTÉRIEURE
+- **Championne :** **CORALIA** 🐚
+- **Type :** Eau
+- **Équipe :** Pokémon pieuvre-jade (Eau/Roche), Pokémon dauphin-perle (Eau/Fée)
+- **Salle :** Arène sous-marine en verre
+- **Badge :** **Badge Perle** 🐚
+
+### Arène 3 – PALAIS IMPÉRIAL RYŪGŪ
+- **Champion :** **SHOGUN TETSUO** 🗡️
+- **Type :** Acier
+- **Équipe :** Pokémon samouraï (Acier/Combat), Pokémon armure vivante (Acier/Spectre), Pokémon katana-esprit (Acier/Psy)
+- **Salle :** Dojo dans le palais – épreuves de discipline avant le combat
+- **Badge :** **Badge Lame** 🗡️
+
+### Arène 4 – VOLCAN SACRÉ KASAI
+- **Championne :** **HINATA** 🌋
+- **Type :** Roche
+- **Équipe :** Pokémon golem-volcanique (Roche/Feu), Pokémon obsidienne (Roche/Ténèbres), Pokémon cristal-magma (Roche/Dragon)
+- **Badge :** **Badge Magma** 🌋
+
+### Arène 5 – MÉGAPOLE NÉOTOKYA
+- **Champion :** **CYBER** 🤖
+- **Type :** Électrik
+- **Équipe :** Pokémon robot-chat (Électrik/Acier), Pokémon hologramme (Électrik/Spectre), Pokémon néon-serpent (Électrik/Poison), Pokémon mecha-dragon (Électrik/Dragon)
+- **Salle :** Arène holographique dans un gratte-ciel – réalité virtuelle
+- **Badge :** **Badge Circuit** 🤖
+
+### Arène 6 – FORÊT DE BAMBOU PANDAIA
+- **Championne :** **MEI LIN** 🎋
+- **Type :** Plante
+- **Équipe :** Pokémon bambou-guerrier (Plante/Combat), Pokémon cerisier-esprit (Plante/Fée), Pokémon lotus-géant (Plante/Eau), Pokémon ginkgo-ancien (Plante/Psy)
+- **Salle :** Forêt de bambous avec parcours d'agilité
+- **Badge :** **Badge Bambou** 🎋
+
+### Arène 7 – PAGODE DES SEPT CIEUX
+- **Champion :** **MOINE BODHI** 🧘
+- **Type :** Psy
+- **Équipe :** Pokémon moine-lévitant (Psy/Combat), Pokémon mandala (Psy/Fée), Pokémon Bouddha-doré (Psy/Acier), Pokémon œil-cosmos (Psy/Ténèbres)
+- **Salle :** Pagode à 7 étages – un puzzle de méditation par étage
+- **Badge :** **Badge Nirvana** 🧘
+
+### Arène 8 – STEPPE DU VENT ÉTERNEL
+- **Champion :** **KHAN** 🏇
+- **Type :** Dragon
+- **Équipe :** Pokémon cheval-dragon (Dragon/Sol), Pokémon faucon-dragon (Dragon/Vol), Pokémon loup-dragon (Dragon/Glace), Pokémon yak-dragon (Dragon/Normal), Pokémon Khan-dragon (Dragon/Combat)
+- **Salle :** Steppe ouverte sous un ciel immense – combat épique à dos de Pokémon
+- **Badge :** **Badge Dynaste** 🐉
+
+---
+
+## 📛 TABLEAU DES BADGES
+
+```
+╔════════════════════════════════════════╗
+║          BADGES D'ASHIKAWA             ║
+║                                        ║
+║  🌶️ Épice     🐚 Perle               ║
+║  🗡️ Lame      🌋 Magma               ║
+║  🤖 Circuit   🎋 Bambou              ║
+║  🧘 Nirvana   🐉 Dynaste             ║
+║                                        ║
+╚════════════════════════════════════════╝
+```
+
+---
+
+## 🔬 LE PROFESSEUR
+
+### PROFESSEUR GINKGO
+- **Apparence :** Vieil homme mince aux longs cheveux blancs noués en queue, barbiche fine, lunettes demi-lunes, porte un haori (veste japonaise) par-dessus sa blouse de labo. Toujours une tasse de thé à la main.
+- **Spécialité :** **L'évolution spirituelle** des Pokémon – comment les liens émotionnels et la sagesse influencent l'évolution
+- **Labo :** Dans un ancien temple rénové avec de la technologie moderne – mélange de tradition et de modernité
+- **Pokémon partenaire :** Un vieux **Empereur-Ryū**
+- **Phrase célèbre :** *« L'évolution n'est pas qu'une question de niveau. C'est le cœur qui guide la transformation. Un Pokémon aimé est un Pokémon qui transcende. »*
+
+---
+
+## 💀 LA TEAM ENNEMIE
+
+### 🔴 TEAM SHOGUNATE (Team Shōgun)
+
+**Objectif :** Rétablir l'« Ordre Ancien » – un régime totalitaire où les humains puissants contrôlent les Pokémon par la force et la domination. Ils veulent briser le lien affectif dresseur-Pokémon et le remplacer par la soumission pure.
+
+**Chef :** **SHŌGUN RAIDEN** ⚡
+- Homme imposant en armure de samouraï moderne noire et rouge. Masque de démon (Oni) qu'il ne retire jamais en public.
+- Ex-champion de la Ligue qui a perdu à cause de son manque de lien avec ses Pokémon, ce qui l'a rendu amer
+- Pokémon signature : **Pokémon Oni-samouraï** (Ténèbres/Acier)
+- **Phrase :** *« L'amitié rend faible. Seule la domination absolue mène à la vraie puissance. L'Ordre sera rétabli. »*
+
+**Admins :**
+- **KUNOICHI** (femme, type Poison/Ténèbres) – Ninja-espionne silencieuse et mortelle
+- **DAIMYO** (homme, type Dragon/Acier) – Seigneur de guerre arrogant et cruel
+
+**Sbires :** Portent des armures légères de samouraï noires avec un symbole de chaîne brisée et un masque d'Oni rouge.
+
+**Plan :** Capturer **SHINRYŪJIN** le Dragon Céleste pour contrôler les saisons et plonger le monde dans un hiver éternel, forçant tous les dresseurs à se soumettre pour survivre.
+
+---
+---
+
+# 🌍 RÉGION EUROTERRA (EUROPE)
+
+## 🗺️ CARTE DE LA RÉGION
+
+```
+                                  OCÉAN ARCTIQUE
+                                      ______
+                         NORVÈGE    / A8   \   SUÈDE       FINLANDE
+                         _________ / FJORDS \______________
+             ÎLES        /         \________/              \
+         BRITANNIQUES   /        MER DU NORD   MER BALTIQUE  \
+            ___        /                                      \
+           /   \______/   A7 FORÊT NOIRE     A5 CITÉ           \____
+          /              MYSTICA             INDUSTRIELLE           \
+ OCÉAN   /       A6 CATHÉDRALE LUMINIS       FORGERON                 \
+ ATLANTIQUE       \             🏰 CHÂTEAU ROYAL EXCALIBUR             /
+          A2 PORT  \                 (LIGUE POKÉMON)                  /
+          MARÍTIMO  \                                                /
+              ______\____ A1 VILLAGE PROVENCIA _____ A3 VILLA       /
+             /             (SUD DE LA FRANCE)        TOSCANA        /
+            /  PÉNINSULE                                     ______/
+           /  IBÉRIQUE          MER MÉDITERRANÉE       A4 COLISÉE
+          /                                              ÉTERNEL
+         /                                                   /
+        /                                      PÉNINSULE ITALIENNE
+       /                                                      \
+      /                                             BALKANS    \__
+     /____________________________________________________________\
+```
+
+**Lieux notables :**
+- **Village Provencia** (ville de départ) – Charmant village méditerranéen aux toits rouges
+- **Port Marítimo** – Grande ville portuaire animée
+- **Villa Toscana** – Campagne vallonnée aux vignobles
+- **Colisée Éternel** – Ruines d'un immense colisée antique
+- **Cité Industrielle Forgeron** – Ville de l'ère industrielle avec usines et horloges
+- **Cathédrale Luminis** – Cathédrale gothique immense avec vitraux magiques
+- **Forêt Noire Mystica** – Forêt dense et brumeuse pleine de mythes
+- **Fjords du Grand Nord** – Côtes gelées scandinaves
+- **Château Royal Excalibur** – Château médiéval spectaculaire, siège de la Ligue
+
+---
+
+## 🔥🌿💧 LES 3 STARTERS
+
+### 🔥 DRAGONNET (Feu)
+- **Type :** Feu
+- **Inspiré de :** Bébé dragon européen + chevalerie
+- **Description :** *« Ce minuscule dragon cracheur de feu veut prouver qu'il est aussi féroce qu'un grand dragon. Il porte une coquille d'œuf en guise d'armure. »*
+
+**→ CHEVALFLAMME** (Feu/Acier) Niv. 16
+- Dragon adolescent avec des plaques d'armure naturelle
+
+**→ EXCALIBURN** (Feu/Acier) Niv. 36
+- *« Dragon chevalier majestueux en armure incandescente. Son souffle forge le métal et son honneur est légendaire. On dit qu'il a inspiré les récits de chevaliers. »*
+- Talent : Brasier / **Armure Sacrée** (réduit les dégâts super efficaces de 25%)
+
+---
+
+### 🌿 FAELOUP (Plante)
+- **Type :** Plante
+- **Inspiré de :** Louveteau + forêt européenne + fée
+- **Description :** *« Ce louveteau des bois a une fourrure de mousse et des yeux de rosée. Les fées de la forêt le protègent depuis sa naissance. »*
+
+**→ SYLVALOUP** (Plante/Fée) Niv. 16
+**→ GAROUVERNE** (Plante/Fée) Niv. 36
+- *« Loup majestueux de la forêt enchantée. Sa fourrure est une forêt miniature et des fleurs s'épanouissent dans son sillage. Il commande aux esprits de la nature. »*
+- Talent : Engrais / **Aura Sylvestre** (le terrain devient « Champ Herbu » au début du combat)
+
+---
+
+### 💧 PHOQUEVALIER (Eau)
+- **Type :** Eau
+- **Inspiré de :** Phoque + Viking
+- **Description :** *« Ce petit phoque porte un casque de coquillage et adore naviguer sur les vagues comme un Viking miniature. »*
+
+**→ DRAKKPHOQUE** (Eau/Combat) Niv. 16
+**→ VIKINGUPHOQUE** (Eau/Combat) Niv. 36
+- *« Guerrier des mers du nord. Il commande les tempêtes et son rugissement fait trembler les océans. Son casque à cornes de corail est indestructible. »*
+- Talent : Torrent / **Furie Viking** (attaque ×1.5 quand les PV sont sous 33%)
+
+---
+
+## ⚔️ LES LÉGENDAIRES
+
+### 🦌 CERVANCTUS – Le Cerf des Forêts Anciennes
+- **Type :** Plante/Lumière
+- **Inspiré de :** Cernunnos (divinité celte) + cerf blanc
+- **Description :** *« Cerf divin aux bois d'arbre millénaire. Il incarne la vie et la nature. Là où il marche, les fleurs poussent et les saisons changent. »*
+- **Attaque signature :** **Bénédiction de la Forêt** (Plante/Lumière, 160 puissance, soigne tous les alliés de 50%)
+
+### 🐺 FENRIXION – Le Loup de la Fin
+- **Type :** Ténèbres/Glace
+- **Inspiré de :** Fenrir (loup nordique) + apocalypse
+- **Description :** *« Loup colossal enchaîné sous les montagnes. Son hurlement annonce la fin des temps. S'il se libère, un hiver éternel s'abattra. »*
+- **Attaque signature :** **Hurlement du Ragnarök** (Ténèbres/Glace, 160 puissance, baisse toutes les stats ennemies)
+
+### 🏰 ARTHURION – Le Roi Éternel (Trio Master)
+- **Type :** Acier/Fée
+- **Inspiré de :** Roi Arthur + Excalibur + légendes arthuriennes
+- **Description :** *« Entité légendaire en armure dorée portant une épée divine. Il est le gardien de l'équilibre entre la nature et la destruction, entre Cervanctus et Fenrixion. »*
+- **Attaque signature :** **Excalibur** (Acier/Fée, 200 puissance, ignore toutes les résistances)
+
+---
+
+## 🔴 LES POKÉBALLS RÉGIONALES
+
+| Pokéball | Apparence | Effet |
+|---|---|---|
+| **Chevalier Ball** 🛡️ | Forme de bouclier médiéval | ×2, le Pokémon gagne +1 Défense à la capture |
+| **Gothique Ball** 🦇 | Noire avec arcs en ogive | ×3 sur Pokémon Spectre et Ténèbres |
+| **Couronne Ball** 👑 | Dorée avec une couronne | ×3 si le Pokémon est de niveau supérieur au lanceur |
+| **Rune Ball** ᚱ | Pierre avec runes nordiques gravées | ×3 sur Pokémon Glace et Acier |
+| **Rose Ball** 🌹 | Rouge avec des épines dorées | ×3 sur Pokémon Fée et Plante, capture élégante |
+| **Horloge Ball** ⏰ | Forme d'engrenage, bronze | ×4 si utilisée la nuit entre minuit et 6h |
+
+---
+
+## 🏥 LES CENTRES POKÉMON
+
+**Design :** **Auberges médiévales modernisées** avec des murs en pierre, des poutres en bois apparentes, un toit en ardoise avec une **girouette Pokémon**. L'intérieur ressemble à une taverne chaleureuse avec une grande cheminée, des chandelles, des tapisseries Pokémon aux murs, mais avec de la technologie de soin moderne cachée derrière le comptoir en bois.
+
+```
+       🐓 (Girouette Pokémon)
+      ___/  🏰  \___
+     /  Toit Ardoise \
+    /  Poutres Bois   \
+   |   ╔════════╗     |
+   |   ║Taverne ║     |
+   |   ║ 🩺🔥  ║     |  ← Cheminée + soins
+   |   ╚════════╝     |
+   |__ Pierre   ___|
+```
+
+**Infirmière :** **Infirmière Élise** – Porte une coiffe de bonne sœur médiévale modernisée, robe blanche et bleue avec un tablier. Son Pokémon assistant est **LICORNÉA** (Pokémon licorne guérisseuse, type Fée/Normal).
+
+---
+
+## 👫 LES DEUX PERSONNAGES DE DÉPART
+
+### 🧑 ARTHUR (Garçon)
+- **Apparence :** Cheveux blonds mi-longs, yeux bleus, porte une veste de style médiéval moderne (avec capuche), pantalon ajusté et bottes en cuir. Porte un pendentif en forme d'épée.
+- **Personnalité :** Noble de cœur, un peu têtu, rêve de devenir un « chevalier des Pokémon ». Fils d'un garde du Château Royal.
+- **Phrase d'intro :** *« Par l'honneur de ma famille, je jure de protéger tous les Pokémon ! En avant ! »*
+
+### 👩 ELARA (Fille)
+- **Apparence :** Cheveux châtain bouclés avec un béret, écharpe rouge, manteau long de style européen, bottines. Porte un sac en cuir rempli de livres.
+- **Personnalité :** Érudite, curieuse, passionnée d'alchimie et de mythes. Fille d'une bibliothécaire du musée.
+- **Phrase d'intro :** *« Les légendes ne sont pas que des histoires – elles sont des vérités oubliées ! Retrouvons-les ! »*
+
+---
+
+## 🏛️ LES 8 ARÈNES
+
+### Arène 1 – VILLAGE PROVENCIA
+- **Championne :** **OLIVIA** 🌿
+- **Type :** Plante
+- **Équipe :** Pokémon lavande (Plante/Fée), Pokémon olivier (Plante/Roche)
+- **Salle :** Jardin provençal – champs de lavande et d'oliviers
+- **Badge :** **Badge Provence** 🌿
+
+### Arène 2 – PORT MARÍTIMO
+- **Champion :** **CAPITAINE MARCO** ⚓
+- **Type :** Eau
+- **Équipe :** Pokémon pieuvre-pirate (Eau/Ténèbres), Pokémon hippocampe-blindé (Eau/Acier), Pokémon kraken-junior (Eau/Poison)
+- **Salle :** Port avec bateaux – combats sur les quais et les ponts
+- **Badge :** **Badge Ancre** ⚓
+
+### Arène 3 – VILLA TOSCANA
+- **Championne :** **BELLA** ☀️
+- **Type :** Normal
+- **Équipe :** Pokémon chat-Renaissance (Normal/Psy), Pokémon taureau-toscan (Normal/Sol), Pokémon renard-doré (Normal/Feu)
+- **Salle :** Villa avec œuvres d'art Pokémon – quiz artistiques
+- **Badge :** **Badge Artiste** 🎨
+
+### Arène 4 – COLISÉE ÉTERNEL
+- **Champion :** **GLADIUS** ⚔️
+- **Type :** Combat
+- **Équipe :** Pokémon gladiateur-lion (Combat/Normal), Pokémon centurion (Combat/Acier), Pokémon minotaure (Combat/Roche), Pokémon spartiate (Combat/Vol)
+- **Salle :** Colisée antique restauré – foule de PNJ qui acclament
+- **Badge :** **Badge Gladiateur** ⚔️
+
+### Arène 5 – CITÉ INDUSTRIELLE FORGERON
+- **Champion :** **VULCAIN** ⚙️
+- **Type :** Acier
+- **Équipe :** Pokémon engrenage (Acier), Pokémon locomotive-vivante (Acier/Feu), Pokémon horloge-golem (Acier/Psy), Pokémon forgeron (Acier/Combat)
+- **Salle :** Usine steampunk – puzzles de mécanismes et engrenages
+- **Badge :** **Badge Engrenage** ⚙️
+
+### Arène 6 – CATHÉDRALE LUMINIS
+- **Championne :** **SŒUR CELESTIA** ✨
+- **Type :** Fée
+- **Équipe :** Pokémon vitrail-vivant (Fée/Lumière), Pokémon ange-gardien (Fée/Vol), Pokémon licorne (Fée/Normal), Pokémon rosace (Fée/Psy)
+- **Salle :** Intérieur de cathédrale gothique – lumière traversant les vitraux
+- **Badge :** **Badge Vitrail** ✨
+
+### Arène 7 – FORÊT NOIRE MYSTICA
+- **Champion :** **GRIMM** 🐺
+- **Type :** Ténèbres
+- **Équipe :** Pokémon loup-garou (Ténèbres/Combat), Pokémon corbeau-ombre (Ténèbres/Vol), Pokémon sorcière-brume (Ténèbres/Psy), Pokémon ours-cauchemar (Ténèbres/Normal), Pokémon Dracula (Ténèbres/Poison)
+- **Salle :** Forêt brumeuse effrayante – sentiers qui changent, illusions
+- **Badge :** **Badge Crépuscule** 🌑
+
+### Arène 8 – FJORDS DU GRAND NORD
+- **Champion :** **JARL BJORN** 🪓
+- **Type :** Glace
+- **Équipe :** Pokémon ours-glacier (Glace/Combat), Pokémon drakkar-vivant (Glace/Acier), Pokémon valkyrie (Glace/Fée), Pokémon mammouth-nordique (Glace/Sol), Pokémon serpent-de-mer (Glace/Eau)
+- **Salle :** Forteresse Viking sur un fjord gelé – épreuves de survie dans le froid
+- **Badge :** **Badge Fjord** 🪓
+
+---
+
+## 📛 TABLEAU DES BADGES
+
+```
+╔════════════════════════════════════════╗
+║          BADGES D'EUROTERRA            ║
+║                                        ║
+║  🌿 Provence   ⚓ Ancre               ║
+║  🎨 Artiste    ⚔️ Gladiateur          ║
+║  ⚙️ Engrenage  ✨ Vitrail             ║
+║  🌑 Crépuscule 🪓 Fjord               ║
+║                                        ║
+╚════════════════════════════════════════╝
+```
+
+---
+
+## 🔬 LE PROFESSEUR
+
+### PROFESSEUR DARWIN
+- **Apparence :** Homme d'une cinquantaine d'années, cheveux gris bouclés, favoris impressionnants (style victorien), nœud papillon, gilet à motifs par-dessus sa blouse, toujours un carnet d'observations à la main.
+- **Spécialité :** **L'évolution et la sélection naturelle** des Pokémon – comment les environnements différents créent des formes régionales
+- **Labo :** Dans un manoir victorien transformé en laboratoire, avec une serre géante et une bibliothèque immense
+- **Pokémon partenaire :** Un vieux **Garouverne** (évo finale du starter Plante)
+- **Phrase célèbre :** *« Ce n'est pas le Pokémon le plus fort qui survit, mais celui qui s'adapte le mieux. Observez, notez, comprenez ! »*
+
+---
+
+## 💀 LA TEAM ENNEMIE
+
+### ⚫ TEAM COURONNE (Team Crown)
+
+**Objectif :** Instaurer une **monarchie absolue Pokémon** – un « Roi élu » qui contrôlerait tous les Pokémon de la région grâce au pouvoir des légendaires. Ils croient que la démocratie des dresseurs est chaotique et qu'un seul leader doit régner.
+
+**Chef :** **ROI MALACHAR** 👑
+- Homme grand et pâle portant un manteau de fourrure noire, une couronne de fer noir et un sceptre. Son visage est beau mais froid.
+- Descendant autoproclamé d'une lignée royale ancienne
+- Pokémon signature : **Pokémon roi-déchu** (Ténèbres/Fée – un roi corrompu)
+- **Phrase :** *« Le chaos règne quand tout le monde se croit dresseur. Il faut un Roi. Il faut MOI. Agenouillez-vous. »*
+
+**Admins :**
+- **BARON** (homme, type Acier/Ténèbres) – Noble brutal, méprise les roturiers
+- **COMTESSE** (femme, type Poison/Fée) – Élégante et cruelle, empoisonne ses ennemis avec le sourire
+- **INQUISITEUR** (homme, type Feu/Spectre) – Fanatique religieux, « purifie » les Pokémon faibles
+
+**Sbires :** Portent des armures de chevalier noires stylisées avec une couronne brisée comme emblème et une cape pourpre.
+
+**Plan :** Libérer **FENRIXION** le Loup de la Fin pour plonger la région dans le chaos, puis se présenter comme le sauveur avec **ARTHURION** (qu'ils veulent aussi capturer) et devenir le Roi incontesté.
+
+---
+---
+
+# 🌍 TABLEAU COMPARATIF FINAL
+
+```
+╔══════════════╦══════════════╦══════════════╦══════════════╗
+║   AFIKALA    ║  AMERITOPIA  ║  ASHIKAWA    ║  EUROTERRA   ║
+║  (Afrique)   ║  (Amérique)  ║   (Asie)     ║  (Europe)    ║
+╠══════════════╬══════════════╬══════════════╬══════════════╣
+║🔥Flambaobab  ║🔥Coyotflamme ║🔥Tanukiflam  ║🔥Dragonnet   ║
+║🌿Caméléolia  ║🌿Racovert   ║🌿Pandaboo    ║🌿Faeloup     ║
+║💧Hippotide   ║💧Castoreau   ║💧Koïryu      ║💧Phoquevalier║
+╠══════════════╬══════════════╬══════════════╬══════════════╣
+║☀️Soleonix    ║🦅Thundereagal║🐉Shinryūjin  ║🦌Cervanctus  ║
+║🌙Lunafrika   ║🐍Quetzacoatl ║🐯Byakkomara  ║🐺Fenrixion   ║
+║🌍Gaïatitan   ║🏔️Wendimoth  ║🐢Genbūshin   ║🏰Arthurion   ║
+╠══════════════╬══════════════╬══════════════╬══════════════╣
+║Prof.Baobara  ║Prof.Sequoia  ║Prof.Ginkgo   ║Prof.Darwin   ║
+╠══════════════╬══════════════╬══════════════╬══════════════╣
+║Team Poussière║Team Conquête ║Team Shogunate║Team Couronne ║
+║Chef:Sekhmet  ║Chef:Cortez   ║Chef:Raiden   ║Chef:Malachar ║
+╠══════════════╬══════════════╬══════════════╬══════════════╣
+║Kofi / Amina  ║Diego / Maple ║Ren / Hana    ║Arthur / Elara║
+╚══════════════╩══════════════╩══════════════╩══════════════╝
+```
+
+---
+
+Voilà les quatre régions complètes ! 🎮 Chacune reflète la culture, la géographie, la mythologie et l'identité de son continent tout en restant fidèle à l'esprit Pokémon. Si tu veux que j'approfondisse un aspect en particulier (Pokédex régional complet, routes, Conseil des 4, Pokémon exclusifs, formes régionales...), n'hésite pas ! 🌍✨

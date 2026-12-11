@@ -1,0 +1,1288 @@
+{
+ "meta": {
+  "region": "ameritopia",
+  "continent": "Amériques",
+  "depart": "ame_village_maizena",
+  "arrivee": "ame_port_maritimo",
+  "trainer": "Randonneur",
+  "bounds": {
+   "w": 1,
+   "h": 0.9579
+  },
+  "silhouette": [
+   [
+    0,
+    0.0432
+   ],
+   [
+    0.015,
+    0.022
+   ],
+   [
+    0.0863,
+    0
+   ],
+   [
+    0.2027,
+    0.0121
+   ],
+   [
+    0.3003,
+    0.0083
+   ],
+   [
+    0.3979,
+    0.019
+   ],
+   [
+    0.4505,
+    0.0235
+   ],
+   [
+    0.5405,
+    0.0205
+   ],
+   [
+    0.5556,
+    0.0023
+   ],
+   [
+    0.6231,
+    0.0137
+   ],
+   [
+    0.6456,
+    0.0364
+   ],
+   [
+    0.6156,
+    0.0402
+   ],
+   [
+    0.5856,
+    0.0554
+   ],
+   [
+    0.5518,
+    0.0857
+   ],
+   [
+    0.5668,
+    0.1085
+   ],
+   [
+    0.6006,
+    0.116
+   ],
+   [
+    0.6419,
+    0.1236
+   ],
+   [
+    0.6456,
+    0.1426
+   ],
+   [
+    0.6644,
+    0.1502
+   ],
+   [
+    0.6682,
+    0.1274
+   ],
+   [
+    0.6832,
+    0.0971
+   ],
+   [
+    0.6757,
+    0.0683
+   ],
+   [
+    0.7132,
+    0.0705
+   ],
+   [
+    0.7432,
+    0.0895
+   ],
+   [
+    0.7733,
+    0.0819
+   ],
+   [
+    0.7958,
+    0.1047
+   ],
+   [
+    0.8183,
+    0.1312
+   ],
+   [
+    0.8408,
+    0.1464
+   ],
+   [
+    0.8108,
+    0.16
+   ],
+   [
+    0.7733,
+    0.1691
+   ],
+   [
+    0.777,
+    0.1919
+   ],
+   [
+    0.8033,
+    0.1957
+   ],
+   [
+    0.7695,
+    0.2108
+   ],
+   [
+    0.7357,
+    0.2093
+   ],
+   [
+    0.732,
+    0.2245
+   ],
+   [
+    0.7057,
+    0.2343
+   ],
+   [
+    0.6944,
+    0.2563
+   ],
+   [
+    0.6869,
+    0.2753
+   ],
+   [
+    0.6644,
+    0.2905
+   ],
+   [
+    0.6517,
+    0.3094
+   ],
+   [
+    0.6599,
+    0.3375
+   ],
+   [
+    0.6569,
+    0.3496
+   ],
+   [
+    0.6456,
+    0.3436
+   ],
+   [
+    0.6381,
+    0.3208
+   ],
+   [
+    0.6194,
+    0.3132
+   ],
+   [
+    0.5893,
+    0.3117
+   ],
+   [
+    0.5916,
+    0.3208
+   ],
+   [
+    0.5668,
+    0.3163
+   ],
+   [
+    0.5495,
+    0.3193
+   ],
+   [
+    0.53,
+    0.3375
+   ],
+   [
+    0.527,
+    0.3724
+   ],
+   [
+    0.539,
+    0.3966
+   ],
+   [
+    0.5518,
+    0.4027
+   ],
+   [
+    0.5743,
+    0.3989
+   ],
+   [
+    0.5826,
+    0.3815
+   ],
+   [
+    0.6081,
+    0.3777
+   ],
+   [
+    0.6021,
+    0.4004
+   ],
+   [
+    0.5991,
+    0.4209
+   ],
+   [
+    0.6306,
+    0.4202
+   ],
+   [
+    0.6359,
+    0.4459
+   ],
+   [
+    0.6321,
+    0.4649
+   ],
+   [
+    0.6456,
+    0.4725
+   ],
+   [
+    0.6644,
+    0.4695
+   ],
+   [
+    0.6802,
+    0.4748
+   ],
+   [
+    0.6944,
+    0.4604
+   ],
+   [
+    0.7207,
+    0.4497
+   ],
+   [
+    0.7282,
+    0.4573
+   ],
+   [
+    0.7545,
+    0.4611
+   ],
+   [
+    0.7808,
+    0.4604
+   ],
+   [
+    0.8033,
+    0.4604
+   ],
+   [
+    0.8108,
+    0.4763
+   ],
+   [
+    0.8333,
+    0.4952
+   ],
+   [
+    0.8709,
+    0.5043
+   ],
+   [
+    0.8784,
+    0.5294
+   ],
+   [
+    0.8896,
+    0.5445
+   ],
+   [
+    0.9272,
+    0.5589
+   ],
+   [
+    0.961,
+    0.5627
+   ],
+   [
+    0.997,
+    0.5809
+   ],
+   [
+    1,
+    0.6014
+   ],
+   [
+    0.9797,
+    0.6355
+   ],
+   [
+    0.9685,
+    0.6735
+   ],
+   [
+    0.955,
+    0.7076
+   ],
+   [
+    0.9347,
+    0.7152
+   ],
+   [
+    0.9047,
+    0.7303
+   ],
+   [
+    0.8956,
+    0.7569
+   ],
+   [
+    0.8746,
+    0.7834
+   ],
+   [
+    0.8596,
+    0.8001
+   ],
+   [
+    0.8333,
+    0.8047
+   ],
+   [
+    0.8258,
+    0.8289
+   ],
+   [
+    0.7958,
+    0.8365
+   ],
+   [
+    0.7733,
+    0.8517
+   ],
+   [
+    0.777,
+    0.882
+   ],
+   [
+    0.7545,
+    0.8934
+   ],
+   [
+    0.7658,
+    0.9086
+   ],
+   [
+    0.747,
+    0.9275
+   ],
+   [
+    0.747,
+    0.9412
+   ],
+   [
+    0.7695,
+    0.9579
+   ],
+   [
+    0.7282,
+    0.9579
+   ],
+   [
+    0.7057,
+    0.9351
+   ],
+   [
+    0.6944,
+    0.901
+   ],
+   [
+    0.7072,
+    0.8669
+   ],
+   [
+    0.7095,
+    0.8289
+   ],
+   [
+    0.723,
+    0.791
+   ],
+   [
+    0.7245,
+    0.7683
+   ],
+   [
+    0.7327,
+    0.719
+   ],
+   [
+    0.7342,
+    0.6811
+   ],
+   [
+    0.6982,
+    0.6583
+   ],
+   [
+    0.6794,
+    0.6318
+   ],
+   [
+    0.6622,
+    0.5976
+   ],
+   [
+    0.6517,
+    0.5825
+   ],
+   [
+    0.6592,
+    0.5559
+   ],
+   [
+    0.6607,
+    0.537
+   ],
+   [
+    0.6697,
+    0.5271
+   ],
+   [
+    0.6772,
+    0.5104
+   ],
+   [
+    0.6809,
+    0.4877
+   ],
+   [
+    0.6682,
+    0.477
+   ],
+   [
+    0.6494,
+    0.4831
+   ],
+   [
+    0.6321,
+    0.474
+   ],
+   [
+    0.6164,
+    0.4588
+   ],
+   [
+    0.6044,
+    0.4422
+   ],
+   [
+    0.5781,
+    0.4346
+   ],
+   [
+    0.5518,
+    0.4194
+   ],
+   [
+    0.5255,
+    0.4156
+   ],
+   [
+    0.4955,
+    0.4042
+   ],
+   [
+    0.4692,
+    0.3853
+   ],
+   [
+    0.4707,
+    0.3678
+   ],
+   [
+    0.4467,
+    0.3474
+   ],
+   [
+    0.4279,
+    0.3284
+   ],
+   [
+    0.4167,
+    0.317
+   ],
+   [
+    0.4002,
+    0.3056
+   ],
+   [
+    0.3994,
+    0.3284
+   ],
+   [
+    0.4167,
+    0.3511
+   ],
+   [
+    0.4354,
+    0.3663
+   ],
+   [
+    0.4392,
+    0.3663
+   ],
+   [
+    0.4204,
+    0.3527
+   ],
+   [
+    0.3979,
+    0.3284
+   ],
+   [
+    0.3829,
+    0.2943
+   ],
+   [
+    0.3559,
+    0.2791
+   ],
+   [
+    0.3416,
+    0.2563
+   ],
+   [
+    0.3281,
+    0.2343
+   ],
+   [
+    0.3303,
+    0.1919
+   ],
+   [
+    0.3251,
+    0.1737
+   ],
+   [
+    0.3378,
+    0.1691
+   ],
+   [
+    0.3041,
+    0.1555
+   ],
+   [
+    0.2815,
+    0.1312
+   ],
+   [
+    0.2515,
+    0.1024
+   ],
+   [
+    0.214,
+    0.0895
+   ],
+   [
+    0.1652,
+    0.0796
+   ],
+   [
+    0.1239,
+    0.0918
+   ],
+   [
+    0.1051,
+    0.1009
+   ],
+   [
+    0.0713,
+    0.1122
+   ],
+   [
+    0.0375,
+    0.1251
+   ],
+   [
+    0.0563,
+    0.0971
+   ],
+   [
+    0.0225,
+    0.0819
+   ],
+   [
+    0.015,
+    0.0667
+   ],
+   [
+    0.0413,
+    0.0592
+   ]
+  ],
+  "islands": []
+ },
+ "towns": [
+  {
+   "id": "ame_port_maritimo",
+   "nom": "Port Marítimo",
+   "kind": "port",
+   "pos": {
+    "x": 0.702,
+    "z": 0.4687
+   },
+   "biome": "cote",
+   "nurse": true,
+   "shop": true
+  },
+  {
+   "id": "ame_village_maizena",
+   "nom": "Village Maïzena",
+   "kind": "depart",
+   "pos": {
+    "x": 0.503,
+    "z": 0.3944
+   },
+   "biome": "prairie",
+   "gymId": "gym_ameritopia_1",
+   "nurse": true,
+   "shop": true,
+   "depart": true
+  },
+  {
+   "id": "ame_cite_aztekia",
+   "nom": "Cité Aztékia",
+   "kind": "cite",
+   "pos": {
+    "x": 0.5105,
+    "z": 0.3587
+   },
+   "biome": "ruines",
+   "gymId": "gym_ameritopia_2",
+   "shop": true
+  },
+  {
+   "id": "ame_canyon_rouge",
+   "nom": "Canyon Rouge",
+   "kind": "nature",
+   "pos": {
+    "x": 0.4242,
+    "z": 0.2677
+   },
+   "biome": "canyon",
+   "gymId": "gym_ameritopia_3",
+   "nurse": true
+  },
+  {
+   "id": "ame_jungle_amazonia",
+   "nom": "Jungle Amazonia",
+   "kind": "nature",
+   "pos": {
+    "x": 0.7958,
+    "z": 0.5711
+   },
+   "biome": "jungle",
+   "gymId": "gym_ameritopia_4",
+   "nurse": true
+  },
+  {
+   "id": "ame_megapole_liberta",
+   "nom": "Mégapole Liberta",
+   "kind": "ville",
+   "pos": {
+    "x": 0.6081,
+    "z": 0.2222
+   },
+   "biome": "ville",
+   "gymId": "gym_ameritopia_5",
+   "nurse": true,
+   "shop": true
+  },
+  {
+   "id": "ame_foret_erable",
+   "nom": "Forêt d'Érable",
+   "kind": "nature",
+   "pos": {
+    "x": 0.7057,
+    "z": 0.1881
+   },
+   "biome": "foret",
+   "gymId": "gym_ameritopia_6",
+   "shop": true
+  },
+  {
+   "id": "ame_montagnes_rocheuses",
+   "nom": "Montagnes Rocheuses",
+   "kind": "nature",
+   "pos": {
+    "x": 0.3979,
+    "z": 0.154
+   },
+   "biome": "montagne",
+   "gymId": "gym_ameritopia_7",
+   "nurse": true
+  },
+  {
+   "id": "ame_glaciers_nord",
+   "nom": "Glaciers du Nord",
+   "kind": "nature",
+   "pos": {
+    "x": 0.5255,
+    "z": 0.0402
+   },
+   "biome": "neige",
+   "gymId": "gym_ameritopia_8",
+   "shop": true
+  },
+  {
+   "id": "ame_ligue_glaciers",
+   "nom": "Glaciers du Grand Nord",
+   "kind": "ligue",
+   "pos": {
+    "x": 0.4204,
+    "z": 0.0288
+   },
+   "biome": "neige",
+   "nurse": true,
+   "ligue": true
+  }
+ ],
+ "arenas": [
+  {
+   "gymId": "gym_ameritopia_1",
+   "town": "ame_village_maizena",
+   "pos": {
+    "x": 0.503,
+    "z": 0.3944
+   },
+   "batiment": "Silo-ferme coloré",
+   "sallePuzzle": "Champs de maïs en labyrinthe",
+   "chef": "PEPE"
+  },
+  {
+   "gymId": "gym_ameritopia_2",
+   "town": "ame_cite_aztekia",
+   "pos": {
+    "x": 0.5105,
+    "z": 0.3587
+   },
+   "batiment": "Pyramide à degrés",
+   "sallePuzzle": "Pyramide à degrés : visions du futur",
+   "chef": "IXCHEL"
+  },
+  {
+   "gymId": "gym_ameritopia_3",
+   "town": "ame_canyon_rouge",
+   "pos": {
+    "x": 0.4242,
+    "z": 0.2677
+   },
+   "batiment": "Gorge aux éboulis",
+   "sallePuzzle": "Parois de canyon et éboulis",
+   "chef": "CLAY"
+  },
+  {
+   "gymId": "gym_ameritopia_4",
+   "town": "ame_jungle_amazonia",
+   "pos": {
+    "x": 0.7958,
+    "z": 0.5711
+   },
+   "batiment": "Pont de lianes",
+   "sallePuzzle": "Pont de lianes au-dessus du fleuve",
+   "chef": "FLORA"
+  },
+  {
+   "gymId": "gym_ameritopia_5",
+   "town": "ame_megapole_liberta",
+   "pos": {
+    "x": 0.6081,
+    "z": 0.2222
+   },
+   "batiment": "Usine électrifiée",
+   "sallePuzzle": "Usine électrifiée sous la pluie",
+   "chef": "STONE"
+  },
+  {
+   "gymId": "gym_ameritopia_6",
+   "town": "ame_foret_erable",
+   "pos": {
+    "x": 0.7057,
+    "z": 0.1881
+   },
+   "batiment": "Clairière de feuilles rousses",
+   "sallePuzzle": "Clairière de feuilles rousses",
+   "chef": "AUTUMN"
+  },
+  {
+   "gymId": "gym_ameritopia_7",
+   "town": "ame_montagnes_rocheuses",
+   "pos": {
+    "x": 0.3979,
+    "z": 0.154
+   },
+   "batiment": "Forge de mine géante",
+   "sallePuzzle": "Forge de mine géante",
+   "chef": "GRIZZWALD"
+  },
+  {
+   "gymId": "gym_ameritopia_8",
+   "town": "ame_glaciers_nord",
+   "pos": {
+    "x": 0.5255,
+    "z": 0.0402
+   },
+   "batiment": "Palais de glace",
+   "sallePuzzle": "Palais de glace sous l'aurore",
+   "chef": "AURORA"
+  }
+ ],
+ "centers": [
+  {
+   "townId": "ame_port_maritimo",
+   "infirmier": "Sierra",
+   "assistant": "bisonpanse"
+  },
+  {
+   "townId": "ame_village_maizena",
+   "infirmier": "Sierra",
+   "assistant": "bisonpanse"
+  },
+  {
+   "townId": "ame_canyon_rouge",
+   "infirmier": "Sierra",
+   "assistant": "bisonpanse"
+  },
+  {
+   "townId": "ame_jungle_amazonia",
+   "infirmier": "Sierra",
+   "assistant": "bisonpanse"
+  },
+  {
+   "townId": "ame_megapole_liberta",
+   "infirmier": "Sierra",
+   "assistant": "bisonpanse"
+  },
+  {
+   "townId": "ame_montagnes_rocheuses",
+   "infirmier": "Sierra",
+   "assistant": "bisonpanse"
+  },
+  {
+   "townId": "ame_ligue_glaciers",
+   "infirmier": "Sierra",
+   "assistant": "bisonpanse"
+  }
+ ],
+ "routes": [
+  {
+   "id": "ame_r_port_maritimo__village_maizena",
+   "nom": "Route 1",
+   "de": "ame_port_maritimo",
+   "vers": "ame_village_maizena",
+   "biome": "prairie",
+   "niveau": [
+    40,
+    46
+   ],
+   "rencontres": [
+    [
+     "sylvène",
+     5,
+     34
+    ],
+    [
+     "bisonpanse",
+     4,
+     36
+    ],
+    [
+     "foudrelin",
+     3,
+     38
+    ],
+    [
+     "pistonne",
+     2,
+     40
+    ],
+    [
+     "racovert",
+     1,
+     42
+    ]
+   ],
+   "dresseurs": 1
+  },
+  {
+   "id": "ame_r_village_maizena__cite_aztekia",
+   "nom": "Route 2",
+   "de": "ame_village_maizena",
+   "vers": "ame_cite_aztekia",
+   "biome": "prairie",
+   "niveau": [
+    43,
+    49
+   ],
+   "rencontres": [
+    [
+     "cyclonax",
+     5,
+     37
+    ],
+    [
+     "orageau",
+     4,
+     39
+    ],
+    [
+     "racolianes",
+     3,
+     41
+    ],
+    [
+     "sylvène",
+     2,
+     43
+    ],
+    [
+     "bisonpanse",
+     1,
+     45
+    ]
+   ],
+   "dresseurs": 2,
+   "grunt": true
+  },
+  {
+   "id": "ame_r_cite_aztekia__canyon_rouge",
+   "nom": "Route 3",
+   "de": "ame_cite_aztekia",
+   "vers": "ame_canyon_rouge",
+   "biome": "canyon",
+   "niveau": [
+    44,
+    50
+   ],
+   "rencontres": [
+    [
+     "grutotem",
+     5,
+     38
+    ],
+    [
+     "coyotflamme",
+     4,
+     40
+    ],
+    [
+     "coyotbrasier",
+     3,
+     42
+    ],
+    [
+     "forgeblot",
+     2,
+     44
+    ]
+   ],
+   "dresseurs": 3,
+   "admin": "golden"
+  },
+  {
+   "id": "ame_r_canyon_rouge__montagnes_rocheuses",
+   "nom": "Route 4",
+   "de": "ame_canyon_rouge",
+   "vers": "ame_montagnes_rocheuses",
+   "biome": "canyon",
+   "niveau": [
+    56,
+    62
+   ],
+   "rencontres": [
+    [
+     "coyotflamme",
+     5,
+     50
+    ],
+    [
+     "coyotbrasier",
+     4,
+     52
+    ],
+    [
+     "forgeblot",
+     3,
+     54
+    ],
+    [
+     "grutotem",
+     2,
+     56
+    ]
+   ],
+   "dresseurs": 1
+  },
+  {
+   "id": "ame_r_canyon_rouge__megapole_liberta",
+   "nom": "Route 5",
+   "de": "ame_canyon_rouge",
+   "vers": "ame_megapole_liberta",
+   "biome": "canyon",
+   "niveau": [
+    52,
+    58
+   ],
+   "rencontres": [
+    [
+     "coyotflamme",
+     5,
+     46
+    ],
+    [
+     "coyotbrasier",
+     4,
+     48
+    ],
+    [
+     "forgeblot",
+     3,
+     50
+    ],
+    [
+     "grutotem",
+     2,
+     52
+    ]
+   ],
+   "dresseurs": 2
+  },
+  {
+   "id": "ame_r_megapole_liberta__foret_erable",
+   "nom": "Route 6",
+   "de": "ame_megapole_liberta",
+   "vers": "ame_foret_erable",
+   "biome": "foret",
+   "niveau": [
+    53,
+    59
+   ],
+   "rencontres": [
+    [
+     "sequoiaton",
+     5,
+     47
+    ],
+    [
+     "racovert",
+     4,
+     49
+    ],
+    [
+     "racolianes",
+     3,
+     51
+    ],
+    [
+     "sylvène",
+     2,
+     53
+    ]
+   ],
+   "dresseurs": 3,
+   "admin": "victoria"
+  },
+  {
+   "id": "ame_r_montagnes_rocheuses__foret_erable",
+   "nom": "Route 7",
+   "de": "ame_montagnes_rocheuses",
+   "vers": "ame_foret_erable",
+   "biome": "foret",
+   "niveau": [
+    56,
+    62
+   ],
+   "rencontres": [
+    [
+     "racolianes",
+     5,
+     50
+    ],
+    [
+     "sylvène",
+     4,
+     52
+    ],
+    [
+     "sequoiaton",
+     3,
+     54
+    ],
+    [
+     "racovert",
+     2,
+     56
+    ]
+   ],
+   "dresseurs": 1
+  },
+  {
+   "id": "ame_r_foret_erable__glaciers_nord",
+   "nom": "Route 8",
+   "de": "ame_foret_erable",
+   "vers": "ame_glaciers_nord",
+   "biome": "neige",
+   "niveau": [
+    61,
+    67
+   ],
+   "rencontres": [
+    [
+     "cariboune",
+     5,
+     55
+    ],
+    [
+     "sylvène",
+     4,
+     57
+    ],
+    [
+     "yukinor",
+     3,
+     59
+    ],
+    [
+     "bisonpanse",
+     2,
+     61
+    ],
+    [
+     "givrelin",
+     1,
+     63
+    ]
+   ],
+   "dresseurs": 2
+  },
+  {
+   "id": "ame_r_glaciers_nord__ligue_glaciers",
+   "nom": "Route 9",
+   "de": "ame_glaciers_nord",
+   "vers": "ame_ligue_glaciers",
+   "biome": "neige",
+   "niveau": [
+    69,
+    73
+   ],
+   "rencontres": [
+    [
+     "givrelin",
+     5,
+     63
+    ],
+    [
+     "cariboune",
+     4,
+     65
+    ],
+    [
+     "sylvène",
+     3,
+     67
+    ],
+    [
+     "yukinor",
+     2,
+     69
+    ],
+    [
+     "bisonpanse",
+     1,
+     71
+    ]
+   ],
+   "dresseurs": 3
+  },
+  {
+   "id": "ame_r_port_maritimo__jungle_amazonia",
+   "nom": "Route 10",
+   "de": "ame_port_maritimo",
+   "vers": "ame_jungle_amazonia",
+   "biome": "jungle",
+   "niveau": [
+    49,
+    55
+   ],
+   "rencontres": [
+    [
+     "toucanop",
+     5,
+     43
+    ],
+    [
+     "anacondril",
+     4,
+     45
+    ],
+    [
+     "jaguarnia",
+     3,
+     47
+    ],
+    [
+     "racolianes",
+     2,
+     49
+    ],
+    [
+     "sylvène",
+     1,
+     51
+    ]
+   ],
+   "dresseurs": 1
+  }
+ ],
+ "hideouts": [
+  {
+   "team": "Team Conquête",
+   "loc": "ame_repaire",
+   "nom": "Tour Dorée de la Conquête",
+   "boss": "CORTEZ",
+   "attach": "ame_megapole_liberta",
+   "pos": {
+    "x": 0.6306,
+    "z": 0.2033
+   },
+   "admins": [
+    "GOLDEN",
+    "VICTORIA"
+   ]
+  }
+ ],
+ "sanctuary": {
+  "loc": "ame_sanctuaire",
+  "nom": "Sanctuaire de l'Aurore",
+  "attach": "ame_ligue_glaciers",
+  "pos": {
+   "x": 0.4655,
+   "z": 0.0326
+  }
+ }
+}

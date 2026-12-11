@@ -1,0 +1,1520 @@
+[
+ {
+  "id": "normal",
+  "nom": "Normal",
+  "couleur": "#A8A77A",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [],
+   "peuEfficaceContre": [
+    "roche",
+    "acier",
+    "sable",
+    "industrie",
+    "yokai",
+    "karma",
+    "rune",
+    "chevalerie",
+    "temps",
+    "lumiere"
+   ],
+   "sansEffetSur": [
+    "spectre"
+   ],
+   "resisteContre": [],
+   "faibleContre": [
+    "combat",
+    "sonore"
+   ],
+   "immunContre": [
+    "spectre"
+   ]
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/normal.png"
+ },
+ {
+  "id": "feu",
+  "nom": "Feu",
+  "couleur": "#EE8130",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "plante",
+    "glace",
+    "insecte",
+    "acier",
+    "savane",
+    "totem",
+    "jungle",
+    "boreal",
+    "industrie",
+    "bois",
+    "rune",
+    "brume",
+    "chevalerie",
+    "temps"
+   ],
+   "peuEfficaceContre": [
+    "feu",
+    "eau",
+    "roche",
+    "dragon",
+    "solaire",
+    "sable",
+    "marin"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "feu",
+    "plante",
+    "glace",
+    "insecte",
+    "acier",
+    "fee"
+   ],
+   "faibleContre": [
+    "eau",
+    "sol",
+    "roche",
+    "sable"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/feu.png"
+ },
+ {
+  "id": "eau",
+  "nom": "Eau",
+  "couleur": "#6390F0",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "feu",
+    "sol",
+    "roche",
+    "solaire",
+    "sable",
+    "totem"
+   ],
+   "peuEfficaceContre": [
+    "eau",
+    "plante",
+    "dragon",
+    "savane",
+    "jungle",
+    "boreal",
+    "bois",
+    "brume",
+    "marin"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "feu",
+    "eau",
+    "glace",
+    "acier"
+   ],
+   "faibleContre": [
+    "plante",
+    "electrik",
+    "savane",
+    "orage",
+    "jungle",
+    "bois"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/eau.png"
+ },
+ {
+  "id": "plante",
+  "nom": "Plante",
+  "couleur": "#7AC74C",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "eau",
+    "sol",
+    "roche",
+    "sable",
+    "totem",
+    "marin"
+   ],
+   "peuEfficaceContre": [
+    "feu",
+    "plante",
+    "poison",
+    "vol",
+    "insecte",
+    "dragon",
+    "acier",
+    "solaire",
+    "jungle",
+    "bois",
+    "vent",
+    "lumiere"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "eau",
+    "plante",
+    "electrik",
+    "sol"
+   ],
+   "faibleContre": [
+    "feu",
+    "glace",
+    "poison",
+    "vol",
+    "insecte",
+    "solaire",
+    "vent"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/plante.png"
+ },
+ {
+  "id": "electrik",
+  "nom": "Électrik",
+  "couleur": "#F7D02C",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "eau",
+    "vol",
+    "vent",
+    "marin"
+   ],
+   "peuEfficaceContre": [
+    "plante",
+    "electrik",
+    "dragon",
+    "savane",
+    "totem",
+    "orage",
+    "jungle",
+    "bois",
+    "neon"
+   ],
+   "sansEffetSur": [
+    "sol"
+   ],
+   "resisteContre": [
+    "electrik",
+    "vol",
+    "acier"
+   ],
+   "faibleContre": [
+    "sol",
+    "totem",
+    "neon"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/electrik.png"
+ },
+ {
+  "id": "glace",
+  "nom": "Glace",
+  "couleur": "#96D9D6",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "plante",
+    "sol",
+    "vol",
+    "dragon",
+    "solaire",
+    "sable",
+    "jungle",
+    "vent"
+   ],
+   "peuEfficaceContre": [
+    "feu",
+    "eau",
+    "glace",
+    "acier",
+    "orage",
+    "boreal",
+    "industrie",
+    "neon",
+    "rune",
+    "marin"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "glace"
+   ],
+   "faibleContre": [
+    "feu",
+    "combat",
+    "roche",
+    "acier",
+    "solaire",
+    "orage",
+    "industrie",
+    "rune",
+    "marin"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/glace.png"
+ },
+ {
+  "id": "combat",
+  "nom": "Combat",
+  "couleur": "#C22E28",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "normal",
+    "glace",
+    "roche",
+    "tenebres",
+    "acier",
+    "boreal",
+    "industrie",
+    "rune",
+    "temps"
+   ],
+   "peuEfficaceContre": [
+    "poison",
+    "vol",
+    "psy",
+    "insecte",
+    "fee",
+    "ancetre",
+    "totem",
+    "vent",
+    "karma",
+    "chevalerie"
+   ],
+   "sansEffetSur": [
+    "spectre"
+   ],
+   "resisteContre": [
+    "insecte",
+    "roche",
+    "tenebres"
+   ],
+   "faibleContre": [
+    "vol",
+    "psy",
+    "fee",
+    "totem",
+    "vent",
+    "karma",
+    "chevalerie"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/combat.png"
+ },
+ {
+  "id": "poison",
+  "nom": "Poison",
+  "couleur": "#A33EA1",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "plante",
+    "fee"
+   ],
+   "peuEfficaceContre": [
+    "poison",
+    "sol",
+    "roche",
+    "spectre",
+    "sable",
+    "neon"
+   ],
+   "sansEffetSur": [
+    "acier"
+   ],
+   "resisteContre": [
+    "plante",
+    "combat",
+    "poison",
+    "insecte",
+    "fee"
+   ],
+   "faibleContre": [
+    "sol",
+    "psy",
+    "neon"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/poison.png"
+ },
+ {
+  "id": "sol",
+  "nom": "Sol",
+  "couleur": "#E2BF65",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "feu",
+    "electrik",
+    "poison",
+    "roche",
+    "acier",
+    "orage",
+    "industrie",
+    "neon",
+    "rune"
+   ],
+   "peuEfficaceContre": [
+    "plante",
+    "insecte",
+    "solaire",
+    "savane",
+    "totem",
+    "jungle",
+    "bois",
+    "vent"
+   ],
+   "sansEffetSur": [
+    "vol"
+   ],
+   "resisteContre": [
+    "poison",
+    "roche"
+   ],
+   "faibleContre": [
+    "eau",
+    "plante",
+    "glace",
+    "savane",
+    "totem",
+    "jungle",
+    "boreal",
+    "bois",
+    "marin"
+   ],
+   "immunContre": [
+    "electrik"
+   ]
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/sol.png"
+ },
+ {
+  "id": "vol",
+  "nom": "Vol",
+  "couleur": "#A98FF3",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "plante",
+    "combat",
+    "insecte",
+    "savane",
+    "jungle",
+    "bois"
+   ],
+   "peuEfficaceContre": [
+    "electrik",
+    "roche",
+    "acier",
+    "sonore",
+    "orage",
+    "boreal"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "plante",
+    "combat",
+    "insecte"
+   ],
+   "faibleContre": [
+    "electrik",
+    "glace",
+    "roche",
+    "orage",
+    "boreal",
+    "bois"
+   ],
+   "immunContre": [
+    "sol"
+   ]
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/vol.png"
+ },
+ {
+  "id": "psy",
+  "nom": "Psy",
+  "couleur": "#F95587",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "combat",
+    "poison",
+    "karma"
+   ],
+   "peuEfficaceContre": [
+    "psy",
+    "acier",
+    "sonore",
+    "ancetre",
+    "yokai",
+    "brume",
+    "temps",
+    "lumiere"
+   ],
+   "sansEffetSur": [
+    "tenebres"
+   ],
+   "resisteContre": [
+    "combat",
+    "psy"
+   ],
+   "faibleContre": [
+    "insecte",
+    "spectre",
+    "tenebres",
+    "sonore",
+    "ancetre",
+    "yokai",
+    "brume",
+    "temps"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/psy.png"
+ },
+ {
+  "id": "insecte",
+  "nom": "Insecte",
+  "couleur": "#A6B91A",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "plante",
+    "psy",
+    "tenebres",
+    "savane",
+    "bois"
+   ],
+   "peuEfficaceContre": [
+    "feu",
+    "combat",
+    "poison",
+    "vol",
+    "spectre",
+    "acier",
+    "fee",
+    "sonore",
+    "vent"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "plante",
+    "combat",
+    "sol"
+   ],
+   "faibleContre": [
+    "feu",
+    "vol",
+    "roche",
+    "sonore",
+    "sable",
+    "vent"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/insecte.png"
+ },
+ {
+  "id": "roche",
+  "nom": "Roche",
+  "couleur": "#B6A136",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "feu",
+    "glace",
+    "vol",
+    "insecte",
+    "solaire",
+    "orage",
+    "boreal",
+    "vent",
+    "lumiere"
+   ],
+   "peuEfficaceContre": [
+    "combat",
+    "sol",
+    "acier",
+    "sable",
+    "savane",
+    "totem",
+    "industrie",
+    "marin"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "feu",
+    "poison",
+    "vol"
+   ],
+   "faibleContre": [
+    "eau",
+    "plante",
+    "combat",
+    "sol",
+    "acier",
+    "sable",
+    "savane",
+    "jungle",
+    "industrie",
+    "marin"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/roche.png"
+ },
+ {
+  "id": "spectre",
+  "nom": "Spectre",
+  "couleur": "#735797",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "psy",
+    "spectre",
+    "sonore",
+    "chevalerie"
+   ],
+   "peuEfficaceContre": [
+    "tenebres",
+    "ancetre",
+    "yokai",
+    "karma",
+    "neon",
+    "brume",
+    "temps"
+   ],
+   "sansEffetSur": [
+    "normal"
+   ],
+   "resisteContre": [
+    "poison",
+    "insecte"
+   ],
+   "faibleContre": [
+    "spectre",
+    "tenebres",
+    "solaire",
+    "ancetre",
+    "karma",
+    "neon",
+    "brume",
+    "temps",
+    "lumiere"
+   ],
+   "immunContre": [
+    "normal",
+    "combat"
+   ]
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/spectre.png"
+ },
+ {
+  "id": "dragon",
+  "nom": "Dragon",
+  "couleur": "#6F35FC",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "dragon"
+   ],
+   "peuEfficaceContre": [
+    "acier",
+    "boreal",
+    "rune",
+    "chevalerie"
+   ],
+   "sansEffetSur": [
+    "fee"
+   ],
+   "resisteContre": [
+    "feu",
+    "eau",
+    "plante",
+    "electrik"
+   ],
+   "faibleContre": [
+    "glace",
+    "dragon",
+    "fee",
+    "boreal",
+    "rune",
+    "chevalerie",
+    "lumiere"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/dragon.png"
+ },
+ {
+  "id": "tenebres",
+  "nom": "Ténèbres",
+  "couleur": "#705746",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "psy",
+    "spectre",
+    "sonore",
+    "ancetre"
+   ],
+   "peuEfficaceContre": [
+    "combat",
+    "tenebres",
+    "fee",
+    "yokai",
+    "karma",
+    "brume",
+    "chevalerie"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "spectre",
+    "tenebres"
+   ],
+   "faibleContre": [
+    "combat",
+    "insecte",
+    "fee",
+    "yokai",
+    "karma",
+    "brume",
+    "chevalerie",
+    "lumiere"
+   ],
+   "immunContre": [
+    "psy"
+   ]
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/tenebres.png"
+ },
+ {
+  "id": "acier",
+  "nom": "Acier",
+  "couleur": "#B7B7CE",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "glace",
+    "roche",
+    "fee",
+    "ancetre",
+    "boreal",
+    "yokai",
+    "neon",
+    "brume",
+    "lumiere"
+   ],
+   "peuEfficaceContre": [
+    "feu",
+    "eau",
+    "electrik",
+    "acier",
+    "orage",
+    "industrie",
+    "rune",
+    "temps"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "plante",
+    "glace",
+    "vol",
+    "psy",
+    "insecte",
+    "roche",
+    "dragon",
+    "acier",
+    "fee"
+   ],
+   "faibleContre": [
+    "feu",
+    "combat",
+    "sol",
+    "industrie",
+    "rune",
+    "temps"
+   ],
+   "immunContre": [
+    "poison"
+   ]
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/acier.png"
+ },
+ {
+  "id": "fee",
+  "nom": "Fée",
+  "couleur": "#D685AD",
+  "region": "generique",
+  "origineCulturelle": "Type générique",
+  "efficacite": {
+   "fortContre": [
+    "combat",
+    "dragon",
+    "tenebres",
+    "yokai",
+    "karma"
+   ],
+   "peuEfficaceContre": [
+    "feu",
+    "poison",
+    "acier",
+    "solaire",
+    "ancetre",
+    "lumiere"
+   ],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "combat",
+    "insecte",
+    "tenebres"
+   ],
+   "faibleContre": [
+    "poison",
+    "acier",
+    "ancetre",
+    "yokai"
+   ],
+   "immunContre": [
+    "dragon"
+   ]
+  },
+  "mecanique": {},
+  "icone": "assets/sprites/types/fee.png"
+ },
+ {
+  "id": "solaire",
+  "nom": "Solaire",
+  "couleur": "#F5A623",
+  "region": "afikala",
+  "origineCulturelle": "Culte du soleil et du lion dans la savane",
+  "efficacite": {
+   "fortContre": [
+    "plante",
+    "glace",
+    "spectre",
+    "lumiere"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "feu",
+    "plante",
+    "sol",
+    "fee"
+   ],
+   "faibleContre": [
+    "eau",
+    "glace",
+    "roche"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "soinParTourSoleil": 0.06,
+   "implemente": true
+  },
+  "icone": "assets/sprites/types/solaire.png"
+ },
+ {
+  "id": "sonore",
+  "nom": "Sonore",
+  "couleur": "#E8742A",
+  "region": "afikala",
+  "origineCulturelle": "Musique, djembé et rythme",
+  "efficacite": {
+   "fortContre": [
+    "normal",
+    "psy",
+    "insecte"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "vol",
+    "psy",
+    "insecte"
+   ],
+   "faibleContre": [
+    "spectre",
+    "tenebres"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "precisionSon": 0.1,
+   "criEntree": "atk-1",
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/sonore.png"
+ },
+ {
+  "id": "sable",
+  "nom": "Sable",
+  "couleur": "#D9C08A",
+  "region": "afikala",
+  "origineCulturelle": "Désert, oasis et temples enfouis",
+  "efficacite": {
+   "fortContre": [
+    "feu",
+    "insecte",
+    "roche"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "feu",
+    "poison",
+    "roche"
+   ],
+   "faibleContre": [
+    "eau",
+    "plante",
+    "glace"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "immuniteTempeteSable": true,
+   "esquive": 0.05,
+   "implemente": true
+  },
+  "icone": "assets/sprites/types/sable.png"
+ },
+ {
+  "id": "ancetre",
+  "nom": "Ancêtre",
+  "couleur": "#5B3FA0",
+  "region": "afikala",
+  "origineCulturelle": "Masques et esprits des ancêtres",
+  "efficacite": {
+   "fortContre": [
+    "psy",
+    "spectre",
+    "fee"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "combat",
+    "psy",
+    "spectre",
+    "fee"
+   ],
+   "faibleContre": [
+    "tenebres",
+    "acier"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "soinEquipeEntree": 0.1,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/ancetre.png"
+ },
+ {
+  "id": "savane",
+  "nom": "Savane",
+  "couleur": "#9AA23C",
+  "region": "afikala",
+  "origineCulturelle": "Herbes hautes, baobabs et vie sèche",
+  "efficacite": {
+   "fortContre": [
+    "eau",
+    "sol",
+    "roche"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "eau",
+    "electrik",
+    "sol",
+    "roche"
+   ],
+   "faibleContre": [
+    "feu",
+    "vol",
+    "insecte"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "vitesseHerbeSeche": 0.1,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/savane.png"
+ },
+ {
+  "id": "totem",
+  "nom": "Totem",
+  "couleur": "#A8442C",
+  "region": "ameritopia",
+  "origineCulturelle": "Totems amérindiens et esprits animaux",
+  "efficacite": {
+   "fortContre": [
+    "electrik",
+    "combat",
+    "sol"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "electrik",
+    "combat",
+    "sol",
+    "roche"
+   ],
+   "faibleContre": [
+    "feu",
+    "eau",
+    "plante"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "defSiAlliéTombe": 1.2,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/totem.png"
+ },
+ {
+  "id": "orage",
+  "nom": "Orage",
+  "couleur": "#6B7F9C",
+  "region": "ameritopia",
+  "origineCulturelle": "Thunderbird et orages des plaines",
+  "efficacite": {
+   "fortContre": [
+    "eau",
+    "glace",
+    "vol"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "electrik",
+    "glace",
+    "vol",
+    "acier"
+   ],
+   "faibleContre": [
+    "sol",
+    "roche"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "meteoEntree": "orage",
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/orage.png"
+ },
+ {
+  "id": "jungle",
+  "nom": "Jungle",
+  "couleur": "#2FAE6A",
+  "region": "ameritopia",
+  "origineCulturelle": "Amazonie, lianes et venins",
+  "efficacite": {
+   "fortContre": [
+    "eau",
+    "sol",
+    "roche"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "eau",
+    "plante",
+    "electrik",
+    "sol"
+   ],
+   "faibleContre": [
+    "feu",
+    "glace",
+    "vol"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "contactStatut": "poison",
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/jungle.png"
+ },
+ {
+  "id": "boreal",
+  "nom": "Boréal",
+  "couleur": "#6EE0E8",
+  "region": "ameritopia",
+  "origineCulturelle": "Grand Nord, wendigo et glaces",
+  "efficacite": {
+   "fortContre": [
+    "sol",
+    "vol",
+    "dragon"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "eau",
+    "glace",
+    "vol",
+    "dragon"
+   ],
+   "faibleContre": [
+    "feu",
+    "combat",
+    "roche",
+    "acier"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "immuniteGel": true,
+   "implemente": true
+  },
+  "icone": "assets/sprites/types/boreal.png"
+ },
+ {
+  "id": "industrie",
+  "nom": "Industrie",
+  "couleur": "#3F6FA8",
+  "region": "ameritopia",
+  "origineCulturelle": "Méga-cité, machines et usines",
+  "efficacite": {
+   "fortContre": [
+    "glace",
+    "roche",
+    "acier"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "glace",
+    "roche",
+    "acier"
+   ],
+   "faibleContre": [
+    "feu",
+    "combat",
+    "sol"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "attaquePluie": 1.2,
+   "implemente": true
+  },
+  "icone": "assets/sprites/types/industrie.png"
+ },
+ {
+  "id": "yokai",
+  "nom": "Yōkai",
+  "couleur": "#8A5AC8",
+  "region": "ashikawa",
+  "origineCulturelle": "Esprits follets et illusions",
+  "efficacite": {
+   "fortContre": [
+    "psy",
+    "tenebres",
+    "fee"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "psy",
+    "spectre",
+    "tenebres"
+   ],
+   "faibleContre": [
+    "acier",
+    "fee",
+    "lumiere"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "esquiveNuit": 0.1,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/yokai.png"
+ },
+ {
+  "id": "bois",
+  "nom": "Bois",
+  "couleur": "#6FB85A",
+  "region": "ashikawa",
+  "origineCulturelle": "Forêts de bambou et arts martiaux",
+  "efficacite": {
+   "fortContre": [
+    "eau",
+    "sol",
+    "vol"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "eau",
+    "plante",
+    "electrik",
+    "sol"
+   ],
+   "faibleContre": [
+    "feu",
+    "vol",
+    "insecte"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "contrePriorite": true,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/bois.png"
+ },
+ {
+  "id": "vent",
+  "nom": "Vent",
+  "couleur": "#A9D4F0",
+  "region": "ashikawa",
+  "origineCulturelle": "Steppes, ciel immense et cavalerie",
+  "efficacite": {
+   "fortContre": [
+    "plante",
+    "combat",
+    "insecte"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "plante",
+    "combat",
+    "sol",
+    "insecte"
+   ],
+   "faibleContre": [
+    "electrik",
+    "glace",
+    "roche"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "prioriteRapide": 1,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/vent.png"
+ },
+ {
+  "id": "karma",
+  "nom": "Karma",
+  "couleur": "#F0E2B0",
+  "region": "ashikawa",
+  "origineCulturelle": "Sagesse des temples et voie spirituelle",
+  "efficacite": {
+   "fortContre": [
+    "combat",
+    "spectre",
+    "tenebres"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "combat",
+    "spectre",
+    "tenebres"
+   ],
+   "faibleContre": [
+    "psy",
+    "fee"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "soinStatutEquipe": true,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/karma.png"
+ },
+ {
+  "id": "neon",
+  "nom": "Néon",
+  "couleur": "#E040C8",
+  "region": "ashikawa",
+  "origineCulturelle": "Néotokya, hologrammes et circuits",
+  "efficacite": {
+   "fortContre": [
+    "electrik",
+    "poison",
+    "spectre"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "electrik",
+    "glace",
+    "poison",
+    "spectre"
+   ],
+   "faibleContre": [
+    "sol",
+    "acier"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "eclaireNuit": true,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/neon.png"
+ },
+ {
+  "id": "rune",
+  "nom": "Runique",
+  "couleur": "#4A6A8A",
+  "region": "euroterra",
+  "origineCulturelle": "Runes nordiques et Vikings",
+  "efficacite": {
+   "fortContre": [
+    "glace",
+    "dragon",
+    "acier"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "glace",
+    "dragon",
+    "acier"
+   ],
+   "faibleContre": [
+    "feu",
+    "combat",
+    "sol"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "resistanceAleatoire": true,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/rune.png"
+ },
+ {
+  "id": "brume",
+  "nom": "Brume",
+  "couleur": "#8A7FA0",
+  "region": "euroterra",
+  "origineCulturelle": "Forêt Noire, brouillard et mythes",
+  "efficacite": {
+   "fortContre": [
+    "psy",
+    "spectre",
+    "tenebres"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "eau",
+    "psy",
+    "spectre",
+    "tenebres"
+   ],
+   "faibleContre": [
+    "feu",
+    "acier"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "esquiveBrume": 0.1,
+   "implemente": true
+  },
+  "icone": "assets/sprites/types/brume.png"
+ },
+ {
+  "id": "chevalerie",
+  "nom": "Chevalerie",
+  "couleur": "#C9B26A",
+  "region": "euroterra",
+  "origineCulturelle": "Arthur, serments et honneur",
+  "efficacite": {
+   "fortContre": [
+    "combat",
+    "dragon",
+    "tenebres"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "combat",
+    "dragon",
+    "tenebres"
+   ],
+   "faibleContre": [
+    "feu",
+    "spectre"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "critiquesSubis": -0.2,
+   "implemente": true
+  },
+  "icone": "assets/sprites/types/chevalerie.png"
+ },
+ {
+  "id": "temps",
+  "nom": "Temps",
+  "couleur": "#B07A3A",
+  "region": "euroterra",
+  "origineCulturelle": "Steampunk, engrenages et horloges",
+  "efficacite": {
+   "fortContre": [
+    "psy",
+    "spectre",
+    "acier"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "psy",
+    "spectre",
+    "acier"
+   ],
+   "faibleContre": [
+    "feu",
+    "combat"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "prioriteInversee": true,
+   "implemente": false
+  },
+  "icone": "assets/sprites/types/temps.png"
+ },
+ {
+  "id": "marin",
+  "nom": "Marin",
+  "couleur": "#1F8A8A",
+  "region": "euroterra",
+  "origineCulturelle": "Mers du Nord et drakkars",
+  "efficacite": {
+   "fortContre": [
+    "glace",
+    "sol",
+    "roche"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "feu",
+    "eau",
+    "glace",
+    "roche"
+   ],
+   "faibleContre": [
+    "plante",
+    "electrik"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "defensePluie": 1.5,
+   "implemente": true
+  },
+  "icone": "assets/sprites/types/marin.png"
+ },
+ {
+  "id": "lumiere",
+  "nom": "Lumière",
+  "couleur": "#FFF3B0",
+  "region": "transregional",
+  "origineCulturelle": "Soleil divin, vitraux sacrés et aurores",
+  "efficacite": {
+   "fortContre": [
+    "spectre",
+    "dragon",
+    "tenebres",
+    "yokai"
+   ],
+   "peuEfficaceContre": [],
+   "sansEffetSur": [],
+   "resisteContre": [
+    "normal",
+    "plante",
+    "psy",
+    "fee"
+   ],
+   "faibleContre": [
+    "roche",
+    "acier",
+    "solaire"
+   ],
+   "immunContre": []
+  },
+  "mecanique": {
+   "tenebresAffaiblies": 0.2,
+   "implemente": true
+  },
+  "icone": "assets/sprites/types/lumiere.png"
+ }
+]
